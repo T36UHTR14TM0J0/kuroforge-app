@@ -2,7 +2,7 @@
 
 **One desktop control plane for local coding, Git Graph, databases, Laragon, and remote SSH/SFTP servers.**
 
-Built by **Teguh Triatmojo** • `v1.0.0` • Windows 10/11 (x64)
+Built by **Teguh Triatmojo** • `v1.0.2` • Windows 10/11 (x64)
 
 ![KuroForge Promo](screenshots/promo.gif)
 
@@ -61,6 +61,9 @@ Full-stack developers constantly context-switch between **VS Code**, **Laragon**
 - **Persistent Multi-Project Tabs**: Keep terminals, dev servers, and AI tasks alive while switching projects.
 - **Monaco Editor + Side-by-Side Diff**: Red/green diff highlights, gutter indicators, inline/side-by-side toggle, and `Ctrl+P` Quick File Search.
 - **VS Code-Style Source Control**: Staged & Unstaged changes, Stage/Unstage/Discard, `...` remote menu (**Pull**, **Pull from...**, **Push**, **Push to...**, **Sync**, **Fetch**), SVG **Git Graph** with clickable commit file diffs, and **Merge Flow** (`From -> To`).
+- **Code Intelligence (LSP)**: PHP (Intelephense, bundled) and Go (`gopls`, must be installed) with autocomplete, hover, diagnostics, and Go to Definition (`F12` / `Ctrl+Click`, across files).
+- **Emmet** for HTML, PHP, Blade, CSS/SCSS, and JSX/TSX, plus Laravel/Blade/Go snippets and `.blade.php` / `.env` highlighting.
+- **Search in Files & Replace** (`Ctrl+Shift+F`) with Match Case / Regex, **Format on Save** (Prettier, Laravel Pint, gofmt), and **Inline Git Blame**.
 - **Per-Project Run & Build Config**: Auto-detects Laravel/React/Next/Go or customize Run & Build commands per project.
 - **Integrated ConPTY Terminal** (`xterm.js` + `node-pty`) & **AI Agent** (`Antigravity agy CLI`, Gemini, OpenAI, Ollama, Custom) with Commit & Push automation.
 
@@ -80,6 +83,7 @@ Full-stack developers constantly context-switch between **VS Code**, **Laragon**
 - Start/Stop/Reload Apache, Nginx, MySQL, PostgreSQL, and Redis.
 - PHP Version Switcher (with Windows User PATH sync) & Composer version indicator.
 - Built-in error log viewer for all local services.
+- **Automatic per-project reverse proxy** (Apache/Nginx) with free-port detection for Laravel `serve` and Vite projects.
 
 ---
 
@@ -109,8 +113,8 @@ Depending on which modules you use, prepare these tools:
 ## Download & Installation (Windows x64)
 
 Download the latest release from the **[Releases](../../releases)** tab:
-- **Installer (Recommended):** `kuroforge-1.0.0-setup.exe`
-- **Portable (No Install):** `KuroForge 1.0.0.exe`
+- **Installer (Recommended):** `kuroforge-1.0.2-setup.exe`
+- **Portable (No Install):** `KuroForge 1.0.2.exe`
 
 ### Windows SmartScreen Note
 Because KuroForge is currently distributed without a paid EV Code Signing certificate, Windows SmartScreen may show *"Windows protected your PC"* on first launch. Click **More info** -> **Run anyway** to proceed.
