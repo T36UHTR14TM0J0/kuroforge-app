@@ -10,7 +10,7 @@ Built by **Teguh Triatmojo** • `v1.0.0` • Windows 10/11 (x64)
 
 ### Product Walkthrough
 
-![KuroForge Demo](screenshots/demo.gif)
+![KuroForge Demo](screenshots/demo.gif?v=2)
 
 ---
 
@@ -31,15 +31,15 @@ flowchart LR
 
 | Projects Dashboard | Workspace & Git Graph |
 | :---: | :---: |
-| ![Projects Dashboard](screenshots/01-projects-dashboard.png) | ![Workspace & Git Graph](screenshots/02-workspace-git-graph.png) |
+| ![Projects Dashboard](screenshots/01-projects-dashboard.png?v=2) | ![Workspace & Git Graph](screenshots/02-workspace-git-graph.png?v=2) |
 
 | Database Manager | Remote Servers (SSH & SFTP) |
 | :---: | :---: |
-| ![Database Manager](screenshots/03-database-manager.png) | ![Remote Servers](screenshots/04-servers-ssh.png) |
+| ![Database Manager](screenshots/03-database-manager.png?v=2) | ![Remote Servers](screenshots/04-servers-ssh.png) |
 
 | Laragon Control | Info & Docs |
 | :---: | :---: |
-| ![Laragon Control](screenshots/05-laragon-control.png) | ![Info & Docs](screenshots/06-info-docs.png) |
+| ![Laragon Control](screenshots/05-laragon-control.png?v=2) | ![Info & Docs](screenshots/06-info-docs.png?v=2) |
 
 ---
 
