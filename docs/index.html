@@ -1,0 +1,106 @@
+<!doctype html>
+<html lang="en" class="dark">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>KuroForge — Unified Dev Cockpit</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+  </head>
+  <body class="bg-zinc-950 text-zinc-100 antialiased selection:bg-orange-500/30">
+    <header class="border-b border-zinc-800/80 bg-zinc-950/90 backdrop-blur">
+      <div class="mx-auto flex max-w-6xl items-center justify-between px-6 py-4">
+        <div class="flex items-center gap-2.5">
+          <div class="flex h-8 w-8 items-center justify-center rounded-lg bg-gradient-to-br from-orange-500 to-rose-600 font-bold text-white shadow">
+            K
+          </div>
+          <span class="text-base font-bold tracking-wide">
+            KURO<span class="text-orange-500">FORGE</span>
+          </span>
+          <span class="rounded border border-zinc-800 bg-zinc-900 px-2 py-0.5 text-xs text-zinc-400">
+            v1.0.0
+          </span>
+        </div>
+        <div class="flex items-center gap-3 text-sm">
+          <a href="#features" class="text-zinc-400 hover:text-zinc-100">Features</a>
+          <a href="#security" class="text-zinc-400 hover:text-zinc-100">Security</a>
+          <a
+            href="https://github.com/T36UHTR14TM0J0/kuroforge-app/releases"
+            class="rounded-lg bg-orange-500 px-4 py-1.5 font-semibold text-white hover:bg-orange-600"
+          >
+            Download
+          </a>
+        </div>
+      </div>
+    </header>
+
+    <main class="mx-auto max-w-6xl px-6 py-16">
+      <section class="text-center space-y-6">
+        <div class="inline-flex items-center gap-2 rounded-full border border-orange-500/30 bg-orange-500/10 px-3.5 py-1 text-xs font-semibold text-orange-400">
+          Unified Dev Cockpit • Single Pane of Glass
+        </div>
+        <h1 class="mx-auto max-w-3xl text-4xl font-extrabold tracking-tight sm:text-5xl">
+          Stop Switching Between 4 Dev Tools Every Day.
+        </h1>
+        <p class="mx-auto max-w-2xl text-base text-zinc-400">
+          <strong>KuroForge</strong> brings together Multi-Project Workspace, Git Graph &amp; Diff,
+          AI Coding Agent, MySQL &amp; PostgreSQL Manager, Laragon Control, and Remote SSH/SFTP
+          into one fast Windows desktop app.
+        </p>
+        <div class="flex flex-wrap justify-center gap-3 pt-2">
+          <a
+            href="https://github.com/T36UHTR14TM0J0/kuroforge-app/releases"
+            class="rounded-xl bg-orange-500 px-6 py-3 text-sm font-semibold text-white shadow-lg shadow-orange-500/20 hover:bg-orange-600"
+          >
+            Download for Windows (x64)
+          </a>
+          <a
+            href="#features"
+            class="rounded-xl border border-zinc-800 bg-zinc-900 px-6 py-3 text-sm font-semibold text-zinc-200 hover:bg-zinc-800"
+          >
+            Explore Features
+          </a>
+        </div>
+      </section>
+
+      <section id="features" class="mt-20 grid gap-5 md:grid-cols-3">
+        <div class="rounded-2xl border border-zinc-800 bg-zinc-900/40 p-6 space-y-2">
+          <h3 class="text-base font-semibold text-orange-400">Workspace &amp; Git Graph</h3>
+          <p class="text-sm text-zinc-400">
+            Persistent multi-project tabs, Monaco Editor + Side-by-Side Diff, Ctrl+P file search,
+            VS Code-style staging, SVG Git Graph, Merge Flow, and ConPTY Terminal.
+          </p>
+        </div>
+        <div class="rounded-2xl border border-zinc-800 bg-zinc-900/40 p-6 space-y-2">
+          <h3 class="text-base font-semibold text-emerald-400">MySQL &amp; PostgreSQL</h3>
+          <p class="text-sm text-zinc-400">
+            Local &amp; remote DB manager with .env auto-import, schema &amp; table editor, inline
+            row CRUD, Monaco SQL runner + AI SQL helper, CSV &amp; .sql import/export.
+          </p>
+        </div>
+        <div class="rounded-2xl border border-zinc-800 bg-zinc-900/40 p-6 space-y-2">
+          <h3 class="text-base font-semibold text-sky-400">SSH, SFTP &amp; Laragon</h3>
+          <p class="text-sm text-zinc-400">
+            VPS health &amp; service control, multi-command deploy scripts, interactive SSH
+            terminal, SFTP file browser, remote logs, and Laragon PHP version switcher.
+          </p>
+        </div>
+      </section>
+
+      <section
+        id="security"
+        class="mt-16 rounded-2xl border border-emerald-500/20 bg-emerald-500/5 p-8"
+      >
+        <h2 class="text-xl font-bold text-emerald-400">AI-Isolated Server Boundary</h2>
+        <p class="mt-2 max-w-3xl text-sm text-zinc-300">
+          AI helps you code and write SQL locally, while the <strong>Servers (SSH/SFTP)</strong>
+          module is 100% manual with zero AI access to credentials or production execution. All
+          passwords and API keys are encrypted locally with Windows DPAPI (<code>safeStorage</code>).
+        </p>
+      </section>
+    </main>
+
+    <footer class="border-t border-zinc-800/80 py-8 text-center text-xs text-zinc-500">
+      KuroForge v1.0.0 • Built by Teguh Triatmojo
+    </footer>
+  </body>
+</html>

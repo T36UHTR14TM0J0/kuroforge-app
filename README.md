@@ -1,0 +1,74 @@
+# KuroForge — Unified Dev Cockpit
+
+**One desktop control plane for local coding, Git Graph, databases, Laragon, and remote SSH/SFTP servers.**
+
+Built by **Teguh Triatmojo** • `v1.0.0` • Windows 10/11 (x64)
+
+---
+
+## Why KuroForge?
+
+Full-stack developers constantly context-switch between **VS Code**, **Laragon**, **Navicat/phpMyAdmin**, and **PuTTY/WinSCP**.  
+**KuroForge** unifies that entire workflow into a single, fast, AI-safe desktop cockpit — from local development to production server operations.
+
+---
+
+## Core Modules
+
+### 1. Multi-Project Dashboard & `+ New Project` Wizard
+- Multi-root workspace scanner with live Git status (branch, dirty count, ahead/behind).
+- Built-in `+ New Project` scaffolding for **Empty + Git**, **Laravel**, **Laravel + React**, **Next.js**, **React + Vite**, and **Go**.
+- Automatic JS package manager selection, database provisioning (**MySQL / PostgreSQL / SQLite** + auto-migrate), Laragon vhost, and Gitflow (`dev` branch) setup.
+
+### 2. Zero-Context-Switch Workspace
+- **Persistent Multi-Project Tabs**: Keep terminals, dev servers, and AI tasks alive while switching projects.
+- **Monaco Editor + Side-by-Side Diff**: Red/green diff highlights, gutter indicators, inline/side-by-side toggle, and `Ctrl+P` Quick File Search.
+- **VS Code-Style Source Control**: Staged & Unstaged changes, Stage/Unstage/Discard, `...` remote menu (**Pull**, **Pull from...**, **Push**, **Push to...**, **Sync**, **Fetch**), SVG **Git Graph** with clickable commit file diffs, and **Merge Flow** (`From -> To`).
+- **Per-Project Run & Build Config**: Auto-detects Laravel/React/Next/Go or customize Run & Build commands per project.
+- **Integrated ConPTY Terminal** (`xterm.js` + `node-pty`) & **AI Agent** (`Antigravity agy CLI`, Gemini, OpenAI, Ollama, Custom) with Commit & Push automation.
+
+### 3. Database Manager (MySQL & PostgreSQL)
+- Local & remote MySQL/MariaDB and PostgreSQL support, plus 1-click `.env` project import.
+- Create/Drop Database, Create/Rename/Truncate/Drop Table, Add/Modify/Drop Columns.
+- Interactive Data Grid (Insert, Inline Edit, Delete), Monaco SQL Runner + AI SQL Helper, CSV export, and `.sql` Import/Export.
+
+### 4. Remote Servers (SSH & SFTP — 100% AI-Isolated)
+- **Overview & Service Control**: Uptime, Load Average, Memory, Disk, and systemd service status/restart.
+- **Multi Deploy Scripts**: Save multiple multi-line deployment presets per server (with `~/` path support).
+- **Interactive SSH Terminal**: Full `xterm.js` + `ssh2` shell with right-click Copy/Paste.
+- **SFTP File Browser**: Browse directories, edit config files (`.env`, Nginx), upload, download, create folders, and delete.
+- **Remote Logs**: Tail server logs with presets and 1-click Copy Log.
+
+### 5. Laragon Local Stack & Logs
+- Start/Stop/Reload Apache, Nginx, MySQL, PostgreSQL, and Redis.
+- PHP Version Switcher (with Windows User PATH sync) & Composer version indicator.
+- Built-in error log viewer for all local services.
+
+---
+
+## Security & Architecture
+
+- **AI-Isolated Server Boundary**: All SSH keys, server passwords, remote logs, SFTP operations, and deploy scripts are strictly manual — **AI modules have zero access to server credentials or execution**.
+- **Windows DPAPI Encryption**: Database passwords, SSH passwords, and AI API keys are encrypted locally using Electron `safeStorage`.
+- **Local-First Storage**: All configurations stay on your machine (`%APPDATA%\kuroforge`).
+
+---
+
+## Download & Installation (Windows x64)
+
+Download the latest release from the **[Releases](../../releases)** tab:
+- **Installer (Recommended):** `kuroforge-1.0.0-setup.exe`
+- **Portable (No Install):** `KuroForge 1.0.0.exe`
+
+### Windows SmartScreen Note
+Because KuroForge is currently distributed without a paid EV Code Signing certificate, Windows SmartScreen may show *"Windows protected your PC"* on first launch. Click **More info** -> **Run anyway** to proceed.
+
+### Migrating Between Devices
+Use **Settings -> Backup & Restore Config** to export a `.json` backup (optionally including credentials) and import it on your new machine so secrets are re-encrypted with the new machine's Windows DPAPI key.
+
+---
+
+## Tech Stack
+- **Desktop & IPC:** Electron, Vite, TypeScript
+- **UI & Editors:** React, Tailwind CSS v4, Monaco Editor, xterm.js
+- **Native Drivers:** `node-pty`, `mysql2`, `pg`, `ssh2`
