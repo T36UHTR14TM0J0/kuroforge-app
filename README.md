@@ -50,6 +50,23 @@ Full-stack developers constantly context-switch between **VS Code**, **Laragon**
 
 ---
 
+## What's New
+
+### v1.0.2
+- **Code intelligence (LSP)** for PHP (Intelephense, bundled) and Go (`gopls`, must be installed): autocomplete, hover, diagnostics, and Go to Definition (`F12` / `Ctrl+Click`, across files).
+- **Emmet** for HTML, PHP, Blade, CSS/SCSS, and JSX/TSX.
+- **Search in Files & Replace All** (`Ctrl+Shift+F`) with Match Case and Regex toggles.
+- **Format on Save** via Prettier, Laravel Pint, or gofmt, plus **Inline Git Blame**.
+- Syntax highlighting for `.blade.php` and `.env`, Laravel/Blade/Go snippets, and editor ergonomics (word wrap, bracket colorization, sticky scroll).
+- **Laragon:** automatic per-project reverse proxy (Apache/Nginx) with free-port detection, plus default Laragon path detection.
+- Redesigned **New Project** dialog with a tool preflight check.
+
+### v1.0.1
+- **Remote Servers:** the service list now shows only systemd services that are actually installed on the server.
+
+See all releases on the **[Releases](../../releases)** tab.
+
+---
 ## Core Modules
 
 ### 1. Multi-Project Dashboard & `+ New Project` Wizard
