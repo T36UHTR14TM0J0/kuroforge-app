@@ -4,6 +4,12 @@
 
 Built by **Teguh Triatmojo** • `v1.0.0` • Windows 10/11 (x64)
 
+![KuroForge Promo](screenshots/promo.gif)
+
+---
+
+### Product Walkthrough
+
 ![KuroForge Demo](screenshots/demo.gif)
 
 ---
