@@ -8,6 +8,19 @@ Built by **Teguh Triatmojo** • `v1.0.0` • Windows 10/11 (x64)
 
 ---
 
+## Workflow Architecture
+
+```mermaid
+flowchart LR
+  P["1. Projects & + New Project"] --> W["2. Workspace (Monaco + Diff + Git Graph)"]
+  W --> AI["AI Agent (Local Code & Commit)"]
+  W --> D["3. Database (MySQL & PostgreSQL)"]
+  W --> L["4. Laragon (Services, PHP PATH, Logs)"]
+  D -. "100% Manual Boundary (Zero AI)" .-> S["5. Remote Servers (SSH, SFTP, Deploy)"]
+```
+
+---
+
 ## Screenshots
 
 | Projects Dashboard | Workspace & Git Graph |
