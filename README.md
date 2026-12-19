@@ -91,6 +91,21 @@ Full-stack developers constantly context-switch between **VS Code**, **Laragon**
 
 ---
 
+## Prerequisites & Preparation
+
+KuroForge runs standalone on **Windows 10/11 (64-bit x64)** — you do **not** need to install Node.js or Electron just to launch the app.
+
+Depending on which modules you use, prepare these tools:
+
+| Tool | Required For | Notes |
+| :--- | :--- | :--- |
+| **Git for Windows** | Source Control, Git Graph, Merge Flow, Pull/Push | Ensure `git` is available in `PATH` |
+| **Laragon** | Local Services, PHP Switcher, Local MySQL/PostgreSQL | Configure path in **Settings -> Laragon Directory** (default `D:\laragon`) |
+| **Composer & Node.js** (`npm` / `yarn` / `pnpm`) | Running/building Laravel, React, Next.js & `+ New Project` | Optional if only using Database/Servers |
+| **Antigravity (`agy` CLI)** | AI Agent using Antigravity provider | Optional — you can also use Gemini, OpenAI, Ollama, or Custom in **Settings** |
+
+---
+
 ## Download & Installation (Windows x64)
 
 Download the latest release from the **[Releases](../../releases)** tab:
@@ -102,6 +117,17 @@ Because KuroForge is currently distributed without a paid EV Code Signing certif
 
 ### Migrating Between Devices
 Use **Settings -> Backup & Restore Config** to export a `.json` backup (optionally including credentials) and import it on your new machine so secrets are re-encrypted with the new machine's Windows DPAPI key.
+
+---
+
+## FAQ & Troubleshooting
+
+- **My Laragon is installed on `C:\laragon` instead of `D:\laragon`.**  
+  Open **Settings -> Laragon Directory**, change the path to `C:\laragon`, and click **Save & Rescan**.
+- **`agy` CLI is not detected in AI Agent.**  
+  Verify `agy models` works in CMD/PowerShell and you are signed in, or switch AI Provider in **Settings** to Gemini / OpenAI / Ollama.
+- **PostgreSQL says "the database system is starting up" right after starting Laragon.**  
+  Wait 2–3 seconds and retry; KuroForge automatically retries startup connections in `v1.0.0+`.
 
 ---
 
