@@ -2,7 +2,7 @@
 
 **One desktop control plane for local coding, Git Graph, databases, Laragon, and remote SSH/SFTP servers.**
 
-Built by **Teguh Triatmojo** • `v1.0.4` • Windows 10/11 (x64)
+Built by **Teguh Triatmojo** • `v1.0.5` • Windows 10/11 (x64)
 
 ![KuroForge Promo](screenshots/promo.gif)
 
@@ -52,6 +52,11 @@ Full-stack developers constantly context-switch between **VS Code**, **Laragon**
 
 ## What's New
 
+### v1.0.5
+- **API Client (Mini-Postman + AI):** dedicated sidebar module with Live Server Sync (`prepareLaravelServe`, `prepareProjectProxy`, Laragon `.test`, 1-click **Run** / **Start Server & Send**), Auto-Scan Routes (up to 1,000 routes), **Browser Login** (Laravel Sanctum / Session Cookie / SSO with automatic `Origin`, `Referer`, and `X-XSRF-TOKEN`), `multipart/form-data` file uploads, Multi-Environment manager, `Ignore SSL`, Binary/Image preview & download, Folder grouping, Collection Runner, Assertions, JSON Variable Extractor, Import/Export (cURL, Postman v2.x, OpenAPI/Swagger), Response Diff, AI Fill Body, AI Diagnose, AI Generate Test, AI Docs, and Edge-Case Security Probe.
+- **Multi AI CLI Providers (No API Key required):** added **Claude Code (`claude`)**, **Gemini CLI (`gemini`)**, **OpenAI Codex CLI (`codex`)**, and **OpenCode (`opencode`)** alongside **Antigravity (`agy`)** with automatic CLI status checks and AI SQL Helper support.
+- **In-App Docs:** added dedicated **Panduan API Client** and **Update & Release Notes** tabs in **Info & Docs**.
+
 ### v1.0.4
 - **VS Code-style Git & Multi-Remote Branch Switcher:** clicking a remote branch (e.g. `bangga/main`) checks out or creates a local tracking branch (and prompts to create `bangga-main` or checkout detached if `main` already exists), with branch search, quick **Fetch**, `HEAD (detached)` indicator, ahead/behind (`↓N ↑N`) counters, and local branch deletion.
 - **Stash & Checkout + Conflict Recovery:** added **Stash & Checkout** when uncommitted changes block branch switching, **Stash Changes** / **Pop Stash**, **Abort Merge**, and multi-remote `Push to...` support.
@@ -94,7 +99,12 @@ See all releases on the **[Releases](../../releases)** tab.
 - **Per-Project Run & Build Config**: Auto-detects Laravel/React/Next/Go or customize Run & Build commands per project.
 - **Integrated ConPTY Terminal** (`xterm.js` + `node-pty`) & **AI Agent** (`Antigravity agy CLI`, Gemini, OpenAI, Ollama, Custom) with Commit & Push automation.
 
-### 3. Database Manager (MySQL & PostgreSQL)
+### 3. API Client (Mini-Postman + AI)
+- **Project-Aware & Live Server Sync**: Auto-detects active project URLs, shows live running status, and starts local servers on demand.
+- **Auto-Scan Routes & AI Fill Body**: Discovers Laravel/API routes and generates realistic JSON payloads from controller validation rules.
+- **Complete Auth & Testing**: Bearer Token auto-capture, Browser Login (Sanctum/Cookie/SSO), Form-Data file uploads, Multi-Environment, Assertions, Collection Runner, Import/Export (cURL, Postman, OpenAPI), Response Diff, AI Docs, and Edge-Case Security Probe.
+
+### 4. Database Manager (MySQL & PostgreSQL)
 - Local & remote MySQL/MariaDB and PostgreSQL support, plus 1-click `.env` project import.
 - Create/Drop Database, Create/Rename/Truncate/Drop Table, Add/Modify/Drop Columns.
 - Interactive Data Grid (Insert, Inline Edit, Delete), Monaco SQL Runner + AI SQL Helper, CSV export, and `.sql` Import/Export.
@@ -140,8 +150,8 @@ Depending on which modules you use, prepare these tools:
 ## Download & Installation (Windows x64)
 
 Download the latest release from the **[Releases](../../releases)** tab:
-- **Installer (Recommended):** `kuroforge-1.0.4-setup.exe`
-- **Portable (No Install):** `KuroForge.1.0.4.exe`
+- **Installer (Recommended):** `kuroforge-1.0.5-setup.exe`
+- **Portable (No Install):** `KuroForge.1.0.5.exe`
 
 ### Windows SmartScreen Note
 Because KuroForge is currently distributed without a paid EV Code Signing certificate, Windows SmartScreen may show *"Windows protected your PC"* on first launch. Click **More info** -> **Run anyway** to proceed.
