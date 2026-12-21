@@ -2,7 +2,7 @@
 
 **One desktop control plane for local coding, Git Graph, databases, Laragon, and remote SSH/SFTP servers.**
 
-Built by **Teguh Triatmojo** • `v1.0.2` • Windows 10/11 (x64)
+Built by **Teguh Triatmojo** • `v1.0.3` • Windows 10/11 (x64)
 
 ![KuroForge Promo](screenshots/promo.gif)
 
@@ -51,6 +51,12 @@ Full-stack developers constantly context-switch between **VS Code**, **Laragon**
 ---
 
 ## What's New
+
+### v1.0.3
+- **Workspace Terminal:** added `Shift+Enter` support for inserting new lines (Kitty keyboard protocol, ConPTY `win32-input-mode`, `modifyOtherKeys`, and newline fallback).
+- **Full-page terminal zoom:** added a Maximize/Restore button in the terminal header to zoom the terminal to full page without resetting active sessions, with automatic `ResizeObserver` fitting.
+- **Database Manager & Laragon:** friendly offline handling with a **Start Laragon** button and automatic database refresh once local MySQL/PostgreSQL starts.
+- **Laragon Error Logs:** no longer shows stale error logs when Laragon is not running yet.
 
 ### v1.0.2
 - **Code intelligence (LSP)** for PHP (Intelephense, bundled) and Go (`gopls`, must be installed): autocomplete, hover, diagnostics, and Go to Definition (`F12` / `Ctrl+Click`, across files).
@@ -130,8 +136,8 @@ Depending on which modules you use, prepare these tools:
 ## Download & Installation (Windows x64)
 
 Download the latest release from the **[Releases](../../releases)** tab:
-- **Installer (Recommended):** `kuroforge-1.0.2-setup.exe`
-- **Portable (No Install):** `KuroForge 1.0.2.exe`
+- **Installer (Recommended):** `kuroforge-1.0.3-setup.exe`
+- **Portable (No Install):** `KuroForge.1.0.3.exe`
 
 ### Windows SmartScreen Note
 Because KuroForge is currently distributed without a paid EV Code Signing certificate, Windows SmartScreen may show *"Windows protected your PC"* on first launch. Click **More info** -> **Run anyway** to proceed.

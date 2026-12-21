@@ -17,7 +17,7 @@
             KURO<span class="text-orange-500">FORGE</span>
           </span>
           <span class="rounded border border-zinc-800 bg-zinc-900 px-2 py-0.5 text-xs text-zinc-400">
-            v1.0.2
+            v1.0.3
           </span>
         </div>
         <div class="flex items-center gap-3 text-sm">
@@ -106,9 +106,19 @@
         <div class="mt-6 space-y-8">
           <div>
             <div class="flex items-center gap-3">
-              <h3 class="text-base font-semibold text-orange-400">v1.0.2</h3>
+              <h3 class="text-base font-semibold text-orange-400">v1.0.3</h3>
               <span class="text-xs text-zinc-500">Latest</span>
             </div>
+            <ul class="mt-3 space-y-2 text-sm text-zinc-300">
+              <li>&bull; <strong>Workspace Terminal:</strong> added <code>Shift+Enter</code> support for inserting new lines (Kitty keyboard protocol, ConPTY <code>win32-input-mode</code>, <code>modifyOtherKeys</code>, and newline fallback).</li>
+              <li>&bull; <strong>Full-page terminal zoom:</strong> Maximize/Restore toggle in the terminal header to zoom to full page without resetting active sessions, with automatic <code>ResizeObserver</code> fitting.</li>
+              <li>&bull; <strong>Database Manager &amp; Laragon:</strong> friendly offline handling with a <strong>Start Laragon</strong> button and automatic database refresh once local MySQL/PostgreSQL starts.</li>
+              <li>&bull; <strong>Laragon Error Logs:</strong> no longer shows stale error logs when Laragon is not running yet.</li>
+            </ul>
+          </div>
+
+          <div>
+            <h3 class="text-base font-semibold text-sky-400">v1.0.2</h3>
             <ul class="mt-3 space-y-2 text-sm text-zinc-300">
               <li>&bull; <strong>Code intelligence (LSP)</strong> for PHP (Intelephense, bundled) and Go (<code>gopls</code>, must be installed): autocomplete, hover, diagnostics, and Go to Definition (<code>F12</code> / <code>Ctrl+Click</code>, across files).</li>
               <li>&bull; <strong>Emmet</strong> for HTML, PHP, Blade, CSS/SCSS, and JSX/TSX.</li>
@@ -162,7 +172,7 @@
     </main>
 
     <footer class="border-t border-zinc-800/80 py-8 text-center text-xs text-zinc-500">
-      KuroForge v1.0.2 • Built by Teguh Triatmojo
+      KuroForge v1.0.3 • Built by Teguh Triatmojo
     </footer>
   </body>
 </html>
