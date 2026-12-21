@@ -2,7 +2,7 @@
 
 **One desktop control plane for local coding, Git Graph, databases, Laragon, and remote SSH/SFTP servers.**
 
-Built by **Teguh Triatmojo** • `v1.0.3` • Windows 10/11 (x64)
+Built by **Teguh Triatmojo** • `v1.0.4` • Windows 10/11 (x64)
 
 ![KuroForge Promo](screenshots/promo.gif)
 
@@ -51,6 +51,10 @@ Full-stack developers constantly context-switch between **VS Code**, **Laragon**
 ---
 
 ## What's New
+
+### v1.0.4
+- **VS Code-style Git & Multi-Remote Branch Switcher:** clicking a remote branch (e.g. `bangga/main`) checks out or creates a local tracking branch (and prompts to create `bangga-main` or checkout detached if `main` already exists), with branch search, quick **Fetch**, `HEAD (detached)` indicator, ahead/behind (`↓N ↑N`) counters, and local branch deletion.
+- **Stash & Checkout + Conflict Recovery:** added **Stash & Checkout** when uncommitted changes block branch switching, **Stash Changes** / **Pop Stash**, **Abort Merge**, and multi-remote `Push to...` support.
 
 ### v1.0.3
 - **Workspace Terminal:** added `Shift+Enter` support for inserting new lines (Kitty keyboard protocol, ConPTY `win32-input-mode`, `modifyOtherKeys`, and newline fallback).
@@ -136,8 +140,8 @@ Depending on which modules you use, prepare these tools:
 ## Download & Installation (Windows x64)
 
 Download the latest release from the **[Releases](../../releases)** tab:
-- **Installer (Recommended):** `kuroforge-1.0.3-setup.exe`
-- **Portable (No Install):** `KuroForge.1.0.3.exe`
+- **Installer (Recommended):** `kuroforge-1.0.4-setup.exe`
+- **Portable (No Install):** `KuroForge.1.0.4.exe`
 
 ### Windows SmartScreen Note
 Because KuroForge is currently distributed without a paid EV Code Signing certificate, Windows SmartScreen may show *"Windows protected your PC"* on first launch. Click **More info** -> **Run anyway** to proceed.
