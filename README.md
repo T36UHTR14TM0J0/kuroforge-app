@@ -1,8 +1,8 @@
-# KuroForge — Unified Dev Cockpit
+# KuroForge — Standalone Multi-Stack Dev Cockpit
 
-**One desktop control plane for local coding, Git Graph, databases, Laragon, and remote SSH/SFTP servers.**
+**One desktop control plane for multi-version runtimes, local coding, Docker Compose, API testing, databases, AI workflows, and remote SSH/SFTP servers — with zero external stack dependencies.**
 
-Built by **Teguh Triatmojo** • `v1.0.6` • Windows 10/11 (x64)
+Built by **Teguh Triatmojo** • `v1.1.0` • Windows 10/11 (x64)
 
 ![KuroForge Promo](screenshots/promo.gif)
 
@@ -18,10 +18,10 @@ Built by **Teguh Triatmojo** • `v1.0.6` • Windows 10/11 (x64)
 
 ```mermaid
 flowchart LR
-  P["1. Projects & + New Project"] --> W["2. Workspace (Monaco + Diff + Git Graph)"]
-  W --> AI["AI Agent (Local Code & Commit)"]
-  W --> D["3. Database (MySQL & PostgreSQL)"]
-  W --> L["4. Laragon (Services, PHP PATH, Logs)"]
+  P["1. Projects & + New Project"] --> W["2. Workspace (Monaco + LSP + Docker Compose)"]
+  W --> AI["AI Agent (Secret-Redacted & Commit)"]
+  W --> R["3. Standalone Runtime & Local Services"]
+  W --> D["4. Database (MySQL & PostgreSQL)"]
   D -. "100% Manual Boundary (Zero AI)" .-> S["5. Remote Servers (SSH, SFTP, Deploy)"]
 ```
 
@@ -45,12 +45,18 @@ flowchart LR
 
 ## Why KuroForge?
 
-Full-stack developers constantly context-switch between **VS Code**, **Laragon**, **Navicat/phpMyAdmin**, and **PuTTY/WinSCP**.  
-**KuroForge** unifies that entire workflow into a single, fast, AI-safe desktop cockpit — from local development to production server operations.
+Full-stack developers constantly context-switch between **VS Code**, local stack managers, **Postman**, **Navicat/phpMyAdmin**, and **PuTTY/WinSCP**.  
+**KuroForge** unifies that entire workflow into a single, fast, standalone, AI-safe desktop cockpit — from local multi-stack development to production server operations.
 
 ---
 
 ## What's New
+
+### v1.1.0
+- **Standalone Multi-Version Runtime Manager:** Zero Laragon or external stack required. Install and switch multiple versions of **PHP (8.1–8.4)**, **Node.js (18–22)**, **Python (3.11–3.13)**, **Go (1.22–1.24)**, **Composer**, **Caddy**, and **Docker Desktop** directly into `~/KuroForge/runtime/`, complete with a visual **PHP Extensions & `php.ini` Editor** and automatic `PATH` injection.
+- **Caddy `.test` Local Proxy & Local Services Monitor:** Automatic `Caddyfile` reverse proxy for `.test` domains and a top-bar **Local Services** status pill + popover (MySQL `:3306`, PostgreSQL `:5432`, Redis `:6379`, Caddy `:80`, Docker Engine).
+- **Multi-Stack Adapter, LSP & Docker Compose Panel:** Unified stack detection (`stackAdapter.ts`) for Laravel, PHP, Node/Next/React/Vue, Python (`.venv`/Pyright/Ruff), Go, and Rust; LRU server budgeting in LSP; a **Docker Compose** panel per project (**Up / Restart / Down / Logs**); and new **Vue + Vite**, **Hono API**, **FastAPI**, and **Go Gin** project templates.
+- **Multi-Framework API Client & Security Hardening:** Live OpenAPI/Swagger sync & static route scanning for Next.js App Router, Express/Hono/Fastify, FastAPI/Flask, and Go Gin/Echo/Fiber; automatic **Secret Redaction** in History and AI events; and hardened workspace path & external URL guards.
 
 ### v1.0.6
 - **Workspace Git & Source Control:** moved Git Flow into the `Changes` tab with **AI Msg**, **Commit**, **Commit & Push**, and automatic **History** logging, added **Publish Branch** / **Sync Changes**, fixed upstream-mismatch pushes (e.g. `bangga/main`), fixed unpushed commit detection, increased remote Git timeout to 60s, and standardized clean error messages across Workspace.
@@ -91,8 +97,8 @@ See all releases on the **[Releases](../../releases)** tab.
 
 ### 1. Multi-Project Dashboard & `+ New Project` Wizard
 - Multi-root workspace scanner with live Git status (branch, dirty count, ahead/behind).
-- Built-in `+ New Project` scaffolding for **Empty + Git**, **Laravel**, **Laravel + React**, **Next.js**, **React + Vite**, and **Go**.
-- Automatic JS package manager selection, database provisioning (**MySQL / PostgreSQL / SQLite** + auto-migrate), Laragon vhost, and Gitflow (`dev` branch) setup.
+- Built-in `+ New Project` scaffolding for **AI Prompt**, **Laravel**, **Laravel + React**, **Next.js**, **React + Vite**, **Vue + Vite**, **Hono API**, **FastAPI**, **Go**, and **Go Gin**.
+- Automatic JS package manager selection, database provisioning (**MySQL / PostgreSQL / SQLite** + auto-migrate), and Gitflow (`dev` branch) setup.
 
 ### 2. Zero-Context-Switch Workspace
 - **Persistent Multi-Project Tabs**: Keep terminals, dev servers, and AI tasks alive while switching projects.
@@ -121,11 +127,11 @@ See all releases on the **[Releases](../../releases)** tab.
 - **SFTP File Browser**: Browse directories, edit config files (`.env`, Nginx), upload, download, create folders, and delete.
 - **Remote Logs**: Tail server logs with presets and 1-click Copy Log.
 
-### 5. Laragon Local Stack & Logs
-- Start/Stop/Reload Apache, Nginx, MySQL, PostgreSQL, and Redis.
-- PHP Version Switcher (with Windows User PATH sync) & Composer version indicator.
-- Built-in error log viewer for all local services.
-- **Automatic per-project reverse proxy** (Apache/Nginx) with free-port detection for Laravel `serve` and Vite projects.
+### 5. Standalone Runtime Manager, Caddy Proxy & Docker Compose
+- **Multi-Version Runtime Manager (`~/KuroForge/runtime/`)**: 1-click install & active version switching for PHP (`8.1–8.4`), Node.js (`18–22`), Python (`3.11–3.13`), Go (`1.22–1.24`), Composer, Caddy, and Docker Desktop.
+- **PHP Extensions & `php.ini` Editor**: Toggle extensions (`curl`, `gd`, `intl`, `mbstring`, `pdo_mysql`, `pdo_pgsql`, `pdo_sqlite`, `zip`, etc.) and edit INI directives visually.
+- **Caddy `.test` Local Proxy & Local Services**: Automatic reverse proxy for `.test` domains and a top-bar **Local Services** status monitor (MySQL, PostgreSQL, Redis, Caddy, Docker).
+- **Docker Compose Panel**: Auto-detects `compose.yml` / `docker-compose.yml` per project for **Up / Restart / Down / Logs**.
 
 ---
 
@@ -146,17 +152,16 @@ Depending on which modules you use, prepare these tools:
 | Tool | Required For | Notes |
 | :--- | :--- | :--- |
 | **Git for Windows** | Source Control, Git Graph, Merge Flow, Pull/Push | Ensure `git` is available in `PATH` |
-| **Laragon** | Local Services, PHP Switcher, Local MySQL/PostgreSQL | Configure path in **Settings -> Laragon Directory** (default `D:\laragon`) |
-| **Composer & Node.js** (`npm` / `yarn` / `pnpm`) | Running/building Laravel, React, Next.js & `+ New Project` | Optional if only using Database/Servers |
-| **Antigravity (`agy` CLI)** | AI Agent using Antigravity provider | Optional — you can also use Gemini, OpenAI, Ollama, or Custom in **Settings** |
+| **Standalone Runtimes** (`PHP`, `Node`, `Python`, `Go`, `Caddy`, `Docker`) | Local execution & containers | Optional — 1-click install directly inside **Settings → Standalone Runtime Manager** |
+| **Antigravity (`agy` CLI)** | AI Agent using Antigravity provider | Optional — you can also use Claude Code, Gemini CLI, Codex, OpenCode, Gemini, OpenAI, or Ollama |
 
 ---
 
 ## Download & Installation (Windows x64)
 
 Download the latest release from the **[Releases](../../releases)** tab:
-- **Installer (Recommended):** `kuroforge-1.0.6-setup.exe`
-- **Portable (No Install):** `KuroForge.1.0.6.exe`
+- **Installer (Recommended):** `kuroforge-1.1.0-setup.exe`
+- **Portable (No Install):** `KuroForge.1.1.0.exe`
 
 ### Windows SmartScreen Note
 Because KuroForge is currently distributed without a paid EV Code Signing certificate, Windows SmartScreen may show *"Windows protected your PC"* on first launch. Click **More info** -> **Run anyway** to proceed.

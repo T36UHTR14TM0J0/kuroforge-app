@@ -17,7 +17,7 @@
             KURO<span class="text-orange-500">FORGE</span>
           </span>
           <span class="rounded border border-zinc-800 bg-zinc-900 px-2 py-0.5 text-xs text-zinc-400">
-            v1.0.6
+            v1.1.0
           </span>
         </div>
         <div class="flex items-center gap-3 text-sm">
@@ -36,15 +36,15 @@
     <main class="mx-auto max-w-6xl px-6 py-16">
       <section class="text-center space-y-6">
         <div class="inline-flex items-center gap-2 rounded-full border border-orange-500/30 bg-orange-500/10 px-3.5 py-1 text-xs font-semibold text-orange-400">
-          Unified Dev Cockpit • Single Pane of Glass
+          Standalone Multi-Stack Dev Cockpit • Single Pane of Glass
         </div>
         <h1 class="mx-auto max-w-3xl text-4xl font-extrabold tracking-tight sm:text-5xl">
-          Stop Switching Between 4 Dev Tools Every Day.
+          One Control Plane for Code, Runtimes, APIs, Containers &amp; Servers.
         </h1>
         <p class="mx-auto max-w-2xl text-base text-zinc-400">
-          <strong>KuroForge</strong> brings together Multi-Project Workspace, Git Graph &amp; Diff,
-          AI Coding Agent, MySQL &amp; PostgreSQL Manager, Laragon Control, and Remote SSH/SFTP
-          into one fast Windows desktop app.
+          <strong>KuroForge</strong> unifies Multi-Version Runtime Management (PHP, Node, Python, Go,
+          Caddy, Docker), Monaco + Multi-Stack LSP, Git Graph, AI Coding Agent, API Client, MySQL
+          &amp; PostgreSQL Manager, and Remote SSH/SFTP into one standalone Windows desktop app.
         </p>
         <div class="flex flex-wrap justify-center gap-3 pt-2">
           <a
@@ -78,24 +78,27 @@
 
       <section id="features" class="mt-20 grid gap-5 md:grid-cols-3">
         <div class="rounded-2xl border border-zinc-800 bg-zinc-900/40 p-6 space-y-2">
-          <h3 class="text-base font-semibold text-orange-400">Workspace &amp; Git Graph</h3>
+          <h3 class="text-base font-semibold text-orange-400">Workspace, LSP &amp; Docker</h3>
           <p class="text-sm text-zinc-400">
-            Persistent multi-project tabs, Monaco Editor with PHP/Go LSP, Emmet, search &amp; replace, Side-by-Side Diff, Ctrl+P file search,
-            VS Code-style staging, SVG Git Graph, Merge Flow, and ConPTY Terminal.
+            Persistent multi-project tabs, Monaco Editor with PHP/TS/Python/Go LSP, format-on-save
+            (Pint, Prettier, gofmt, Ruff), Side-by-Side Diff, SVG Git Graph, ConPTY Terminal, and
+            per-project Docker Compose Up/Down/Logs.
           </p>
         </div>
         <div class="rounded-2xl border border-zinc-800 bg-zinc-900/40 p-6 space-y-2">
-          <h3 class="text-base font-semibold text-emerald-400">MySQL &amp; PostgreSQL</h3>
+          <h3 class="text-base font-semibold text-emerald-400">API Client &amp; Databases</h3>
           <p class="text-sm text-zinc-400">
-            Local &amp; remote DB manager with .env auto-import, schema &amp; table editor, inline
-            row CRUD, Monaco SQL runner + AI SQL helper, CSV &amp; .sql import/export.
+            Multi-framework API Client (OpenAPI sync, Next.js, FastAPI, Hono, Go, Laravel) with
+            Sanctum Browser Login, plus MySQL &amp; PostgreSQL manager with .env import, inline CRUD,
+            and AI SQL helper.
           </p>
         </div>
         <div class="rounded-2xl border border-zinc-800 bg-zinc-900/40 p-6 space-y-2">
-          <h3 class="text-base font-semibold text-sky-400">SSH, SFTP &amp; Laragon</h3>
+          <h3 class="text-base font-semibold text-sky-400">Standalone Runtimes &amp; SSH</h3>
           <p class="text-sm text-zinc-400">
-            VPS health &amp; service control, multi-command deploy scripts, interactive SSH
-            terminal, SFTP file browser, remote logs, and Laragon PHP version switcher.
+            1-click multi-version PHP, Node.js, Python, Go, Composer, Caddy (.test proxy) &amp;
+            Docker installer, visual php.ini editor, Local Services monitor, and AI-isolated SSH/SFTP
+            server deployment.
           </p>
         </div>
       </section>
@@ -106,8 +109,20 @@
         <div class="mt-6 space-y-8">
           <div>
             <div class="flex items-center gap-3">
-              <h3 class="text-base font-semibold text-orange-400">v1.0.6</h3>
-              <span class="text-xs text-zinc-500">Latest</span>
+              <h3 class="text-base font-semibold text-orange-400">v1.1.0</h3>
+              <span class="text-xs text-emerald-400 font-semibold">Latest</span>
+            </div>
+            <ul class="mt-3 space-y-2 text-sm text-zinc-300">
+              <li>&bull; <strong>Standalone Multi-Version Runtime Manager:</strong> Zero external stack required. Install and switch <strong>PHP (8.1–8.4)</strong>, <strong>Node.js (18–22)</strong>, <strong>Python (3.11–3.13)</strong>, <strong>Go (1.22–1.24)</strong>, <strong>Composer</strong>, <strong>Caddy</strong>, and <strong>Docker Desktop</strong> into <code>~/KuroForge/runtime/</code> with a visual <strong>PHP Extensions &amp; php.ini Editor</strong>.</li>
+              <li>&bull; <strong>Caddy .test Proxy &amp; Local Services Monitor:</strong> Automatic Caddy reverse proxy for local <code>.test</code> domains and a top-bar <strong>Local Services</strong> status monitor (MySQL, PostgreSQL, Redis, Caddy, Docker).</li>
+              <li>&bull; <strong>Docker Compose Panel &amp; Multi-Stack Templates:</strong> Per-project Docker Compose Up/Restart/Down/Logs, unified stack adapter + Python <code>.venv</code>/Ruff/Pyright support, and new <strong>Vue + Vite</strong>, <strong>Hono API</strong>, <strong>FastAPI</strong>, and <strong>Go Gin</strong> templates.</li>
+              <li>&bull; <strong>Multi-Framework API Client &amp; Security Hardening:</strong> Live OpenAPI/Swagger sync &amp; static route discovery across Next.js, Express/Hono/Fastify, FastAPI/Flask, and Go, plus automatic <strong>Secret Redaction</strong> and path/URL guards.</li>
+            </ul>
+          </div>
+
+          <div>
+            <div class="flex items-center gap-3">
+              <h3 class="text-base font-semibold text-sky-400">v1.0.6</h3>
             </div>
             <ul class="mt-3 space-y-2 text-sm text-zinc-300">
               <li>&bull; <strong>Workspace Git &amp; Source Control:</strong> Commit, Commit &amp; Push, and <strong>AI Msg</strong> directly in <code>Changes</code> (logged to History), Publish Branch &amp; Sync Changes, upstream-mismatch push fix, 60s remote timeout, and clean standardized error banners.</li>
@@ -192,15 +207,15 @@
         </p>
         <ul class="mt-4 grid gap-2 text-sm text-zinc-300 sm:grid-cols-2">
           <li>• <strong>Git for Windows</strong> — Source Control, Git Graph &amp; Merge Flow</li>
-          <li>• <strong>Laragon</strong> — Local Apache/Nginx/MySQL/PostgreSQL &amp; PHP Switcher</li>
-          <li>• <strong>Composer &amp; Node.js</strong> — Scaffolding &amp; Run/Build commands</li>
-          <li>• <strong>Antigravity (<code>agy</code> CLI)</strong> — Or use Gemini / OpenAI / Ollama</li>
+          <li>• <strong>Standalone Runtimes</strong> — 1-click install PHP, Node, Python, Go, Caddy &amp; Docker inside Settings</li>
+          <li>• <strong>No External Stack Required</strong> — Built-in Runtime Manager &amp; Local Services monitor</li>
+          <li>• <strong>AI Providers</strong> — Antigravity (<code>agy</code>), Claude Code, Gemini CLI, Codex, OpenCode, or API Key</li>
         </ul>
       </section>
     </main>
 
     <footer class="border-t border-zinc-800/80 py-8 text-center text-xs text-zinc-500">
-      KuroForge v1.0.6 • Built by Teguh Triatmojo
+      KuroForge v1.1.0 • Built by Teguh Triatmojo
     </footer>
   </body>
 </html>
