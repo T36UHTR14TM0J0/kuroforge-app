@@ -1,8 +1,8 @@
 # KuroForge — Standalone Multi-Stack Dev Cockpit
 
-**One desktop control plane for multi-version runtimes, local coding, Docker Compose, API testing, databases, AI workflows, and remote SSH/SFTP servers — with zero external stack dependencies.**
+**One desktop control plane for multi-version runtimes, local databases & Redis, code editing, Git cloning & source control, API testing, AI workflows, and remote SSH/SFTP servers — 100% standalone with zero external stack or Docker required.**
 
-Built by **Teguh Triatmojo** • `v1.1.0` • Windows 10/11 (x64)
+Built by **Teguh Triatmojo** • `v1.2.0` • Windows 10/11 (x64)
 
 ![KuroForge Promo](screenshots/promo.gif)
 
@@ -18,9 +18,9 @@ Built by **Teguh Triatmojo** • `v1.1.0` • Windows 10/11 (x64)
 
 ```mermaid
 flowchart LR
-  P["1. Projects & + New Project"] --> W["2. Workspace (Monaco + LSP + Docker Compose)"]
+  P["1. Projects (+ New & Clone Repo)"] --> W["2. Workspace (Monaco + LSP + Git)"]
   W --> AI["AI Agent (Secret-Redacted & Commit)"]
-  W --> R["3. Standalone Runtime & Local Services"]
+  W --> SV["3. Services (Start All, DBs, Redis, Runtimes)"]
   W --> D["4. Database (MySQL & PostgreSQL)"]
   D -. "100% Manual Boundary (Zero AI)" .-> S["5. Remote Servers (SSH, SFTP, Deploy)"]
 ```
@@ -51,6 +51,13 @@ Full-stack developers constantly context-switch between **VS Code**, local stack
 ---
 
 ## What's New
+
+### v1.2.0
+- **Dedicated `Services` Sidebar Page (Laragon-Style Control Plane):** Separated local services & runtimes out of Settings into a full-screen control plane with **Start All / Stop All**, **Open Runtime Folder**, **Service Logs Viewer** (with Refresh & Copy), and instant port status indicators.
+- **100% Portable Databases, Redis & pnpm (Zero-UAC):** Added official portable ZIP installers directly into `~/KuroForge/runtime/` for **MySQL / MariaDB (`11.4`, `10.11`)**, **PostgreSQL (`17`, `16`, `15`, `18`)**, **Redis (`tporadowski/redis`)**, and **pnpm** — complete with isolated data directories under `runtime/data/`, automatic first-run DB initialization, multi-version switching, and automatic terminal `PATH` injection.
+- **GitHub Desktop-Style `Clone Repo`:** Added a **Clone Repo** modal in **Projects** supporting HTTPS and SSH URLs, automatic folder name extraction, Workspace Root / Browse folder selection, optional branch checkout, live `git clone --progress` streaming, and automatic workspace registration.
+- **Smart Install UI & Database Quick-Start:** Hides install buttons for already-installed tools/versions, adds a 1-click **Start MySQL / PostgreSQL** action inside the Database error banner with live top-bar status sync, and removes local Docker dependencies for a lighter standalone workflow.
+- **Performance & Security Hardening:** Optimized local service status checks from ~4s to `< 50ms` via concurrent TCP port probing, switched log tailing to read only the last 64 KB, enforced HTTPS-only archive downloads with extended 10-minute timeouts, cleaned up incomplete extraction folders on failure, and validated IPC inputs.
 
 ### v1.1.0
 - **Standalone Multi-Version Runtime Manager:** Zero Laragon or external stack required. Install and switch multiple versions of **PHP (8.1–8.4)**, **Node.js (18–22)**, **Python (3.11–3.13)**, **Go (1.22–1.24)**, **Composer**, **Caddy**, and **Docker Desktop** directly into `~/KuroForge/runtime/`, complete with a visual **PHP Extensions & `php.ini` Editor** and automatic `PATH` injection.
@@ -95,8 +102,9 @@ See all releases on the **[Releases](../../releases)** tab.
 ---
 ## Core Modules
 
-### 1. Multi-Project Dashboard & `+ New Project` Wizard
+### 1. Multi-Project Dashboard, `+ New Project` & `Clone Repo`
 - Multi-root workspace scanner with live Git status (branch, dirty count, ahead/behind).
+- **Clone Repository (GitHub Desktop-Style):** Clone HTTPS/SSH repositories with auto-detected folder names, optional branch checkout, and live `git clone --progress` streaming.
 - Built-in `+ New Project` scaffolding for **AI Prompt**, **Laravel**, **Laravel + React**, **Next.js**, **React + Vite**, **Vue + Vite**, **Hono API**, **FastAPI**, **Go**, and **Go Gin**.
 - Automatic JS package manager selection, database provisioning (**MySQL / PostgreSQL / SQLite** + auto-migrate), and Gitflow (`dev` branch) setup.
 
@@ -127,11 +135,11 @@ See all releases on the **[Releases](../../releases)** tab.
 - **SFTP File Browser**: Browse directories, edit config files (`.env`, Nginx), upload, download, create folders, and delete.
 - **Remote Logs**: Tail server logs with presets and 1-click Copy Log.
 
-### 5. Standalone Runtime Manager, Caddy Proxy & Docker Compose
-- **Multi-Version Runtime Manager (`~/KuroForge/runtime/`)**: 1-click install & active version switching for PHP (`8.1–8.4`), Node.js (`18–22`), Python (`3.11–3.13`), Go (`1.22–1.24`), Composer, Caddy, and Docker Desktop.
-- **PHP Extensions & `php.ini` Editor**: Toggle extensions (`curl`, `gd`, `intl`, `mbstring`, `pdo_mysql`, `pdo_pgsql`, `pdo_sqlite`, `zip`, etc.) and edit INI directives visually.
-- **Caddy `.test` Local Proxy & Local Services**: Automatic reverse proxy for `.test` domains and a top-bar **Local Services** status monitor (MySQL, PostgreSQL, Redis, Caddy, Docker).
-- **Docker Compose Panel**: Auto-detects `compose.yml` / `docker-compose.yml` per project for **Up / Restart / Down / Logs**.
+### 5. Dedicated `Services` Control Plane & Caddy `.test` Proxy
+- **Start All / Stop All & Service Logs:** Manage **MySQL / MariaDB (`:3306`)**, **PostgreSQL (`:5432`)**, and **Redis (`:6379`)** with 1-click portable ZIP installation, automatic data initialization under `~/KuroForge/runtime/data/`, version switching, and live log viewing.
+- **Multi-Version Runtime Manager (`~/KuroForge/runtime/`):** 1-click install & active version switching for PHP (`8.1–8.4`), Node.js (`18–22`), pnpm, Python (`3.11–3.13`), Go (`1.22–1.24`), Composer, and Caddy.
+- **PHP Extensions & `php.ini` Editor:** Toggle extensions (`curl`, `gd`, `intl`, `mbstring`, `pdo_mysql`, `pdo_pgsql`, `pdo_sqlite`, `zip`, etc.) and edit INI directives visually.
+- **Caddy `.test` Local Proxy & Quick-Toggle Popover:** Automatic reverse proxy for `.test` domains and a top-bar **Services** popover for instant Start/Stop from anywhere in the app.
 
 ---
 
@@ -151,8 +159,8 @@ Depending on which modules you use, prepare these tools:
 
 | Tool | Required For | Notes |
 | :--- | :--- | :--- |
-| **Git for Windows** | Source Control, Git Graph, Merge Flow, Pull/Push | Ensure `git` is available in `PATH` |
-| **Standalone Runtimes** (`PHP`, `Node`, `Python`, `Go`, `Caddy`, `Docker`) | Local execution & containers | Optional — 1-click install directly inside **Settings → Standalone Runtime Manager** |
+| **Git for Windows** | Source Control, Clone Repo, Git Graph, Merge Flow, Pull/Push | Ensure `git` is available in `PATH` |
+| **Standalone Services & Runtimes** (`MySQL/MariaDB`, `PostgreSQL`, `Redis`, `PHP`, `Node`, `pnpm`, `Python`, `Go`, `Caddy`) | Local databases & execution | 100% Portable ZIP — 1-click install inside the **Services** sidebar page |
 | **Antigravity (`agy` CLI)** | AI Agent using Antigravity provider | Optional — you can also use Claude Code, Gemini CLI, Codex, OpenCode, Gemini, OpenAI, or Ollama |
 
 ---
@@ -160,8 +168,8 @@ Depending on which modules you use, prepare these tools:
 ## Download & Installation (Windows x64)
 
 Download the latest release from the **[Releases](../../releases)** tab:
-- **Installer (Recommended):** `kuroforge-1.1.0-setup.exe`
-- **Portable (No Install):** `KuroForge.1.1.0.exe`
+- **Installer (Recommended):** `kuroforge-1.2.0-setup.exe`
+- **Portable (No Install):** `KuroForge 1.2.0.exe`
 
 ### Windows SmartScreen Note
 Because KuroForge is currently distributed without a paid EV Code Signing certificate, Windows SmartScreen may show *"Windows protected your PC"* on first launch. Click **More info** -> **Run anyway** to proceed.
