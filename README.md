@@ -2,7 +2,7 @@
 
 **One desktop control plane for multi-version runtimes, local databases & Redis, code editing, Git cloning & source control, API testing, AI workflows, and remote SSH/SFTP servers — 100% standalone with zero external stack or Docker required.**
 
-Built by **Teguh Triatmojo** • `v1.2.0` • Windows 10/11 (x64)
+Built by **Teguh Triatmojo** • `v1.2.1` • Windows 10/11 (x64)
 
 ![KuroForge Promo](screenshots/promo.gif)
 
@@ -51,6 +51,10 @@ Full-stack developers constantly context-switch between **VS Code**, local stack
 ---
 
 ## What's New
+
+### v1.2.1
+- **Live Terminal Runtime Switching (`current` Junction):** Added zero-UAC directory junctions (`~/KuroForge/runtime/<tool>/current`) so switching PHP, Node.js, Python, Go, MySQL, or PostgreSQL versions in **Services** immediately takes effect in already-open terminals (including `composer`) without restarting tabs.
+- **Cleaner Version Selector UX:** Collapsed the secondary version-install dropdown behind a **`+ Versi`** button once a multi-version runtime is installed, leaving only a single clear **Active Version** selector.
 
 ### v1.2.0
 - **Dedicated `Services` Sidebar Page (Laragon-Style Control Plane):** Separated local services & runtimes out of Settings into a full-screen control plane with **Start All / Stop All**, **Open Runtime Folder**, **Service Logs Viewer** (with Refresh & Copy), and instant port status indicators.
@@ -168,8 +172,8 @@ Depending on which modules you use, prepare these tools:
 ## Download & Installation (Windows x64)
 
 Download the latest release from the **[Releases](../../releases)** tab:
-- **Installer (Recommended):** `kuroforge-1.2.0-setup.exe`
-- **Portable (No Install):** `KuroForge 1.2.0.exe`
+- **Installer (Recommended):** `kuroforge-1.2.1-setup.exe`
+- **Portable (No Install):** `KuroForge 1.2.1.exe`
 
 ### Windows SmartScreen Note
 Because KuroForge is currently distributed without a paid EV Code Signing certificate, Windows SmartScreen may show *"Windows protected your PC"* on first launch. Click **More info** -> **Run anyway** to proceed.
