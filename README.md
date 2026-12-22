@@ -2,7 +2,7 @@
 
 **One desktop control plane for local coding, Git Graph, databases, Laragon, and remote SSH/SFTP servers.**
 
-Built by **Teguh Triatmojo** • `v1.0.5` • Windows 10/11 (x64)
+Built by **Teguh Triatmojo** • `v1.0.6` • Windows 10/11 (x64)
 
 ![KuroForge Promo](screenshots/promo.gif)
 
@@ -51,6 +51,11 @@ Full-stack developers constantly context-switch between **VS Code**, **Laragon**
 ---
 
 ## What's New
+
+### v1.0.6
+- **Workspace Git & Source Control:** moved Git Flow into the `Changes` tab with **AI Msg**, **Commit**, **Commit & Push**, and automatic **History** logging, added **Publish Branch** / **Sync Changes**, fixed upstream-mismatch pushes (e.g. `bangga/main`), fixed unpushed commit detection, increased remote Git timeout to 60s, and standardized clean error messages across Workspace.
+- **AI Agent Panel:** added clean Markdown rendering (headings, lists, blockquotes, fenced code blocks, copy button), strict anti-overflow panel constraints, and **Resend prompt** / **Retry** buttons.
+- **Remote Servers (Live Log & Auto Deploy):** added real-time step-by-step deploy progress & SSH output streaming, plus opt-in **Auto Deploy on Push** with searchable **Local Project** & **Branch Guard** (`SearchSelect`), concurrency locking, and History logging.
 
 ### v1.0.5
 - **API Client (Mini-Postman + AI):** dedicated sidebar module with Live Server Sync (`prepareLaravelServe`, `prepareProjectProxy`, Laragon `.test`, 1-click **Run** / **Start Server & Send**), Auto-Scan Routes (up to 1,000 routes), **Browser Login** (Laravel Sanctum / Session Cookie / SSO with automatic `Origin`, `Referer`, and `X-XSRF-TOKEN`), `multipart/form-data` file uploads, Multi-Environment manager, `Ignore SSL`, Binary/Image preview & download, Folder grouping, Collection Runner, Assertions, JSON Variable Extractor, Import/Export (cURL, Postman v2.x, OpenAPI/Swagger), Response Diff, AI Fill Body, AI Diagnose, AI Generate Test, AI Docs, and Edge-Case Security Probe.
@@ -150,8 +155,8 @@ Depending on which modules you use, prepare these tools:
 ## Download & Installation (Windows x64)
 
 Download the latest release from the **[Releases](../../releases)** tab:
-- **Installer (Recommended):** `kuroforge-1.0.5-setup.exe`
-- **Portable (No Install):** `KuroForge.1.0.5.exe`
+- **Installer (Recommended):** `kuroforge-1.0.6-setup.exe`
+- **Portable (No Install):** `KuroForge.1.0.6.exe`
 
 ### Windows SmartScreen Note
 Because KuroForge is currently distributed without a paid EV Code Signing certificate, Windows SmartScreen may show *"Windows protected your PC"* on first launch. Click **More info** -> **Run anyway** to proceed.
