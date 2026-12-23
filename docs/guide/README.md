@@ -14,16 +14,11 @@ Instead of juggling separate tools — Laragon/XAMPP, VS Code, Postman, Navicat/
 
 ---
 
-## Workflow Overview
+## Workflow & Architecture Overview
 
-```text
-1. Projects Dashboard   ──►  Scan multi-root Git repos, Clone Repo, or + New Project Studio
-2. Services & Runtimes  ──►  Start All DBs/Redis/Caddy & switch PHP/Node/Python/Go live
-3. Workspace            ──►  Monaco + LSP, Git Diff/Graph/Merge, ConPTY Terminal, AI Agent
-4. API Client           ──►  OpenAPI sync, auto-scan routes, Browser Login, Collection Runner
-5. Database Manager     ──►  Object tree, SSH Tunnel Pool, Inline Grid Edit, Monaco SQL
-6. Remote Servers       ──►  Manual SSH/SFTP, Deploy Scripts & Auto Deploy on Push
-```
+![KuroForge Architecture Flow](../assets/flow-architecture.gif)
+
+![KuroForge Developer Workflow](../assets/flow-workflow.gif)
 
 ---
 
