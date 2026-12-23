@@ -1,35 +1,51 @@
 # Projects & New Project Studio
 
-The **Projects** dashboard scans all configured Workspace Roots and displays live Git status (active branch, modified/untracked file count, and ahead/behind counters) across your repositories.
+The **Projects** view is your entry point for managing existing repositories, cloning remote repos, and scaffolding new full-stack applications with AI-assisted blueprints.
 
 ---
 
-## 1. Clone Repository (GitHub Desktop-Style)
+## 1. Projects Dashboard
 
-Click **Clone Repo** on the Projects dashboard to clone any repository:
-- Supports **HTTPS** and **SSH** URLs with automatic folder name extraction.
-- Choose a registered **Workspace Root** or browse to any custom destination folder.
-- Optionally specify a target **branch** to checkout.
-- Displays live `git clone --progress` output and automatically registers the project in your workspace.
+KuroForge automatically scans every folder registered in **Settings → Workspace Roots**:
+- **Live Git Badges:** Each project card shows its active branch, dirty file count (modified/untracked), and ahead/behind commit counters relative to upstream.
+- **Instant Workspace Launch:** Click any project to open it in **Workspace** (projects already open in tabs keep their running terminals, dev servers, and AI tasks alive).
 
 ---
 
-## 2. Full-Screen New Project Studio
+## 2. Clone Repository (GitHub Desktop-Style)
 
-Click **+ New Project** to open the split-pane **New Project Studio** (`v1.3.0`):
+Click **Clone Repo** on the Projects toolbar to clone any remote repository:
 
-### Prompt-First Idea Builder
-- Describe what you want to build (with quick idea chips and auto-growing inputs).
-- **Live Blueprint (`PLAN.md`)**: Generate an AI-powered project roadmap directly in the Studio, preview or edit it before provisioning, and watch the real-time provisioning timeline.
+1. **Repository URL:** Paste an **HTTPS** or **SSH** URL. KuroForge automatically extracts the repository folder name.
+2. **Destination:** Pick one of your registered **Workspace Roots** or click **Browse** to choose a custom folder.
+3. **Branch (Optional):** Specify a branch to checkout immediately after cloning.
+4. **Live Progress:** Watch real-time `git clone --progress` output. Once complete, the repository is automatically registered and ready to open in **Workspace**.
 
-### Stack Presets & Add-Ons
-- **Supported Stacks:** AI Prompt, **Laravel**, **Laravel + React**, **Next.js**, **React + Vite**, **Vue + Vite**, **Hono API**, **FastAPI**, **Go**, and **Go Gin**.
-- **Stack Add-Ons:** Toggle extras like `Filament`, `Pest`, `Sanctum`, `shadcn/ui`, `Lucide`, and `Docker`.
-- **Presets:** Reuse `Last Used` settings or pick stack-specific presets.
+---
 
-### Live Runtime & Database Pills
-- See active runtime and database service status right inside the Studio, with **1-click Start** if MySQL or PostgreSQL is not running yet.
-- Configure JS package manager (`pnpm` / `npm`), database provisioning (**MySQL / PostgreSQL / SQLite** + auto-create DB & migrate), and collapsible **Git / Docs setup** (`AGENTS.md`, `README.md`, `dev` branch, remote URL).
+## 3. Full-Screen New Project Studio (`v1.3.0`)
 
-### Kickstart Handoff
-Once provisioning finishes, KuroForge opens the project in **Workspace** and hands off your `PLAN.md` milestones directly into the **AI Agent Blueprint Roadmap**.
+Click **+ New Project** to launch the split-pane **New Project Studio**.
+
+### Left Pane — Project & Stack Configuration
+1. **Prompt-First Idea Builder:**
+   - Describe what you want to build in plain language, or click **quick idea chips** to populate a starting prompt (inputs auto-grow as you type).
+2. **Live Runtime & Database Status Pills:**
+   - See whether `PHP`, `Node`, `Python`, `Go`, `MySQL`, and `PostgreSQL` are installed and running right inside the Studio.
+   - If a database service is stopped, click the **1-click Start** action directly on the status pill.
+3. **Stack Templates & Presets:**
+   - Choose from **AI Prompt**, **Laravel**, **Laravel + React**, **Next.js**, **React + Vite**, **Vue + Vite**, **Hono API**, **FastAPI**, **Go**, or **Go Gin**.
+   - Load **`Last Used`** settings or stack-specific presets to avoid repeating configuration.
+4. **Stack Add-Ons:**
+   - Toggle optional packages/tooling such as **`Filament`**, **`Pest`**, **`Sanctum`**, **`shadcn/ui`**, **`Lucide`**, and **`Docker`**.
+5. **Package Manager & Database Provisioning:**
+   - Select JS package manager (`pnpm` / `npm`).
+   - Select database (`MySQL`, `PostgreSQL`, or `SQLite`) with automatic database creation and initial migration.
+6. **Collapsible Git & Docs Setup:**
+   - Optionally initialize `AGENTS.md`, `README.md`, a `dev` branch (Gitflow), and a remote Git URL.
+
+### Right Pane — Live Blueprint (`PLAN.md`) & Provisioning Timeline
+- **Generate Blueprint:** Click to let AI draft a structured `PLAN.md` milestone roadmap based on your prompt and chosen stack.
+- **Preview & Edit:** Review or edit the `PLAN.md` Markdown directly before provisioning.
+- **Provisioning Timeline:** Watch each scaffolding step (tool preflight, project creation, dependencies, DB setup, Git init, `PLAN.md` write) execute in real time.
+- **Kickstart Handoff:** When provisioning finishes, KuroForge opens the project in **Workspace** and loads `PLAN.md` into the **AI Agent Blueprint Roadmap** so you can start executing milestones immediately.

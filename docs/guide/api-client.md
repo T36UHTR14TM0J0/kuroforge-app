@@ -1,40 +1,50 @@
-# API Client
+# API Client (Mini-Postman + AI)
 
-The **API Client** is a project-aware, built-in Postman alternative enhanced with live server sync, browser-based session login, and AI helpers.
+The **API Client** is a built-in, project-aware HTTP client designed to replace external Postman workflows with live local server integration, route scanning, Sanctum/SSO Browser Login, and AI testing helpers.
 
 ---
 
-## 1. Live Server Sync & Route Discovery
+## 1. Live Server Sync & Auto-Scan Routes
 
-- **Auto-Detect Active Project URL:** Syncs with running dev servers, `.env APP_URL`, or Caddy `.test` domains.
-- **1-Click Start Server & Send:** If the project server isn't running yet, start it directly from the API Client before sending.
-- **Multi-Framework Route & OpenAPI Sync:**
-  - Live **OpenAPI / Swagger** sync (`/openapi.json`, `/api-json`, `/swagger/doc.json`).
-  - Static & CLI route discovery for **Laravel** (`php artisan route:list --json` + `routes/*.php`), **Next.js App Router**, **Express / Hono / Fastify**, **FastAPI / Flask**, and **Go Gin / Echo / Fiber** (up to 1,000 routes).
+### Live Server Sync
+- Automatically detects the active project's URL and port from `Workspace` (`php artisan serve`, App Server, `.env APP_URL`, or Caddy `.test` domain).
+- Displays live running status and provides a **1-click `Run` / `Start Server & Send`** action if the server is offline.
+
+### Multi-Framework Route & OpenAPI Discovery
+Scan up to **1,000 routes** with instant method filtering and search:
+- **Live OpenAPI / Swagger Sync:** Fetches `/openapi.json`, `/api-json`, or `/swagger/doc.json` (plus local spec files).
+- **Static & CLI Scanners:**
+  - **Laravel:** `php artisan route:list --json` and static `routes/api.php` / `routes/web.php`
+  - **JavaScript / TypeScript:** Next.js App Router, Express, Hono, Fastify
+  - **Python:** FastAPI, Flask
+  - **Go:** Gin, Echo, Fiber
 
 ---
 
 ## 2. Authentication & Browser Login
 
-- **Bearer Token** with automatic `{{token}}` variable extraction.
-- **Basic Auth** & **API Key** (Header or Query).
-- **Browser Login (Sanctum / Cookie / SSO):** Opens an interactive login window, captures session cookies & storage tokens automatically, and injects `Origin`, `Referer`, and `X-XSRF-TOKEN` headers on subsequent requests.
+| Auth Type | Details |
+| --- | --- |
+| **Bearer Token** | Supports `{{token}}` environment variables & automatic token capture |
+| **Basic Auth** | Standard username/password header encoding |
+| **API Key** | Inject into Request Header or Query Parameter |
+| **Browser Login (Sanctum / Cookie / SSO)** | Opens an interactive login window, captures session cookies & storage tokens automatically, and sends `Origin`, `Referer`, and `X-XSRF-TOKEN` on subsequent requests |
 
 ---
 
-## 3. Requests, Environments & Testing
+## 3. Payloads, Environments & Collection Runner
 
-- **Payloads:** JSON, raw text, query params, headers, and `multipart/form-data` with native file picker.
-- **Multi-Environment Manager:** Switch between `Local`, `Staging`, and `Production` variables, plus an `Ignore SSL` toggle for self-signed dev certs.
-- **Collections, Assertions & Runner:** Group requests into folders, define assertions (`Status`, `JSON Path`, `Max ms`), extract JSON variables, compare responses with **Response Diff**, and run full collections with the **Collection Runner**.
-- **Import / Export:** Supports **cURL**, **Postman v2.x**, and **OpenAPI / Swagger**.
-- **Binary / Image Preview:** View image responses inline or download binary payloads.
+- **Request Body:** JSON (Monaco Editor), Raw, Query Params, Headers, and `multipart/form-data` with native file picker.
+- **Multi-Environment Manager:** Switch between `Local`, `Staging`, and `Production` variables, plus an **`Ignore SSL`** toggle for self-signed local certificates.
+- **Collections & Assertions:** Organize requests into folders, add Assertions (`Status`, `JSON Path`, `Max ms`), extract JSON response variables, compare responses with **Response Diff**, and run folders/collections via **Collection Runner**.
+- **Binary / Image Preview:** View image responses inline or download binary files.
+- **Import / Export:** Import or export **cURL**, **Postman v2.x**, and **OpenAPI / Swagger**.
 
 ---
 
-## 4. AI-Assisted API Tools
+## 4. AI-Assisted API Helpers
 
-- **AI Fill Body:** Generates realistic JSON payloads by reading controller/validation rules.
-- **AI Diagnose:** Explains 4xx/5xx error responses and suggests fixes.
-- **AI Generate Test & Docs:** Creates automated test assertions or endpoint documentation.
-- **Edge-Case Security Probe:** Checks common input/auth edge cases on local endpoints.
+- **AI Fill Body:** Reads controller validation rules to generate realistic JSON request payloads.
+- **AI Diagnose:** Analyzes 4xx/5xx responses and suggests backend/request fixes.
+- **AI Generate Test & AI Docs:** Generates assertions or endpoint documentation automatically.
+- **Edge-Case Security Probe:** Tests common input and authorization edge cases against local endpoints.
