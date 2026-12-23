@@ -14,11 +14,11 @@ Instead of juggling separate tools — Laragon/XAMPP, VS Code, Postman, Navicat/
 
 ---
 
-## Workflow & Architecture Overview
+## Comparison & Key Advantages
 
-![KuroForge Architecture Flow](../assets/flow-architecture.gif)
+![KuroForge vs 6+ Separate Dev Tools](../assets/promo-comparison.gif)
 
-![KuroForge Developer Workflow](../assets/flow-workflow.gif)
+![Why Developers Switch to KuroForge](../assets/promo-advantages.gif)
 
 ---
 

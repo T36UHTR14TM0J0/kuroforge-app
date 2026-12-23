@@ -16,11 +16,11 @@ Built by **Teguh Triatmojo** • `v1.3.0` • Windows 10/11 (x64)
 
 ---
 
-## Architecture & End-to-End Workflow
+## Why KuroForge? (Comparison & Advantages)
 
-![KuroForge Local-to-Prod Architecture](docs/assets/flow-architecture.gif)
+![KuroForge vs 6+ Separate Dev Tools](docs/assets/promo-comparison.gif)
 
-![KuroForge End-to-End Developer Workflow](docs/assets/flow-workflow.gif)
+![Why Developers Switch to KuroForge](docs/assets/promo-advantages.gif)
 
 ---
 
