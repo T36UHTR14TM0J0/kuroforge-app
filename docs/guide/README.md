@@ -14,11 +14,9 @@ Instead of juggling separate tools — Laragon/XAMPP, VS Code, Postman, Navicat/
 
 ---
 
-## Comparison & Key Advantages
+## Overview, Comparison & Key Advantages
 
-![KuroForge vs 6+ Separate Dev Tools](../assets/promo-comparison.gif)
-
-![Why Developers Switch to KuroForge](../assets/promo-advantages.gif)
+![KuroForge Showcase](../assets/kuroforge-showcase.gif)
 
 ---
 

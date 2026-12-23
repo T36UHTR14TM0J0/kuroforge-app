@@ -6,21 +6,13 @@ Built by **Teguh Triatmojo** • `v1.3.0` • Windows 10/11 (x64)
 
 **[Landing Page](https://t36uhtr14tm0j0.github.io/kuroforge-app/)** • **[Full Documentation](https://t36uhtr14tm0j0.github.io/kuroforge-app/guide/)** • **[Download Latest Release](../../releases)**
 
-![KuroForge Promo](screenshots/promo.gif)
+![KuroForge Showcase — Overview, Comparison & Advantages](docs/assets/kuroforge-showcase.gif)
 
 ---
 
 ### Product Walkthrough
 
 ![KuroForge Demo](screenshots/demo-v2.gif)
-
----
-
-## Why KuroForge? (Comparison & Advantages)
-
-![KuroForge vs 6+ Separate Dev Tools](docs/assets/promo-comparison.gif)
-
-![Why Developers Switch to KuroForge](docs/assets/promo-advantages.gif)
 
 ---
 
