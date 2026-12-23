@@ -16,6 +16,10 @@ Instead of juggling separate tools — Laragon/XAMPP, VS Code, Postman, Navicat/
 
 ## Overview, Comparison & Key Advantages
 
+<video controls playsinline preload="metadata" style="width:100%;border-radius:12px;border:1px solid #27272a">
+  <source src="../assets/kuroforge-showcase.webm" type="video/webm" />
+</video>
+
 ![KuroForge Showcase](../assets/kuroforge-showcase.gif)
 
 ---
