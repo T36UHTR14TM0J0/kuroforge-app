@@ -1,15 +1,16 @@
 <!doctype html>
-<html lang="en" class="dark">
+<html lang="en" class="dark scroll-smooth">
   <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <title>KuroForge — Unified Dev Cockpit</title>
+    <title>KuroForge — Standalone Multi-Stack Dev Cockpit</title>
     <script src="https://cdn.tailwindcss.com"></script>
   </head>
   <body class="bg-zinc-950 text-zinc-100 antialiased selection:bg-orange-500/30">
-    <header class="border-b border-zinc-800/80 bg-zinc-950/90 backdrop-blur">
+    <!-- Top Navbar -->
+    <header class="sticky top-0 z-40 border-b border-zinc-800/80 bg-zinc-950/90 backdrop-blur">
       <div class="mx-auto flex max-w-6xl items-center justify-between px-6 py-4">
-        <div class="flex items-center gap-2.5">
+        <a href="#" class="flex items-center gap-2.5">
           <div class="flex h-8 w-8 items-center justify-center rounded-lg bg-gradient-to-br from-orange-500 to-rose-600 font-bold text-white shadow">
             K
           </div>
@@ -19,24 +20,27 @@
           <span class="rounded border border-zinc-800 bg-zinc-900 px-2 py-0.5 text-xs text-zinc-400">
             v1.3.0
           </span>
-        </div>
-        <div class="flex items-center gap-3 text-sm">
-          <a href="#features" class="text-zinc-400 hover:text-zinc-100">Features</a>
-          <a href="#security" class="text-zinc-400 hover:text-zinc-100">Security</a>
+        </a>
+        <nav class="flex items-center gap-5 text-sm">
+          <a href="#features" class="hidden text-zinc-400 hover:text-zinc-100 sm:inline">Features</a>
+          <a href="./guide/" class="text-zinc-300 hover:text-orange-400 font-medium">Docs</a>
+          <a href="./guide/#/releases" class="hidden text-zinc-400 hover:text-zinc-100 md:inline">Releases</a>
+          <a href="#security" class="hidden text-zinc-400 hover:text-zinc-100 sm:inline">Security</a>
           <a
             href="https://github.com/T36UHTR14TM0J0/kuroforge-app/releases"
             class="rounded-lg bg-orange-500 px-4 py-1.5 font-semibold text-white hover:bg-orange-600"
           >
             Download
           </a>
-        </div>
+        </nav>
       </div>
     </header>
 
-    <main class="mx-auto max-w-6xl px-6 py-16">
-      <section class="text-center space-y-6">
+    <main class="mx-auto max-w-6xl px-6 py-14">
+      <!-- Hero -->
+      <section class="space-y-6 text-center">
         <div class="inline-flex items-center gap-2 rounded-full border border-orange-500/30 bg-orange-500/10 px-3.5 py-1 text-xs font-semibold text-orange-400">
-          Standalone Multi-Stack Dev Cockpit • Single Pane of Glass
+          Standalone Multi-Stack Dev Cockpit • Windows 10/11 (x64)
         </div>
         <h1 class="mx-auto max-w-3xl text-4xl font-extrabold tracking-tight sm:text-5xl">
           One Control Plane for Code, Runtimes, Databases, APIs &amp; Servers.
@@ -44,8 +48,8 @@
         <p class="mx-auto max-w-2xl text-base text-zinc-400">
           <strong>KuroForge</strong> unifies a Laragon-style <strong>Services</strong> control plane
           (Portable MySQL/MariaDB, PostgreSQL, Redis, PHP, Node, pnpm, Python, Go, Caddy),
-          GitHub Desktop-style <strong>Clone Repo</strong>, Monaco + Multi-Stack LSP, AI Coding Agent,
-          API Client, Database Manager, and Remote SSH/SFTP into one standalone Windows desktop app.
+          <strong>New Project Studio</strong>, Monaco + LSP, AI Coding Agent, API Client,
+          Navicat-style Database Manager, and Remote SSH/SFTP into one standalone desktop app.
         </p>
         <div class="flex flex-wrap justify-center gap-3 pt-2">
           <a
@@ -55,72 +59,199 @@
             Download for Windows (x64)
           </a>
           <a
-            href="#features"
+            href="./guide/"
             class="rounded-xl border border-zinc-800 bg-zinc-900 px-6 py-3 text-sm font-semibold text-zinc-200 hover:bg-zinc-800"
           >
-            Explore Features
+            Read Full Docs &rarr;
           </a>
         </div>
+
+        <!-- Hero Media -->
         <div class="mx-auto mt-8 max-w-4xl overflow-hidden rounded-2xl border border-zinc-800 bg-zinc-900/50 shadow-2xl">
           <img
             src="./assets/promo.gif"
-            alt="KuroForge Promotional Animation"
+            alt="KuroForge Promotional Preview"
             class="w-full"
           />
         </div>
         <div class="mx-auto mt-6 max-w-4xl overflow-hidden rounded-2xl border border-zinc-800 bg-zinc-900/50 shadow-2xl">
           <img
             src="./assets/demo.gif"
-            alt="KuroForge Animated Workflow Demo"
+            alt="KuroForge Workflow Demo"
             class="w-full"
           />
         </div>
       </section>
 
-      <section id="features" class="mt-20 grid gap-5 md:grid-cols-3">
-        <div class="rounded-2xl border border-zinc-800 bg-zinc-900/40 p-6 space-y-2">
-          <h3 class="text-base font-semibold text-orange-400">Workspace, AI Agent &amp; Terminal</h3>
-          <p class="text-sm text-zinc-400">
-            Persistent workspace sessions, File Watcher, Auto-Save, Image/SVG preview, Symbol
-            Outline (<code>Ctrl+Shift+O</code>), inline gutter diff &amp; Hunk Stage/Revert, AI
-            Agent with file/template attachments &amp; <code>@file</code> mentions, plus smart
-            ConPTY Terminal with file paste &amp; clickable links.
-          </p>
-        </div>
-        <div class="rounded-2xl border border-zinc-800 bg-zinc-900/40 p-6 space-y-2">
-          <h3 class="text-base font-semibold text-emerald-400">API Client &amp; Databases</h3>
-          <p class="text-sm text-zinc-400">
-            Multi-framework API Client (OpenAPI sync, Next.js, FastAPI, Hono, Go, Laravel) with
-            Sanctum Browser Login, plus Navicat-style MySQL &amp; PostgreSQL manager with SSH
-            Tunnel Pool, batch inline CRUD, Filter Bar, and AI SQL helper.
-          </p>
-        </div>
-        <div class="rounded-2xl border border-zinc-800 bg-zinc-900/40 p-6 space-y-2">
-          <h3 class="text-base font-semibold text-sky-400">Services Control Plane &amp; SSH</h3>
-          <p class="text-sm text-zinc-400">
-            Laragon-style Services page with Start All/Stop All, Portable MySQL/MariaDB, PostgreSQL,
-            Redis, Caddy (.test proxy), multi-version PHP/Node/pnpm/Python/Go, visual php.ini
-            editor, and AI-isolated SSH/SFTP with Auto Deploy top progress popup.
-          </p>
+      <!-- Replace 6+ Tools -->
+      <section class="mt-16 rounded-2xl border border-zinc-800/80 bg-zinc-900/30 p-6">
+        <p class="text-center text-xs font-semibold uppercase tracking-widest text-zinc-500">
+          Replaces Fragmented Local &amp; Remote Tooling
+        </p>
+        <div class="mt-4 grid grid-cols-2 gap-3 text-center text-xs sm:grid-cols-3 md:grid-cols-6">
+          <div class="rounded-xl border border-zinc-800 bg-zinc-950/70 p-3">
+            <div class="font-semibold text-zinc-200">Local Stack</div>
+            <div class="mt-0.5 text-zinc-500">Services &amp; Runtimes</div>
+          </div>
+          <div class="rounded-xl border border-zinc-800 bg-zinc-950/70 p-3">
+            <div class="font-semibold text-zinc-200">Code &amp; Git</div>
+            <div class="mt-0.5 text-zinc-500">Monaco + LSP + Graph</div>
+          </div>
+          <div class="rounded-xl border border-zinc-800 bg-zinc-950/70 p-3">
+            <div class="font-semibold text-zinc-200">AI Coding</div>
+            <div class="mt-0.5 text-zinc-500">CLI + API + Blueprint</div>
+          </div>
+          <div class="rounded-xl border border-zinc-800 bg-zinc-950/70 p-3">
+            <div class="font-semibold text-zinc-200">API Testing</div>
+            <div class="mt-0.5 text-zinc-500">OpenAPI + Browser Auth</div>
+          </div>
+          <div class="rounded-xl border border-zinc-800 bg-zinc-950/70 p-3">
+            <div class="font-semibold text-zinc-200">Database GUI</div>
+            <div class="mt-0.5 text-zinc-500">MySQL + PG + SSH Tunnel</div>
+          </div>
+          <div class="rounded-xl border border-zinc-800 bg-zinc-950/70 p-3">
+            <div class="font-semibold text-zinc-200">VPS Ops</div>
+            <div class="mt-0.5 text-zinc-500">SSH + SFTP + Auto Deploy</div>
+          </div>
         </div>
       </section>
 
+      <!-- Interactive Feature Showcase -->
+      <section id="features" class="mt-20">
+        <div class="flex flex-wrap items-end justify-between gap-4">
+          <div>
+            <h2 class="text-2xl font-bold text-zinc-100">Core Modules</h2>
+            <p class="mt-1 text-sm text-zinc-400">
+              Explore each module in detail or jump straight into the documentation.
+            </p>
+          </div>
+          <a href="./guide/" class="text-sm font-medium text-orange-400 hover:underline">
+            Browse Complete Docs &rarr;
+          </a>
+        </div>
+
+        <div class="mt-6 flex flex-wrap gap-2" id="feature-tabs">
+          <button data-tab="studio" class="tab-btn rounded-lg border border-orange-500/50 bg-orange-500/15 px-3.5 py-2 text-xs font-semibold text-orange-300">
+            New Project Studio
+          </button>
+          <button data-tab="services" class="tab-btn rounded-lg border border-zinc-800 bg-zinc-900 px-3.5 py-2 text-xs font-semibold text-zinc-400 hover:text-zinc-200">
+            Services &amp; Runtimes
+          </button>
+          <button data-tab="workspace" class="tab-btn rounded-lg border border-zinc-800 bg-zinc-900 px-3.5 py-2 text-xs font-semibold text-zinc-400 hover:text-zinc-200">
+            Workspace &amp; AI Agent
+          </button>
+          <button data-tab="api" class="tab-btn rounded-lg border border-zinc-800 bg-zinc-900 px-3.5 py-2 text-xs font-semibold text-zinc-400 hover:text-zinc-200">
+            API Client
+          </button>
+          <button data-tab="database" class="tab-btn rounded-lg border border-zinc-800 bg-zinc-900 px-3.5 py-2 text-xs font-semibold text-zinc-400 hover:text-zinc-200">
+            Database Manager
+          </button>
+          <button data-tab="servers" class="tab-btn rounded-lg border border-zinc-800 bg-zinc-900 px-3.5 py-2 text-xs font-semibold text-zinc-400 hover:text-zinc-200">
+            Remote Servers
+          </button>
+        </div>
+
+        <div class="mt-4 rounded-2xl border border-zinc-800 bg-zinc-900/40 p-6 md:p-8">
+          <div id="tab-studio" class="tab-panel space-y-3">
+            <h3 class="text-lg font-bold text-orange-400">New Project Studio &amp; Clone Repo</h3>
+            <p class="text-sm text-zinc-300">
+              Full-screen split-pane Studio with a prompt-first idea builder, live runtime &amp; database pills,
+              stack presets (Laravel, Next.js, React, Vue, Hono, FastAPI, Go), add-ons, and AI-generated
+              <strong>Blueprint (<code>PLAN.md</code>)</strong> that hands off directly to your Workspace AI Agent.
+            </p>
+            <a href="./guide/#/projects-studio" class="inline-block text-xs font-semibold text-orange-400 hover:underline">
+              Read Projects &amp; Studio Docs &rarr;
+            </a>
+          </div>
+
+          <div id="tab-services" class="tab-panel hidden space-y-3">
+            <h3 class="text-lg font-bold text-sky-400">Laragon-Style Services &amp; Portable Runtimes</h3>
+            <p class="text-sm text-zinc-300">
+              Zero-UAC portable ZIP installers inside <code>~/KuroForge/runtime/</code> for MySQL/MariaDB,
+              PostgreSQL, Redis, Caddy (<code>.test</code> proxy), PHP (8.1–8.4), Node.js (18–22), pnpm,
+              Python (3.11–3.13), Go (1.22–1.24), and Composer — with live terminal switching via <code>current</code> junctions and visual <code>php.ini</code> editing.
+            </p>
+            <a href="./guide/#/services-runtimes" class="inline-block text-xs font-semibold text-sky-400 hover:underline">
+              Read Services &amp; Runtimes Docs &rarr;
+            </a>
+          </div>
+
+          <div id="tab-workspace" class="tab-panel hidden space-y-3">
+            <h3 class="text-lg font-bold text-orange-400">Workspace, ConPTY Terminal &amp; AI Coding Agent</h3>
+            <p class="text-sm text-zinc-300">
+              Persistent multi-project tabs, Monaco + LSP, inline gutter diff &amp; Hunk Stage/Revert,
+              File Watcher, Symbol Outline (<code>Ctrl+Shift+O</code>), smart ConPTY Terminal with file paste &amp; clickable paths,
+              and an AI Agent with file/template attachments, <code>@file</code> mentions, and Blueprint Roadmap tracking.
+            </p>
+            <div class="flex gap-4">
+              <a href="./guide/#/workspace-terminal" class="text-xs font-semibold text-orange-400 hover:underline">
+                Read Workspace Docs &rarr;
+              </a>
+              <a href="./guide/#/ai-agent" class="text-xs font-semibold text-orange-400 hover:underline">
+                Read AI Agent Docs &rarr;
+              </a>
+            </div>
+          </div>
+
+          <div id="tab-api" class="tab-panel hidden space-y-3">
+            <h3 class="text-lg font-bold text-emerald-400">Multi-Framework API Client</h3>
+            <p class="text-sm text-zinc-300">
+              Live OpenAPI/Swagger sync &amp; static route discovery (Laravel, Next.js, Express/Hono, FastAPI, Go),
+              Bearer &amp; Sanctum/SSO Browser Login, Environments, Assertions, Collection Runner,
+              cURL/Postman/OpenAPI import &amp; export, plus AI Fill Body and Diagnose.
+            </p>
+            <a href="./guide/#/api-client" class="inline-block text-xs font-semibold text-emerald-400 hover:underline">
+              Read API Client Docs &rarr;
+            </a>
+          </div>
+
+          <div id="tab-database" class="tab-panel hidden space-y-3">
+            <h3 class="text-lg font-bold text-emerald-400">Navicat-Style Database Manager</h3>
+            <p class="text-sm text-zinc-300">
+              Native MySQL/MariaDB &amp; PostgreSQL client with collapsible sidebar object tree, multi-tab workspace,
+              pooled SSH Tunnels &amp; SSL/TLS, batch inline grid editing, visual Filter Bar, Indexes &amp; Foreign Keys designer,
+              and offline Monaco SQL with schema autocomplete &amp; AI SQL Helper.
+            </p>
+            <a href="./guide/#/database-manager" class="inline-block text-xs font-semibold text-emerald-400 hover:underline">
+              Read Database Manager Docs &rarr;
+            </a>
+          </div>
+
+          <div id="tab-servers" class="tab-panel hidden space-y-3">
+            <h3 class="text-lg font-bold text-rose-400">Remote Servers (100% AI-Isolated SSH &amp; SFTP)</h3>
+            <p class="text-sm text-zinc-300">
+              Manual VPS control with health monitoring, interactive SSH terminal, SFTP file browser,
+              multi-preset Deploy Scripts with live logs, and opt-in Auto Deploy on Push with a global
+              top progress popup and desktop notifications.
+            </p>
+            <a href="./guide/#/remote-servers" class="inline-block text-xs font-semibold text-rose-400 hover:underline">
+              Read Remote Servers Docs &rarr;
+            </a>
+          </div>
+        </div>
+      </section>
+
+      <!-- What's New -->
       <section id="whats-new" class="mt-16 rounded-2xl border border-zinc-800 bg-zinc-900/40 p-8">
-        <h2 class="text-xl font-bold text-zinc-100">What's New</h2>
+        <div class="flex flex-wrap items-center justify-between gap-2">
+          <h2 class="text-xl font-bold text-zinc-100">What's New</h2>
+          <a href="./guide/#/releases" class="text-xs font-semibold text-orange-400 hover:underline">
+            View Full Changelog &rarr;
+          </a>
+        </div>
 
         <div class="mt-6 space-y-8">
           <div>
             <div class="flex items-center gap-3">
               <h3 class="text-base font-semibold text-orange-400">v1.3.0</h3>
-              <span class="text-xs text-emerald-400 font-semibold">Latest</span>
+              <span class="rounded bg-emerald-500/15 px-2 py-0.5 text-xs font-semibold text-emerald-400">Latest</span>
             </div>
             <ul class="mt-3 space-y-2 text-sm text-zinc-300">
-              <li>&bull; <strong>Full-Screen New Project Studio:</strong> Split-pane Studio with prompt-first idea builder, live runtime &amp; database service pills (1-click Start), stack add-ons (<code>Filament</code>, <code>Pest</code>, <code>shadcn/ui</code>, <code>Docker</code>), presets, and AI-generated <strong>Blueprint (<code>PLAN.md</code>)</strong> preview/editor with live provisioning timeline.</li>
-              <li>&bull; <strong>Blueprint Roadmap &amp; Grouped Workspace Toolbar:</strong> Auto-parsing <code>PLAN.md</code> milestone tracker in AI Agent with 1-click <strong>Next Milestone</strong> execution, plus a cleaner Workspace toolbar with <strong>Run ▾</strong> dropdown and segmented panel toggles.</li>
-              <li>&bull; <strong>AI Agent File &amp; Template Input:</strong> Attach multiple template/code files via picker, drag &amp; drop, Explorer clipboard paste, or <strong>Editor Aktif</strong>, plus <code>@file</code> autocomplete, Explorer/Editor <strong>Ask AI</strong> buttons, and custom <strong>Prompt Presets</strong>.</li>
-              <li>&bull; <strong>Terminal Copy-Paste Fix &amp; Clickable Links:</strong> Fixed duplicate <code>Ctrl+V</code> paste in xterm.js, added Explorer file/image paste &amp; drag-and-drop path insertion, clickable file paths (<code>:line:col</code>) &amp; URLs, plus <strong>Clear (<code>Ctrl+L</code>)</strong> and <strong>Restart Shell</strong>.</li>
-              <li>&bull; <strong>Workspace QoL &amp; Inline Git Review:</strong> Added File Watcher, per-project Session Persistence, Auto-Save, Image/SVG preview, Symbol Outline (<code>Ctrl+Shift+O</code>), inline gutter diff indicators, and <strong>Hunk Stage / Revert</strong>.</li>
-              <li>&bull; <strong>Server Auto Run Top Popup &amp; Notifications:</strong> Global floating top popup with progress bar, expandable live log, hide-to-pill toggle, and desktop notifications when Auto Deploy finishes or fails.</li>
+              <li>&bull; <strong>Full-Screen New Project Studio:</strong> Split-pane Studio with prompt-first idea builder, live runtime &amp; database service pills (1-click Start), stack add-ons, presets, and AI-generated <strong>Blueprint (<code>PLAN.md</code>)</strong> preview/editor.</li>
+              <li>&bull; <strong>Blueprint Roadmap &amp; Grouped Workspace Toolbar:</strong> Auto-parsing <code>PLAN.md</code> milestone tracker in AI Agent with 1-click <strong>Next Milestone</strong> execution, plus a cleaner <strong>Run ▾</strong> split-button and segmented layout toggles.</li>
+              <li>&bull; <strong>AI Agent File &amp; Template Input:</strong> Multi-file/template attachments via picker, drag &amp; drop, Explorer clipboard paste, or Active Editor/Selection, plus <code>@file</code> autocomplete and custom <strong>Prompt Presets</strong>.</li>
+              <li>&bull; <strong>Terminal &amp; Workspace QoL:</strong> Fixed duplicate <code>Ctrl+V</code> paste, added Explorer file/image paste &amp; clickable links, File Watcher, Session Persistence, Auto-Save, Symbol Outline (<code>Ctrl+Shift+O</code>), and inline <strong>Hunk Stage / Revert</strong>.</li>
+              <li>&bull; <strong>Server Auto Run Top Popup &amp; Notifications:</strong> Global floating progress popup with expandable live log and desktop notifications on Auto Deploy completion or failure.</li>
             </ul>
           </div>
 
@@ -129,149 +260,73 @@
               <h3 class="text-base font-semibold text-sky-400">v1.2.2</h3>
             </div>
             <ul class="mt-3 space-y-2 text-sm text-zinc-300">
-              <li>&bull; <strong>Navicat-Style Sidebar Tree &amp; Multi-Tab Workspace:</strong> Databases, Tables, Views, Functions, and Triggers organized in a collapsible sidebar tree with a unified multi-tab workspace for tables and SQL consoles.</li>
-              <li>&bull; <strong>SSH Tunnel Pool &amp; SSL/TLS:</strong> Connect securely to remote MySQL/PostgreSQL databases over SSH tunnels (saved Remote Servers or manual SSH) with 60s pooled port-forwarding and SSL/TLS.</li>
-              <li>&bull; <strong>Rich Data Grid &amp; Table Designer:</strong> Batch inline cell editing, visual multi-rule Filter Bar, multi-row bulk delete, CSV/JSON export, Indexes &amp; Foreign Keys management, schema-aware Monaco SQL autocomplete, and Run Selected.</li>
+              <li>&bull; <strong>Navicat-Style Sidebar Tree &amp; Multi-Tab Workspace:</strong> Databases, Tables, Views, Functions, and Triggers in a collapsible tree with side-by-side table and SQL tabs.</li>
+              <li>&bull; <strong>SSH Tunnel Pool &amp; SSL/TLS:</strong> Connect securely to remote MySQL/PostgreSQL databases over pooled SSH tunnels and SSL/TLS.</li>
+              <li>&bull; <strong>Rich Data Grid &amp; Table Designer:</strong> Batch inline cell editing, visual Filter Bar, bulk delete, CSV/JSON export, Indexes &amp; Foreign Keys management, and offline Monaco SQL.</li>
             </ul>
           </div>
-
-          <details class="rounded-xl border border-zinc-800/80 bg-zinc-950/50 p-4">
-            <summary class="cursor-pointer text-sm font-semibold text-zinc-200 hover:text-orange-400">
-              Previous Releases (v1.2.1 &ndash; v1.0.1)
-            </summary>
-            <div class="mt-4 space-y-6">
-          <div>
-            <div class="flex items-center gap-3">
-              <h3 class="text-base font-semibold text-sky-400">v1.2.1</h3>
-            </div>
-            <ul class="mt-3 space-y-2 text-sm text-zinc-300">
-              <li>&bull; <strong>Live Terminal Runtime Switching (<code>current</code> Junction):</strong> Zero-UAC directory junctions (<code>~/KuroForge/runtime/&lt;tool&gt;/current</code>) so switching PHP, Node.js, Python, Go, MySQL, or PostgreSQL versions immediately takes effect in already-open terminals (including <code>composer</code>) without restarting tabs.</li>
-              <li>&bull; <strong>Cleaner Version Selector UX:</strong> Collapsed the secondary install dropdown behind a <strong>+ Versi</strong> button once a runtime is installed, leaving a single clear <strong>Active Version</strong> selector.</li>
-            </ul>
-          </div>
-
-          <div>
-            <div class="flex items-center gap-3">
-              <h3 class="text-base font-semibold text-sky-400">v1.2.0</h3>
-            </div>
-            <ul class="mt-3 space-y-2 text-sm text-zinc-300">
-              <li>&bull; <strong>Dedicated <code>Services</code> Control Plane (Laragon-Style):</strong> Full-screen local stack manager with <strong>Start All / Stop All</strong>, <strong>Open Runtime Folder</strong>, and <strong>Service Logs Viewer</strong>, keeping Settings clean for Workspace &amp; AI config.</li>
-              <li>&bull; <strong>100% Portable Databases, Redis &amp; pnpm (Zero-UAC):</strong> 1-click portable ZIP installers for <strong>MySQL / MariaDB (11.4, 10.11)</strong>, <strong>PostgreSQL (17, 16, 15, 18)</strong>, <strong>Redis</strong>, and <strong>pnpm</strong> into <code>~/KuroForge/runtime/</code> with auto-initialized data dirs.</li>
-              <li>&bull; <strong>GitHub Desktop-Style <code>Clone Repo</code>:</strong> Clone HTTPS/SSH repositories from Projects with auto folder naming, Workspace Root / Browse picking, optional branch, and live <code>git clone --progress</code> streaming.</li>
-              <li>&bull; <strong>Performance, Security &amp; Cleanups:</strong> Removed Docker dependencies, cut service status checks to <code>&lt; 50ms</code>, switched log tailing to 64 KB chunks, enforced HTTPS archive downloads, and added 1-click DB start inside Database error banners.</li>
-            </ul>
-          </div>
-
-          <div>
-            <div class="flex items-center gap-3">
-              <h3 class="text-base font-semibold text-sky-400">v1.1.0</h3>
-            </div>
-            <ul class="mt-3 space-y-2 text-sm text-zinc-300">
-              <li>&bull; <strong>Standalone Multi-Version Runtime Manager:</strong> Zero external stack required. Install and switch <strong>PHP (8.1–8.4)</strong>, <strong>Node.js (18–22)</strong>, <strong>Python (3.11–3.13)</strong>, <strong>Go (1.22–1.24)</strong>, <strong>Composer</strong>, <strong>Caddy</strong>, and <strong>Docker Desktop</strong> into <code>~/KuroForge/runtime/</code> with a visual <strong>PHP Extensions &amp; php.ini Editor</strong>.</li>
-              <li>&bull; <strong>Caddy .test Proxy &amp; Local Services Monitor:</strong> Automatic Caddy reverse proxy for local <code>.test</code> domains and a top-bar <strong>Local Services</strong> status monitor (MySQL, PostgreSQL, Redis, Caddy, Docker).</li>
-              <li>&bull; <strong>Docker Compose Panel &amp; Multi-Stack Templates:</strong> Per-project Docker Compose Up/Restart/Down/Logs, unified stack adapter + Python <code>.venv</code>/Ruff/Pyright support, and new <strong>Vue + Vite</strong>, <strong>Hono API</strong>, <strong>FastAPI</strong>, and <strong>Go Gin</strong> templates.</li>
-              <li>&bull; <strong>Multi-Framework API Client &amp; Security Hardening:</strong> Live OpenAPI/Swagger sync &amp; static route discovery across Next.js, Express/Hono/Fastify, FastAPI/Flask, and Go, plus automatic <strong>Secret Redaction</strong> and path/URL guards.</li>
-            </ul>
-          </div>
-
-          <div>
-            <div class="flex items-center gap-3">
-              <h3 class="text-base font-semibold text-sky-400">v1.0.6</h3>
-            </div>
-            <ul class="mt-3 space-y-2 text-sm text-zinc-300">
-              <li>&bull; <strong>Workspace Git &amp; Source Control:</strong> Commit, Commit &amp; Push, and <strong>AI Msg</strong> directly in <code>Changes</code> (logged to History), Publish Branch &amp; Sync Changes, upstream-mismatch push fix, 60s remote timeout, and clean standardized error banners.</li>
-              <li>&bull; <strong>AI Agent Panel:</strong> Markdown rendering with code blocks &amp; copy button, anti-overflow layout guards, and <strong>Resend / Retry</strong> buttons.</li>
-              <li>&bull; <strong>Remote Servers (Live Log &amp; Auto Deploy):</strong> live step-by-step deploy progress &amp; SSH output streaming, plus opt-in <strong>Auto Deploy on Push</strong> with searchable Project &amp; Branch Guard selectors and concurrency locking.</li>
-            </ul>
-          </div>
-
-          <div>
-            <div class="flex items-center gap-3">
-              <h3 class="text-base font-semibold text-sky-400">v1.0.5</h3>
-            </div>
-            <ul class="mt-3 space-y-2 text-sm text-zinc-300">
-              <li>&bull; <strong>API Client (Mini-Postman + AI):</strong> dedicated sidebar module with Live Server Sync, 1-click <strong>Run / Start Server &amp; Send</strong>, Auto-Scan Routes (up to 1,000 routes), <strong>Browser Login</strong> (Sanctum / Cookie / SSO), <code>multipart/form-data</code> file uploads, Multi-Environment manager, <code>Ignore SSL</code>, Binary/Image preview &amp; download, Folder grouping, Collection Runner, Assertions, JSON Variable Extractor, Import/Export (cURL, Postman, OpenAPI), Response Diff, AI Fill Body, AI Diagnose, AI Generate Test, AI Docs, and Edge-Case Security Probe.</li>
-              <li>&bull; <strong>Multi AI CLI Providers:</strong> added Claude Code, Gemini CLI, OpenAI Codex CLI, and OpenCode alongside Antigravity (<code>agy</code>) with automatic CLI detection.</li>
-              <li>&bull; <strong>In-App Docs:</strong> added dedicated <strong>Panduan API Client</strong> and <strong>Update &amp; Release Notes</strong> tabs in <strong>Info &amp; Docs</strong>.</li>
-            </ul>
-          </div>
-
-          <div>
-            <h3 class="text-base font-semibold text-sky-400">v1.0.4</h3>
-            <ul class="mt-3 space-y-2 text-sm text-zinc-300">
-              <li>&bull; <strong>VS Code-style Git &amp; Multi-Remote Branch Switcher:</strong> checks out or creates local tracking branches when picking remote branches (with conflict prompt for <code>bangga-main</code> vs detached), plus branch search, quick <strong>Fetch</strong>, <code>HEAD (detached)</code> indicator, ahead/behind counters, and local branch deletion.</li>
-              <li>&bull; <strong>Stash &amp; Checkout + Conflict Recovery:</strong> added <strong>Stash &amp; Checkout</strong>, <strong>Stash Changes / Pop Stash</strong>, <strong>Abort Merge</strong>, and full multi-remote <code>Push to...</code> support.</li>
-            </ul>
-          </div>
-
-          <div>
-            <h3 class="text-base font-semibold text-sky-400">v1.0.3</h3>
-            <ul class="mt-3 space-y-2 text-sm text-zinc-300">
-              <li>&bull; <strong>Workspace Terminal:</strong> added <code>Shift+Enter</code> support for inserting new lines (Kitty keyboard protocol, ConPTY <code>win32-input-mode</code>, <code>modifyOtherKeys</code>, and newline fallback).</li>
-              <li>&bull; <strong>Full-page terminal zoom:</strong> Maximize/Restore toggle in the terminal header to zoom to full page without resetting active sessions, with automatic <code>ResizeObserver</code> fitting.</li>
-              <li>&bull; <strong>Database Manager &amp; Laragon:</strong> friendly offline handling with a <strong>Start Laragon</strong> button and automatic database refresh once local MySQL/PostgreSQL starts.</li>
-              <li>&bull; <strong>Laragon Error Logs:</strong> no longer shows stale error logs when Laragon is not running yet.</li>
-            </ul>
-          </div>
-
-          <div>
-            <h3 class="text-base font-semibold text-sky-400">v1.0.2</h3>
-            <ul class="mt-3 space-y-2 text-sm text-zinc-300">
-              <li>&bull; <strong>Code intelligence (LSP)</strong> for PHP (Intelephense, bundled) and Go (<code>gopls</code>, must be installed): autocomplete, hover, diagnostics, and Go to Definition (<code>F12</code> / <code>Ctrl+Click</code>, across files).</li>
-              <li>&bull; <strong>Emmet</strong> for HTML, PHP, Blade, CSS/SCSS, and JSX/TSX.</li>
-              <li>&bull; <strong>Search in Files &amp; Replace All</strong> (<code>Ctrl+Shift+F</code>) with Match Case and Regex toggles.</li>
-              <li>&bull; <strong>Format on Save</strong> via Prettier, Laravel Pint, or gofmt, plus <strong>Inline Git Blame</strong>.</li>
-              <li>&bull; Syntax highlighting for <code>.blade.php</code> and <code>.env</code>, Laravel/Blade/Go snippets, and editor ergonomics (word wrap, bracket colorization, sticky scroll).</li>
-              <li>&bull; <strong>Laragon:</strong> automatic per-project reverse proxy (Apache/Nginx) with free-port detection, plus default Laragon path detection.</li>
-              <li>&bull; Redesigned <strong>New Project</strong> dialog with a tool preflight check.</li>
-            </ul>
-          </div>
-
-          <div>
-            <h3 class="text-base font-semibold text-sky-400">v1.0.1</h3>
-            <ul class="mt-3 space-y-2 text-sm text-zinc-300">
-              <li>&bull; <strong>Remote Servers:</strong> the service list now shows only systemd services that are actually installed on the server.</li>
-            </ul>
-          </div>
-            </div>
-          </details>
         </div>
 
         <a
           href="https://github.com/T36UHTR14TM0J0/kuroforge-app/releases"
           class="mt-6 inline-block text-sm text-orange-400 hover:underline"
         >
-          Full release notes on GitHub &rarr;
+          Download Releases on GitHub &rarr;
         </a>
       </section>
+
+      <!-- Security & Prerequisites -->
       <section
         id="security"
-        class="mt-16 rounded-2xl border border-emerald-500/20 bg-emerald-500/5 p-8"
+        class="mt-12 rounded-2xl border border-emerald-500/20 bg-emerald-500/5 p-8"
       >
         <h2 class="text-xl font-bold text-emerald-400">AI-Isolated Server Boundary</h2>
         <p class="mt-2 max-w-3xl text-sm text-zinc-300">
-          AI helps you code and write SQL locally, while the <strong>Servers (SSH/SFTP)</strong>
+          AI helps you code and write SQL locally, while the <strong>Remote Servers (SSH/SFTP)</strong>
           module is 100% manual with zero AI access to credentials or production execution. All
           passwords and API keys are encrypted locally with Windows DPAPI (<code>safeStorage</code>).
         </p>
       </section>
 
-      <section class="mt-12 rounded-2xl border border-zinc-800 bg-zinc-900/40 p-8">
+      <section class="mt-10 rounded-2xl border border-zinc-800 bg-zinc-900/40 p-8">
         <h2 class="text-xl font-bold text-zinc-100">Prerequisites (Windows 10/11 x64)</h2>
         <p class="mt-2 text-sm text-zinc-400">
-          KuroForge runs standalone without Node.js/Electron. Optional tools depending on your workflow:
+          KuroForge runs standalone without Node.js or Electron pre-installed. Optional tools depending on your workflow:
         </p>
         <ul class="mt-4 grid gap-2 text-sm text-zinc-300 sm:grid-cols-2">
-          <li>• <strong>Git for Windows</strong> — Clone Repo, Source Control, Git Graph &amp; Merge Flow</li>
-          <li>• <strong>Portable Services &amp; Runtimes</strong> — 1-click install MySQL/MariaDB, PostgreSQL, Redis, PHP, Node, pnpm, Python, Go &amp; Caddy inside <strong>Services</strong></li>
-          <li>• <strong>No External Stack Required</strong> — Built-in Runtime Manager &amp; Local Services monitor</li>
-          <li>• <strong>AI Providers</strong> — Antigravity (<code>agy</code>), Claude Code, Gemini CLI, Codex, OpenCode, or API Key</li>
+          <li>&bull; <strong>Git for Windows</strong> — Clone Repo, Source Control, Git Graph &amp; Merge Flow</li>
+          <li>&bull; <strong>Portable Services &amp; Runtimes</strong> — 1-click install MySQL/MariaDB, PostgreSQL, Redis, PHP, Node, pnpm, Python, Go &amp; Caddy inside <strong>Services</strong></li>
+          <li>&bull; <strong>No External Stack Required</strong> — Built-in Runtime Manager &amp; Local Services monitor</li>
+          <li>&bull; <strong>AI Providers</strong> — Antigravity (<code>agy</code>), Claude Code, Gemini CLI, Codex, OpenCode, or API Key</li>
         </ul>
       </section>
     </main>
 
     <footer class="border-t border-zinc-800/80 py-8 text-center text-xs text-zinc-500">
-      KuroForge v1.3.0 • Built by Teguh Triatmojo
+      <div class="mx-auto flex max-w-6xl flex-wrap items-center justify-center gap-4 px-6">
+        <span>KuroForge v1.3.0 &bull; Built by Teguh Triatmojo</span>
+        <span>&bull;</span>
+        <a href="./guide/" class="hover:text-zinc-300">Documentation</a>
+        <a href="./guide/#/releases" class="hover:text-zinc-300">Release Notes</a>
+        <a href="https://github.com/T36UHTR14TM0J0/kuroforge-app/releases" class="hover:text-zinc-300">Releases</a>
+        <a href="https://github.com/T36UHTR14TM0J0/kuroforge" class="hover:text-zinc-300">Source Repo</a>
+      </div>
     </footer>
+
+    <script>
+      const buttons = document.querySelectorAll('.tab-btn')
+      const panels = document.querySelectorAll('.tab-panel')
+      buttons.forEach((btn) => {
+        btn.addEventListener('click', () => {
+          const target = btn.getAttribute('data-tab')
+          buttons.forEach((b) => {
+            b.className = 'tab-btn rounded-lg border border-zinc-800 bg-zinc-900 px-3.5 py-2 text-xs font-semibold text-zinc-400 hover:text-zinc-200'
+          })
+          btn.className = 'tab-btn rounded-lg border border-orange-500/50 bg-orange-500/15 px-3.5 py-2 text-xs font-semibold text-orange-300'
+          panels.forEach((p) => p.classList.add('hidden'))
+          document.getElementById('tab-' + target)?.classList.remove('hidden')
+        })
+      })
+    </script>
   </body>
 </html>

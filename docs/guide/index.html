@@ -1,0 +1,174 @@
+<!doctype html>
+<html lang="en" class="dark">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>KuroForge Documentation</title>
+    <link
+      rel="stylesheet"
+      href="https://cdn.jsdelivr.net/npm/docsify@4/lib/themes/dark.css"
+    />
+    <style>
+      :root {
+        --base-background-color: #09090b;
+        --sidebar-background: #0f0f12;
+        --theme-color: #f97316;
+        --text-color-base: #d4d4d8;
+        --text-color-secondary: #a1a1aa;
+        --border-color: #27272a;
+      }
+
+      body {
+        background-color: var(--base-background-color);
+        color: var(--text-color-base);
+        font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Inter, sans-serif;
+      }
+
+      .sidebar {
+        background-color: var(--sidebar-background);
+        border-right: 1px solid var(--border-color);
+        color: var(--text-color-base);
+      }
+
+      .sidebar .app-name-link {
+        color: #fafafa;
+        font-weight: 800;
+        letter-spacing: 0.04em;
+      }
+
+      .sidebar-nav li > a {
+        color: #a1a1aa;
+        font-size: 14px;
+        border-radius: 6px;
+        padding: 4px 8px;
+        margin: 2px 0;
+      }
+
+      .sidebar-nav li > a:hover,
+      .sidebar-nav li.active > a {
+        color: #fb923c;
+        background: rgba(249, 115, 22, 0.1);
+        border-right: none;
+        text-decoration: none;
+      }
+
+      .sidebar-nav p {
+        color: #fafafa;
+        font-weight: 700;
+        font-size: 12px;
+        text-transform: uppercase;
+        letter-spacing: 0.08em;
+        margin-top: 18px;
+      }
+
+      .markdown-section {
+        max-width: 860px;
+        color: #d4d4d8;
+      }
+
+      .markdown-section h1,
+      .markdown-section h2,
+      .markdown-section h3,
+      .markdown-section h4 {
+        color: #fafafa;
+        font-weight: 700;
+      }
+
+      .markdown-section h1 {
+        border-bottom: 1px solid var(--border-color);
+        padding-bottom: 0.5rem;
+      }
+
+      .markdown-section a {
+        color: #fb923c;
+      }
+
+      .markdown-section code {
+        background-color: #18181b;
+        color: #fdba74;
+        border: 1px solid #27272a;
+        border-radius: 4px;
+        padding: 2px 5px;
+      }
+
+      .markdown-section pre {
+        background-color: #111114;
+        border: 1px solid #27272a;
+        border-radius: 8px;
+      }
+
+      .markdown-section pre > code {
+        background: transparent;
+        border: none;
+        color: #e4e4e7;
+      }
+
+      .markdown-section table {
+        border-collapse: collapse;
+        width: 100%;
+      }
+
+      .markdown-section th,
+      .markdown-section td {
+        border: 1px solid #27272a;
+        padding: 8px 12px;
+      }
+
+      .markdown-section th {
+        background-color: #18181b;
+        color: #fafafa;
+      }
+
+      .markdown-section tr:nth-child(2n) {
+        background-color: #111114;
+      }
+
+      .markdown-section blockquote {
+        border-left: 4px solid #f97316;
+        background: rgba(249, 115, 22, 0.08);
+        color: #e4e4e7;
+        padding: 10px 16px;
+        border-radius: 0 8px 8px 0;
+      }
+
+      .search input {
+        background-color: #18181b !important;
+        color: #fafafa !important;
+        border: 1px solid #27272a !important;
+        border-radius: 8px;
+      }
+
+      .pagination-item-title {
+        color: #fafafa;
+      }
+    </style>
+  </head>
+  <body>
+    <div id="app">Loading KuroForge Docs...</div>
+    <script>
+      window.$docsify = {
+        name: 'KUROFORGE DOCS',
+        repo: 'T36UHTR14TM0J0/kuroforge-app',
+        loadSidebar: true,
+        subMaxLevel: 2,
+        auto2top: true,
+        search: {
+          maxAge: 86400000,
+          paths: 'auto',
+          placeholder: 'Search docs...',
+          noData: 'No matching docs found.',
+          depth: 3
+        },
+        pagination: {
+          previousText: 'Previous',
+          nextText: 'Next',
+          crossChapter: true
+        }
+      }
+    </script>
+    <script src="https://cdn.jsdelivr.net/npm/docsify@4/lib/docsify.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/docsify@4/lib/plugins/search.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/docsify-copy-code@2/dist/docsify-copy-code.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/docsify-pagination@2/dist/docsify-pagination.min.js"></script>
+  </body>
+</html>
