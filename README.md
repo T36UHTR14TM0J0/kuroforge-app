@@ -2,7 +2,7 @@
 
 **One desktop control plane for multi-version runtimes, local databases & Redis, code editing, Git cloning & source control, API testing, AI workflows, and remote SSH/SFTP servers — 100% standalone with zero external stack or Docker required.**
 
-Built by **Teguh Triatmojo** • `v1.2.1` • Windows 10/11 (x64)
+Built by **Teguh Triatmojo** • `v1.2.2` • Windows 10/11 (x64)
 
 ![KuroForge Promo](screenshots/promo.gif)
 
@@ -51,6 +51,12 @@ Full-stack developers constantly context-switch between **VS Code**, local stack
 ---
 
 ## What's New
+
+### v1.2.2
+- **Navicat-Style Sidebar Tree & Multi-Tab Workspace:** Moved databases into a collapsible left sidebar tree (`Database -> Tables / Views / Functions / Triggers`) with per-DB object caching and a unified multi-tab workspace for opening multiple tables and SQL consoles side by side.
+- **SSH Tunnel Pool & SSL/TLS:** Added SSH tunnel support (link to saved Remote Servers or custom SSH host/key/password) and SSL/TLS options for MySQL and PostgreSQL, backed by a pooled SSH port-forwarder with 60s idle cleanup.
+- **Rich Data Grid & Table Designer:** Added batch inline cell editing (`Save (N)` / `Discard`), a visual multi-rule Filter Bar, multi-row selection with bulk delete, CSV/JSON export, and Indexes & Foreign Keys inspection/management in Structure view.
+- **Monaco SQL Editor & Hardening:** Bundled Monaco locally in DatabaseView, added schema-aware SQL autocomplete and Run Selected, replaced native `alert()` dialogs with inline toasts, added form validation, redacted credentials from DB error messages, and hardened Electron `webPreferences` and navigation guards.
 
 ### v1.2.1
 - **Live Terminal Runtime Switching (`current` Junction):** Added zero-UAC directory junctions (`~/KuroForge/runtime/<tool>/current`) so switching PHP, Node.js, Python, Go, MySQL, or PostgreSQL versions in **Services** immediately takes effect in already-open terminals (including `composer`) without restarting tabs.
@@ -128,9 +134,9 @@ See all releases on the **[Releases](../../releases)** tab.
 - **Complete Auth & Testing**: Bearer Token auto-capture, Browser Login (Sanctum/Cookie/SSO), Form-Data file uploads, Multi-Environment, Assertions, Collection Runner, Import/Export (cURL, Postman, OpenAPI), Response Diff, AI Docs, and Edge-Case Security Probe.
 
 ### 4. Database Manager (MySQL & PostgreSQL)
-- Local & remote MySQL/MariaDB and PostgreSQL support, plus 1-click `.env` project import.
-- Create/Drop Database, Create/Rename/Truncate/Drop Table, Add/Modify/Drop Columns.
-- Interactive Data Grid (Insert, Inline Edit, Delete), Monaco SQL Runner + AI SQL Helper, CSV export, and `.sql` Import/Export.
+- Navicat-style collapsible sidebar tree (`Database -> Tables / Views / Functions / Triggers`), unified multi-tab workspace, and 1-click `.env` project import.
+- Remote **SSH Tunnel** (pooled port-forwarding via `ssh2`) and **SSL/TLS** support, plus Create/Drop Database, Create/Rename/Truncate/Drop Table, and **Table Designer** (Columns, Indexes, Foreign Keys).
+- Interactive Data Grid (batch inline cell editing, visual multi-rule Filter Bar, multi-row bulk delete, CSV/JSON export), Monaco SQL Runner with schema-aware autocomplete, Run Selected, AI SQL Helper, and `.sql` Import/Export.
 
 ### 4. Remote Servers (SSH & SFTP — 100% AI-Isolated)
 - **Overview & Service Control**: Uptime, Load Average, Memory, Disk, and systemd service status/restart.
@@ -172,8 +178,8 @@ Depending on which modules you use, prepare these tools:
 ## Download & Installation (Windows x64)
 
 Download the latest release from the **[Releases](../../releases)** tab:
-- **Installer (Recommended):** `kuroforge-1.2.1-setup.exe`
-- **Portable (No Install):** `KuroForge 1.2.1.exe`
+- **Installer (Recommended):** `kuroforge-1.2.2-setup.exe`
+- **Portable (No Install):** `KuroForge 1.2.2.exe`
 
 ### Windows SmartScreen Note
 Because KuroForge is currently distributed without a paid EV Code Signing certificate, Windows SmartScreen may show *"Windows protected your PC"* on first launch. Click **More info** -> **Run anyway** to proceed.
