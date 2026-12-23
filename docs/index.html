@@ -17,7 +17,7 @@
             KURO<span class="text-orange-500">FORGE</span>
           </span>
           <span class="rounded border border-zinc-800 bg-zinc-900 px-2 py-0.5 text-xs text-zinc-400">
-            v1.2.2
+            v1.3.0
           </span>
         </div>
         <div class="flex items-center gap-3 text-sm">
@@ -79,19 +79,20 @@
 
       <section id="features" class="mt-20 grid gap-5 md:grid-cols-3">
         <div class="rounded-2xl border border-zinc-800 bg-zinc-900/40 p-6 space-y-2">
-          <h3 class="text-base font-semibold text-orange-400">Workspace, LSP &amp; Clone Repo</h3>
+          <h3 class="text-base font-semibold text-orange-400">Workspace, AI Agent &amp; Terminal</h3>
           <p class="text-sm text-zinc-400">
-            Persistent multi-project tabs, GitHub Desktop-style Clone Repo (HTTPS/SSH), Monaco Editor
-            with PHP/TS/Python/Go LSP, format-on-save (Pint, Prettier, gofmt, Ruff), Side-by-Side
-            Diff, SVG Git Graph, and ConPTY Terminal.
+            Persistent workspace sessions, File Watcher, Auto-Save, Image/SVG preview, Symbol
+            Outline (<code>Ctrl+Shift+O</code>), inline gutter diff &amp; Hunk Stage/Revert, AI
+            Agent with file/template attachments &amp; <code>@file</code> mentions, plus smart
+            ConPTY Terminal with file paste &amp; clickable links.
           </p>
         </div>
         <div class="rounded-2xl border border-zinc-800 bg-zinc-900/40 p-6 space-y-2">
           <h3 class="text-base font-semibold text-emerald-400">API Client &amp; Databases</h3>
           <p class="text-sm text-zinc-400">
             Multi-framework API Client (OpenAPI sync, Next.js, FastAPI, Hono, Go, Laravel) with
-            Sanctum Browser Login, plus MySQL &amp; PostgreSQL manager with .env import, 1-click DB
-            Start, inline CRUD, and AI SQL helper.
+            Sanctum Browser Login, plus Navicat-style MySQL &amp; PostgreSQL manager with SSH
+            Tunnel Pool, batch inline CRUD, Filter Bar, and AI SQL helper.
           </p>
         </div>
         <div class="rounded-2xl border border-zinc-800 bg-zinc-900/40 p-6 space-y-2">
@@ -99,7 +100,7 @@
           <p class="text-sm text-zinc-400">
             Laragon-style Services page with Start All/Stop All, Portable MySQL/MariaDB, PostgreSQL,
             Redis, Caddy (.test proxy), multi-version PHP/Node/pnpm/Python/Go, visual php.ini
-            editor, and AI-isolated SSH/SFTP deployment.
+            editor, and AI-isolated SSH/SFTP with Auto Deploy top progress popup.
           </p>
         </div>
       </section>
@@ -110,8 +111,20 @@
         <div class="mt-6 space-y-8">
           <div>
             <div class="flex items-center gap-3">
-              <h3 class="text-base font-semibold text-orange-400">v1.2.2</h3>
+              <h3 class="text-base font-semibold text-orange-400">v1.3.0</h3>
               <span class="text-xs text-emerald-400 font-semibold">Latest</span>
+            </div>
+            <ul class="mt-3 space-y-2 text-sm text-zinc-300">
+              <li>&bull; <strong>AI Agent File &amp; Template Input:</strong> Attach multiple template/code files via picker, drag &amp; drop, Explorer clipboard paste, or <strong>Editor Aktif</strong>, plus <code>@file</code> autocomplete, Explorer/Editor <strong>Ask AI</strong> buttons, and custom <strong>Prompt Presets</strong>.</li>
+              <li>&bull; <strong>Terminal Copy-Paste Fix &amp; Clickable Links:</strong> Fixed duplicate <code>Ctrl+V</code> paste in xterm.js, added Explorer file/image paste &amp; drag-and-drop path insertion, clickable file paths (<code>:line:col</code>) &amp; URLs, plus <strong>Clear (<code>Ctrl+L</code>)</strong> and <strong>Restart Shell</strong>.</li>
+              <li>&bull; <strong>Workspace QoL &amp; Inline Git Review:</strong> Added File Watcher, per-project Session Persistence, Auto-Save, Image/SVG preview, Symbol Outline (<code>Ctrl+Shift+O</code>), inline gutter diff indicators, and <strong>Hunk Stage / Revert</strong>.</li>
+              <li>&bull; <strong>Server Auto Run Top Popup &amp; Notifications:</strong> Global floating top popup with progress bar, expandable live log, hide-to-pill toggle, and desktop notifications when Auto Deploy finishes or fails.</li>
+            </ul>
+          </div>
+
+          <div>
+            <div class="flex items-center gap-3">
+              <h3 class="text-base font-semibold text-sky-400">v1.2.2</h3>
             </div>
             <ul class="mt-3 space-y-2 text-sm text-zinc-300">
               <li>&bull; <strong>Navicat-Style Sidebar Tree &amp; Multi-Tab Workspace:</strong> Databases, Tables, Views, Functions, and Triggers organized in a collapsible sidebar tree with a unified multi-tab workspace for tables and SQL consoles.</li>
@@ -120,6 +133,11 @@
             </ul>
           </div>
 
+          <details class="rounded-xl border border-zinc-800/80 bg-zinc-950/50 p-4">
+            <summary class="cursor-pointer text-sm font-semibold text-zinc-200 hover:text-orange-400">
+              Previous Releases (v1.2.1 &ndash; v1.0.1)
+            </summary>
+            <div class="mt-4 space-y-6">
           <div>
             <div class="flex items-center gap-3">
               <h3 class="text-base font-semibold text-sky-400">v1.2.1</h3>
@@ -213,6 +231,8 @@
               <li>&bull; <strong>Remote Servers:</strong> the service list now shows only systemd services that are actually installed on the server.</li>
             </ul>
           </div>
+            </div>
+          </details>
         </div>
 
         <a
@@ -249,7 +269,7 @@
     </main>
 
     <footer class="border-t border-zinc-800/80 py-8 text-center text-xs text-zinc-500">
-      KuroForge v1.2.2 • Built by Teguh Triatmojo
+      KuroForge v1.3.0 • Built by Teguh Triatmojo
     </footer>
   </body>
 </html>

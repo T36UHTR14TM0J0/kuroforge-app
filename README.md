@@ -2,7 +2,7 @@
 
 **One desktop control plane for multi-version runtimes, local databases & Redis, code editing, Git cloning & source control, API testing, AI workflows, and remote SSH/SFTP servers — 100% standalone with zero external stack or Docker required.**
 
-Built by **Teguh Triatmojo** • `v1.2.2` • Windows 10/11 (x64)
+Built by **Teguh Triatmojo** • `v1.3.0` • Windows 10/11 (x64)
 
 ![KuroForge Promo](screenshots/promo.gif)
 
@@ -52,11 +52,20 @@ Full-stack developers constantly context-switch between **VS Code**, local stack
 
 ## What's New
 
+### v1.3.0
+- **AI Agent File & Template Input:** Attach multiple template/code files via file picker, drag & drop, Explorer clipboard paste, or **Active Editor / Selection**, plus `@file` mention autocomplete, **Ask AI / Send to AI Agent** buttons in Explorer & Editor, and built-in + custom **Prompt Presets**.
+- **Terminal Copy-Paste Fix, File Paste & Clickable Links:** Fixed duplicate `Ctrl+V` paste in xterm.js, added Explorer file/image clipboard paste & drag-and-drop path insertion, clickable file paths (`:line:col`) & URLs, plus **Clear (`Ctrl+L`)** and **Restart Shell** controls.
+- **Workspace QoL & Inline Git Review:** Added recursive project File Watcher with silent reload for clean tabs, per-project Workspace Session Persistence, **Auto-Save** toggle, Image/SVG preview viewer, **Symbol Outline (`Ctrl+Shift+O`)**, inline gutter diff indicators, and **Hunk Stage / Revert** in DiffEditor.
+- **Server Auto Run Top Popup & Notifications:** Added a global floating top popup (`AutoDeployToast`) with step progress bar, expandable live log, hide-to-pill toggle, and desktop notifications when Auto Deploy finishes or fails.
+
 ### v1.2.2
 - **Navicat-Style Sidebar Tree & Multi-Tab Workspace:** Moved databases into a collapsible left sidebar tree (`Database -> Tables / Views / Functions / Triggers`) with per-DB object caching and a unified multi-tab workspace for opening multiple tables and SQL consoles side by side.
 - **SSH Tunnel Pool & SSL/TLS:** Added SSH tunnel support (link to saved Remote Servers or custom SSH host/key/password) and SSL/TLS options for MySQL and PostgreSQL, backed by a pooled SSH port-forwarder with 60s idle cleanup.
 - **Rich Data Grid & Table Designer:** Added batch inline cell editing (`Save (N)` / `Discard`), a visual multi-rule Filter Bar, multi-row selection with bulk delete, CSV/JSON export, and Indexes & Foreign Keys inspection/management in Structure view.
 - **Monaco SQL Editor & Hardening:** Bundled Monaco locally in DatabaseView, added schema-aware SQL autocomplete and Run Selected, replaced native `alert()` dialogs with inline toasts, added form validation, redacted credentials from DB error messages, and hardened Electron `webPreferences` and navigation guards.
+
+<details>
+<summary><strong>Previous Releases (v1.2.1 &ndash; v1.0.1)</strong></summary>
 
 ### v1.2.1
 - **Live Terminal Runtime Switching (`current` Junction):** Added zero-UAC directory junctions (`~/KuroForge/runtime/<tool>/current`) so switching PHP, Node.js, Python, Go, MySQL, or PostgreSQL versions in **Services** immediately takes effect in already-open terminals (including `composer`) without restarting tabs.
@@ -107,6 +116,8 @@ Full-stack developers constantly context-switch between **VS Code**, local stack
 ### v1.0.1
 - **Remote Servers:** the service list now shows only systemd services that are actually installed on the server.
 
+</details>
+
 See all releases on the **[Releases](../../releases)** tab.
 
 ---
@@ -118,15 +129,13 @@ See all releases on the **[Releases](../../releases)** tab.
 - Built-in `+ New Project` scaffolding for **AI Prompt**, **Laravel**, **Laravel + React**, **Next.js**, **React + Vite**, **Vue + Vite**, **Hono API**, **FastAPI**, **Go**, and **Go Gin**.
 - Automatic JS package manager selection, database provisioning (**MySQL / PostgreSQL / SQLite** + auto-migrate), and Gitflow (`dev` branch) setup.
 
-### 2. Zero-Context-Switch Workspace
-- **Persistent Multi-Project Tabs**: Keep terminals, dev servers, and AI tasks alive while switching projects.
-- **Monaco Editor + Side-by-Side Diff**: Red/green diff highlights, gutter indicators, inline/side-by-side toggle, and `Ctrl+P` Quick File Search.
+### 2. Zero-Context-Switch Workspace & AI Agent
+- **Persistent Multi-Project Tabs & Session Restore**: Keep terminals, dev servers, and AI tasks alive while switching projects, with automatic per-project tab & layout persistence.
+- **Monaco Editor + Side-by-Side Diff + Inline Git Review**: Red/green diff highlights, inline gutter diff indicators, **Hunk Stage / Revert**, **Auto-Save**, **File Watcher**, **Image/SVG Preview**, `Ctrl+P` Quick File Search, and `Ctrl+Shift+O` **Symbol Outline**.
 - **VS Code-Style Source Control**: Staged & Unstaged changes, Stage/Unstage/Discard, `...` remote menu (**Pull**, **Pull from...**, **Push**, **Push to...**, **Sync**, **Fetch**), SVG **Git Graph** with clickable commit file diffs, and **Merge Flow** (`From -> To`).
-- **Code Intelligence (LSP)**: PHP (Intelephense, bundled) and Go (`gopls`, must be installed) with autocomplete, hover, diagnostics, and Go to Definition (`F12` / `Ctrl+Click`, across files).
-- **Emmet** for HTML, PHP, Blade, CSS/SCSS, and JSX/TSX, plus Laravel/Blade/Go snippets and `.blade.php` / `.env` highlighting.
-- **Search in Files & Replace** (`Ctrl+Shift+F`) with Match Case / Regex, **Format on Save** (Prettier, Laravel Pint, gofmt), and **Inline Git Blame**.
-- **Per-Project Run & Build Config**: Auto-detects Laravel/React/Next/Go or customize Run & Build commands per project.
-- **Integrated ConPTY Terminal** (`xterm.js` + `node-pty`) & **AI Agent** (`Antigravity agy CLI`, Gemini, OpenAI, Ollama, Custom) with Commit & Push automation.
+- **Code Intelligence (LSP) & Formatting**: PHP (Intelephense, bundled), TypeScript/JS, Python (`.venv` Pyright/Ruff), Go (`gopls`), and Rust with autocomplete, hover, diagnostics, Go to Definition (`F12` / `Ctrl+Click`), Emmet, and **Format on Save**.
+- **Smart ConPTY Terminal** (`xterm.js` + `node-pty`): Multi-tab & split-pane terminal with live runtime switching, Explorer file/image paste & drag-and-drop path insertion, clickable file paths (`:line:col`) & URLs, search (`Ctrl+F`), **Clear (`Ctrl+L`)**, and **Restart Shell**.
+- **AI Coding Agent**: Supports Antigravity (`agy`), Claude Code, Gemini CLI, Codex CLI, OpenCode, Gemini, OpenAI, and Ollama with **file/template attachments**, `@file` autocomplete, **Prompt Presets**, live tool stream, and Commit & Push automation.
 
 ### 3. API Client (Mini-Postman + AI)
 - **Project-Aware & Live Server Sync**: Auto-detects active project URLs, shows live running status, and starts local servers on demand.
@@ -138,14 +147,14 @@ See all releases on the **[Releases](../../releases)** tab.
 - Remote **SSH Tunnel** (pooled port-forwarding via `ssh2`) and **SSL/TLS** support, plus Create/Drop Database, Create/Rename/Truncate/Drop Table, and **Table Designer** (Columns, Indexes, Foreign Keys).
 - Interactive Data Grid (batch inline cell editing, visual multi-rule Filter Bar, multi-row bulk delete, CSV/JSON export), Monaco SQL Runner with schema-aware autocomplete, Run Selected, AI SQL Helper, and `.sql` Import/Export.
 
-### 4. Remote Servers (SSH & SFTP — 100% AI-Isolated)
+### 5. Remote Servers (SSH & SFTP — 100% AI-Isolated)
 - **Overview & Service Control**: Uptime, Load Average, Memory, Disk, and systemd service status/restart.
-- **Multi Deploy Scripts**: Save multiple multi-line deployment presets per server (with `~/` path support).
+- **Multi Deploy Scripts & Auto Run Top Popup**: Save multiple multi-line deployment presets per server (with `~/` path support) and opt-in **Auto Deploy on Push** with a global floating **top progress popup, expandable live log, hide-to-pill toggle, and desktop notifications**.
 - **Interactive SSH Terminal**: Full `xterm.js` + `ssh2` shell with right-click Copy/Paste.
 - **SFTP File Browser**: Browse directories, edit config files (`.env`, Nginx), upload, download, create folders, and delete.
 - **Remote Logs**: Tail server logs with presets and 1-click Copy Log.
 
-### 5. Dedicated `Services` Control Plane & Caddy `.test` Proxy
+### 6. Dedicated `Services` Control Plane & Caddy `.test` Proxy
 - **Start All / Stop All & Service Logs:** Manage **MySQL / MariaDB (`:3306`)**, **PostgreSQL (`:5432`)**, and **Redis (`:6379`)** with 1-click portable ZIP installation, automatic data initialization under `~/KuroForge/runtime/data/`, version switching, and live log viewing.
 - **Multi-Version Runtime Manager (`~/KuroForge/runtime/`):** 1-click install & active version switching for PHP (`8.1–8.4`), Node.js (`18–22`), pnpm, Python (`3.11–3.13`), Go (`1.22–1.24`), Composer, and Caddy.
 - **PHP Extensions & `php.ini` Editor:** Toggle extensions (`curl`, `gd`, `intl`, `mbstring`, `pdo_mysql`, `pdo_pgsql`, `pdo_sqlite`, `zip`, etc.) and edit INI directives visually.
@@ -178,8 +187,8 @@ Depending on which modules you use, prepare these tools:
 ## Download & Installation (Windows x64)
 
 Download the latest release from the **[Releases](../../releases)** tab:
-- **Installer (Recommended):** `kuroforge-1.2.2-setup.exe`
-- **Portable (No Install):** `KuroForge 1.2.2.exe`
+- **Installer (Recommended):** `kuroforge-1.3.0-setup.exe`
+- **Portable (No Install):** `KuroForge 1.3.0.exe`
 
 ### Windows SmartScreen Note
 Because KuroForge is currently distributed without a paid EV Code Signing certificate, Windows SmartScreen may show *"Windows protected your PC"* on first launch. Click **More info** -> **Run anyway** to proceed.
@@ -191,12 +200,12 @@ Use **Settings -> Backup & Restore Config** to export a `.json` backup (optional
 
 ## FAQ & Troubleshooting
 
-- **My Laragon is installed on `C:\laragon` instead of `D:\laragon`.**  
-  Open **Settings -> Laragon Directory**, change the path to `C:\laragon`, and click **Save & Rescan**.
+- **How do I install or switch PHP, Node.js, Python, Go, MySQL, PostgreSQL, or Redis versions?**  
+  Open the **Services** sidebar page and click **Install** on any runtime/service. Active version switches take effect immediately in open terminals via `~/KuroForge/runtime/<tool>/current`.
 - **`agy` CLI is not detected in AI Agent.**  
-  Verify `agy models` works in CMD/PowerShell and you are signed in, or switch AI Provider in **Settings** to Gemini / OpenAI / Ollama.
-- **PostgreSQL says "the database system is starting up" right after starting Laragon.**  
-  Wait 2–3 seconds and retry; KuroForge automatically retries startup connections in `v1.0.0+`.
+  Verify `agy models` works in CMD/PowerShell and you are signed in, or switch AI Provider in **Settings** to Claude Code, Gemini CLI, Codex, OpenCode, Gemini, OpenAI, or Ollama.
+- **How do I pass template files or code snippets to AI Agent?**  
+  Click **File** or **Editor Aktif** in the AI Agent composer, drag & drop files, paste copied files from Explorer, or type `@` to autocomplete files from your project.
 
 ---
 
