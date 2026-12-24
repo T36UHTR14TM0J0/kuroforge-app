@@ -58,3 +58,11 @@ See **[Release Notes](https://t36uhtr14tm0j0.github.io/kuroforge-app/guide/#/rel
 - **AI-Isolated Server Boundary:** Remote Servers (SSH/SFTP/Deploy) are 100% manual — AI has zero access to server credentials or execution.
 - **Encryption & Redaction:** Credentials are encrypted via Windows DPAPI (`safeStorage`), and secrets are automatically redacted from History and AI events.
 - **Built With:** Electron, Vite, TypeScript, React, Tailwind CSS v4, Monaco Editor, xterm.js, `node-pty`, `mysql2`, `pg`, `ssh2`.
+
+---
+
+## License
+
+Copyright (c) 2026 Teguh Triatmojo. All rights reserved.
+
+KuroForge is distributed as **proprietary freeware** under the terms of the [LICENSE](LICENSE) file: free to download and use for personal or work purposes, **not** permitted to be modified, reverse-engineered, rebranded, or resold.
