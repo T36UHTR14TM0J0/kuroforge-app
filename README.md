@@ -2,7 +2,7 @@
 
 **One desktop control plane for multi-version runtimes, local databases & Redis, code editing, Git cloning & source control, API testing, AI coding agents, and remote SSH/SFTP servers — 100% standalone with zero external stack required.**
 
-Built by **Teguh Triatmojo** • `v1.3.0` • Windows 10/11 (x64)
+Built by **Teguh Triatmojo** • `v1.3.1` • Windows 10/11 (x64)
 
 **[Landing Page](https://t36uhtr14tm0j0.github.io/kuroforge-app/)** • **[Full Documentation](https://t36uhtr14tm0j0.github.io/kuroforge-app/guide/)** • **[Download Latest Release](../../releases)**
 
@@ -33,15 +33,20 @@ Built by **Teguh Triatmojo** • `v1.3.0` • Windows 10/11 (x64)
 ## Quick Start (Windows 10/11 x64)
 
 1. Download the latest release from **[Releases](../../releases)**:
-   - **Installer (Recommended):** `kuroforge-1.3.0-setup.exe`
-   - **Portable (No Install):** `KuroForge 1.3.0.exe`
+   - **Installer (Recommended):** `kuroforge-1.3.1-setup.exe`
+   - **Portable (No Install):** `KuroForge.1.3.1.exe`
    *(If Windows SmartScreen appears, click **More info** -> **Run anyway**.)*
 2. On first launch, KuroForge initializes `~/KuroForge/projects/` and `~/KuroForge/runtime/`.
 3. Open **Services** to install & start your runtimes/databases, or open **Projects -> + New Project** to scaffold a new app.
 
 ---
 
-## What's New in v1.3.0
+## What's New in v1.3.1
+
+- **Electron Fuses Hardening:** Enforced `EnableEmbeddedAsarIntegrityValidation`, `OnlyLoadAppFromAsar`, `EnableCookieEncryption`, and disabled `RunAsNode`, `NODE_OPTIONS`, and Node CLI inspect arguments in packaged builds.
+- **Proprietary Freeware License (EULA):** Added `LICENSE` and `UNLICENSED` metadata clarifying free end-user usage while prohibiting unauthorized modification, reverse engineering, rebranding, or resale.
+
+### Previous: v1.3.0
 
 - **Full-Screen New Project Studio:** Prompt-first idea builder, live runtime/database pills, stack add-ons, and AI-generated **Blueprint (`PLAN.md`)** preview/editor.
 - **Blueprint Roadmap & Grouped Toolbar:** Milestone progress tracker in `AgentPanel` with 1-click **Next Milestone** execution, **`Run ▾`** split-button, and segmented layout toggles.
@@ -49,7 +54,7 @@ Built by **Teguh Triatmojo** • `v1.3.0` • Windows 10/11 (x64)
 - **Workspace & Terminal QoL:** Fixed duplicate `Ctrl+V`, Explorer file/image paste & clickable `:line:col` links, File Watcher, Session Persistence, Auto-Save, Symbol Outline (`Ctrl+Shift+O`), and **Hunk Stage / Revert**.
 - **Server Auto Run Top Popup:** Floating progress bar, expandable live log, and desktop notifications for Auto Deploy.
 
-See **[Release Notes](https://t36uhtr14tm0j0.github.io/kuroforge-app/guide/#/releases)** or **[GitHub Releases](../../releases)** for full history (`v1.0.1` – `v1.3.0`).
+See **[Release Notes](https://t36uhtr14tm0j0.github.io/kuroforge-app/guide/#/releases)** or **[GitHub Releases](../../releases)** for full history (`v1.0.1` – `v1.3.1`).
 
 ---
 
