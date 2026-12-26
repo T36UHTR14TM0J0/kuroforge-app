@@ -10,9 +10,27 @@ Built by **Teguh Triatmojo** • `v1.0.0` • Windows 10/11 (x64)
 
 ---
 
-### Product Walkthrough
+## Product Walkthrough
 
 ![KuroForge Demo](screenshots/demo-v2.gif)
+
+| Architecture &amp; Data Flow | Daily Developer Workflow |
+| :---: | :---: |
+| ![KuroForge Architecture](docs/assets/flow-architecture.gif) | ![KuroForge Workflow](docs/assets/flow-workflow.gif) |
+
+### Module Previews
+
+| Projects Dashboard &amp; Studio | Workspace IDE, LSP &amp; Git Graph |
+| :---: | :---: |
+| ![Projects Dashboard](screenshots/01-projects-dashboard-v2.png) | ![Workspace & Git Graph](screenshots/02-workspace-git-graph-v2.png) |
+
+| Database Manager (MySQL / PG / SQLite) | Remote Servers (SSH / SFTP) |
+| :---: | :---: |
+| ![Database Manager](screenshots/03-database-manager-v2.png) | ![Remote Servers](screenshots/04-servers-ssh.png) |
+
+| Services &amp; Portable Runtimes | In-App Documentation &amp; Release Notes |
+| :---: | :---: |
+| ![Services Control Plane](screenshots/05-laragon-control-v2.png) | ![Info & Docs](screenshots/06-info-docs-v2.png) |
 
 ---
 
