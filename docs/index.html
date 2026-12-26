@@ -21,7 +21,7 @@
             KURO<span class="text-orange-500">FORGE</span>
           </span>
           <span class="rounded border border-zinc-800 bg-zinc-900 px-2 py-0.5 text-xs text-zinc-400">
-            v1.3.3
+            v1.0.0
           </span>
         </a>
         <nav class="flex items-center gap-5 text-sm">
@@ -277,80 +277,33 @@
         </div>
       </section>
 
-      <!-- What's New -->
+      <!-- Release Highlights -->
       <section id="whats-new" class="mt-16 rounded-2xl border border-zinc-800 bg-zinc-900/40 p-8">
         <div class="flex flex-wrap items-center justify-between gap-2">
-          <h2 class="text-xl font-bold text-zinc-100">What's New</h2>
+          <h2 class="text-xl font-bold text-zinc-100">Release Highlights</h2>
           <a href="./guide/#/releases" class="text-xs font-semibold text-orange-400 hover:underline">
-            View Full Changelog &rarr;
+            View Full Release Notes &rarr;
           </a>
         </div>
 
-        <div class="mt-6 space-y-8">
-          <div>
-            <div class="flex items-center gap-3">
-              <h3 class="text-base font-semibold text-orange-400">v1.3.3</h3>
-              <span class="rounded bg-emerald-500/15 px-2 py-0.5 text-xs font-semibold text-emerald-400">Latest</span>
-            </div>
-            <ul class="mt-3 space-y-2 text-sm text-zinc-300">
-              <li>&bull; <strong>Inline AI Edit (<code>Ctrl+K</code>) &amp; Smart Context Mentions:</strong> Inline AI Edit with side-by-side <code>DiffEditor</code> preview and LSP diagnostic awareness, plus <code>@routes</code>, <code>@errors</code>, <code>@git</code>, and <code>@db</code> smart mentions in AI Agent.</li>
-              <li>&bull; <strong>Built-in Mailpit &amp; Trusted Local HTTPS:</strong> Added portable <strong>Mailpit</strong> (<code>:1025</code> SMTP / <code>:8025</code> Inbox UI) and 1-click <strong>HTTPS (<code>tls internal</code>)</strong> + <strong>Trust Local CA</strong> for <code>.test</code> domains in Services.</li>
-              <li>&bull; <strong>Native SQLite Support:</strong> Added SQLite (<code>.sqlite</code> / <code>.db</code>) support in Database Manager powered by <code>node:sqlite</code> with <code>.env</code> auto-import.</li>
-              <li>&bull; <strong>WebSocket &amp; SSE Streaming + Git-Friendly API Collections:</strong> Added <strong>HTTP / SSE / WS</strong> streaming modes and secret-sanitized <code>.kuroforge/api-collections.json</code> repo sync in API Client.</li>
-              <li>&bull; <strong>VSIX TextMate Grammars &amp; Architecture Polish:</strong> Added <code>.tmLanguage.json</code> to Monaco Monarch grammar conversion, modularized Workspace &amp; IPC, and added Vitest unit tests.</li>
-            </ul>
+        <div class="mt-6">
+          <div class="flex items-center gap-3">
+            <h3 class="text-base font-semibold text-orange-400">v1.0.0</h3>
+            <span class="rounded bg-emerald-500/15 px-2 py-0.5 text-xs font-semibold text-emerald-400">Initial Public Release</span>
           </div>
-
-          <div>
-            <div class="flex items-center gap-3">
-              <h3 class="text-base font-semibold text-sky-400">v1.3.2</h3>
-            </div>
-            <ul class="mt-3 space-y-2 text-sm text-zinc-300">
-              <li>&bull; <strong>Extension Manager (OpenVSX / VSIX):</strong> Integrated Extension Manager in the Workspace supporting OpenVSX marketplace search/install, local <code>.vsix</code> package parsing and installation, and extension management.</li>
-              <li>&bull; <strong>LSP Code Actions &amp; Monaco Integration:</strong> Extended Language Server support with code actions and extension-contributed editor capabilities.</li>
-            </ul>
-          </div>
-
-          <div>
-            <div class="flex items-center gap-3">
-              <h3 class="text-base font-semibold text-sky-400">v1.3.1</h3>
-            </div>
-            <ul class="mt-3 space-y-2 text-sm text-zinc-300">
-              <li>&bull; <strong>Electron Fuses Hardening:</strong> Enforced ASAR integrity validation, <code>OnlyLoadAppFromAsar</code>, cookie encryption, and disabled <code>RunAsNode</code>, <code>NODE_OPTIONS</code>, and Node CLI inspect flags in packaged builds.</li>
-              <li>&bull; <strong>Proprietary Freeware License (EULA):</strong> Added <code>LICENSE</code> clarifying free end-user usage while prohibiting unauthorized modification, reverse engineering, rebranding, or resale.</li>
-            </ul>
-          </div>
-
-          <div>
-            <div class="flex items-center gap-3">
-              <h3 class="text-base font-semibold text-sky-400">v1.3.0</h3>
-            </div>
-            <ul class="mt-3 space-y-2 text-sm text-zinc-300">
-              <li>&bull; <strong>Full-Screen New Project Studio:</strong> Split-pane Studio with prompt-first idea builder, live runtime &amp; database service pills (1-click Start), stack add-ons, presets, and AI-generated <strong>Blueprint (<code>PLAN.md</code>)</strong> preview/editor.</li>
-              <li>&bull; <strong>Blueprint Roadmap &amp; Grouped Workspace Toolbar:</strong> Auto-parsing <code>PLAN.md</code> milestone tracker in AI Agent with 1-click <strong>Next Milestone</strong> execution, plus a cleaner <strong>Run ▾</strong> split-button and segmented layout toggles.</li>
-              <li>&bull; <strong>AI Agent File &amp; Template Input:</strong> Multi-file/template attachments via picker, drag &amp; drop, Explorer clipboard paste, or Active Editor/Selection, plus <code>@file</code> autocomplete and custom <strong>Prompt Presets</strong>.</li>
-              <li>&bull; <strong>Terminal &amp; Workspace QoL:</strong> Fixed duplicate <code>Ctrl+V</code> paste, added Explorer file/image paste &amp; clickable links, File Watcher, Session Persistence, Auto-Save, Symbol Outline (<code>Ctrl+Shift+O</code>), and inline <strong>Hunk Stage / Revert</strong>.</li>
-              <li>&bull; <strong>Server Auto Run Top Popup &amp; Notifications:</strong> Global floating progress popup with expandable live log and desktop notifications on Auto Deploy completion or failure.</li>
-            </ul>
-          </div>
-
-          <div>
-            <div class="flex items-center gap-3">
-              <h3 class="text-base font-semibold text-sky-400">v1.2.2</h3>
-            </div>
-            <ul class="mt-3 space-y-2 text-sm text-zinc-300">
-              <li>&bull; <strong>Navicat-Style Sidebar Tree &amp; Multi-Tab Workspace:</strong> Databases, Tables, Views, Functions, and Triggers in a collapsible tree with side-by-side table and SQL tabs.</li>
-              <li>&bull; <strong>SSH Tunnel Pool &amp; SSL/TLS:</strong> Connect securely to remote MySQL/PostgreSQL databases over pooled SSH tunnels and SSL/TLS.</li>
-              <li>&bull; <strong>Rich Data Grid &amp; Table Designer:</strong> Batch inline cell editing, visual Filter Bar, bulk delete, CSV/JSON export, Indexes &amp; Foreign Keys management, and offline Monaco SQL.</li>
-            </ul>
-          </div>
+          <ul class="mt-3 space-y-2 text-sm text-zinc-300">
+            <li>&bull; <strong>Services &amp; Trusted Local HTTPS:</strong> Portable <code>MySQL/MariaDB</code>, <code>PostgreSQL</code>, <code>Redis</code>, <strong>Mailpit</strong> (<code>:1025</code> SMTP / <code>:8025</code> Inbox UI), multi-version <code>PHP/Node/pnpm/Python/Go/Composer</code> with instant <code>current</code> junction switching, and Caddy <code>.test</code> HTTP/HTTPS (<code>tls internal</code> + Local CA).</li>
+            <li>&bull; <strong>Projects &amp; Workspace IDE:</strong> Split-pane <strong>New Project Studio</strong> with AI <strong>Blueprint (<code>PLAN.md</code>)</strong>, Monaco + bundled LSP + code actions, OpenVSX/VSIX Extension Manager with TextMate grammars, <strong>Inline AI Edit (<code>Ctrl+K</code>)</strong>, File Watcher, Session Persistence, Symbol Outline, inline <strong>Hunk Stage / Revert</strong>, Git Graph, and ConPTY Terminal.</li>
+            <li>&bull; <strong>AI Agent, API Client &amp; Database Manager:</strong> Multi-CLI AI Agent with <code>@file</code> &amp; smart context (<code>@routes</code>, <code>@errors</code>, <code>@git</code>, <code>@db</code>), <strong>HTTP / SSE / WebSocket</strong> API Client with <code>.kuroforge/api-collections.json</code> repo sync, and Navicat-style <strong>MySQL / PostgreSQL / SQLite</strong> manager with pooled SSH tunneling.</li>
+            <li>&bull; <strong>Hardened Desktop Security:</strong> Electron Fuses binary hardening, OS <code>safeStorage</code> keyring encryption, automatic secret redaction, and 100% AI-isolated Remote Servers (SSH/SFTP).</li>
+          </ul>
         </div>
 
         <a
           href="https://github.com/T36UHTR14TM0J0/kuroforge-app/releases"
           class="mt-6 inline-block text-sm text-orange-400 hover:underline"
         >
-          Download Releases on GitHub &rarr;
+          Download v1.0.0 on GitHub &rarr;
         </a>
       </section>
 
@@ -383,7 +336,7 @@
 
     <footer class="border-t border-zinc-800/80 py-8 text-center text-xs text-zinc-500">
       <div class="mx-auto flex max-w-6xl flex-wrap items-center justify-center gap-4 px-6">
-        <span>KuroForge v1.3.3 &bull; Built by Teguh Triatmojo</span>
+        <span>KuroForge v1.0.0 &bull; Built by Teguh Triatmojo</span>
         <span>&bull;</span>
         <a href="./guide/" class="hover:text-zinc-300">Documentation</a>
         <a href="./guide/#/releases" class="hover:text-zinc-300">Release Notes</a>

@@ -1,6 +1,6 @@
 # Welcome to KuroForge Documentation
 
-**KuroForge** (`v1.3.3`) is a standalone, multi-stack **Developer Control Plane** for Windows 10/11 (x64). It unifies local runtime management, code editing, Git workflows, AI coding agents, API testing, Navicat-style database administration, and remote VPS operations into one desktop workspace.
+**KuroForge** (`v1.0.0`) is a standalone, multi-stack **Developer Control Plane** for Windows 10/11 (x64). It unifies local runtime management, code editing, Git workflows, AI coding agents, API testing, Navicat-style database administration, and remote VPS operations into one desktop workspace.
 
 ---
 
@@ -34,4 +34,4 @@ Instead of juggling separate tools — Laragon/XAMPP, VS Code, Postman, Navicat/
 - [API Client (HTTP, SSE, WebSocket & Repo Sync)](api-client.md)
 - [Database Manager (MySQL, PostgreSQL & SQLite)](database-manager.md)
 - [Remote Servers (SSH & SFTP)](remote-servers.md)
-- [Release Notes (`v1.3.3`)](releases.md)
+- [Release Notes (`v1.0.0`)](releases.md)

@@ -20,5 +20,5 @@
   - [Security & Secret Redaction](security-faq.md#security-architecture)
   - [Keyboard Shortcuts](security-faq.md#keyboard-shortcuts)
   - [FAQ & Troubleshooting](security-faq.md#faq--troubleshooting)
-  - [Release Notes (v1.3.3)](releases.md)
+  - [Release Notes (v1.0.0)](releases.md)
   - [Back to Landing Page](../index.html)
