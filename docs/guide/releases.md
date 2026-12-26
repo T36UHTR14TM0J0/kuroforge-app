@@ -4,7 +4,21 @@ Official Windows installers (`kuroforge-<version>-setup.exe`) and portable execu
 
 ---
 
-## v1.3.0 — Latest
+## v1.3.3 — Latest
+
+### Highlights
+**Inline AI Edit (`Ctrl+K`)**, **Smart Context Mentions (`@routes`, `@errors`, `@git`, `@db`)**, built-in **Mailpit** local SMTP catcher, **Trusted Local HTTPS (`.test` via Caddy Local CA)**, native **SQLite** database support, **WebSocket & SSE** streaming in API Client, Git-friendly `.kuroforge/api-collections.json`, and **VSIX TextMate grammar** conversion.
+
+---
+
+## v1.3.2
+
+### Highlights
+Integrated **Extension Manager** (OpenVSX search/install + local `.vsix` parser) and **LSP Code Actions** in Monaco.
+
+---
+
+## v1.3.0
 
 ### Highlights
 Full-screen **New Project Studio**, **Blueprint Roadmap (`PLAN.md`)**, grouped Workspace toolbar, AI Agent file/template attachments, smarter ConPTY Terminal, inline Git Hunk Stage/Revert, and Auto Deploy top progress notifications.
