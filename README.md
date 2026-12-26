@@ -28,9 +28,13 @@ Built by **Teguh Triatmojo** • `v1.0.0` • Windows 10/11 (x64)
 | :---: | :---: |
 | ![Database Manager](screenshots/03-database-manager-v2.png) | ![Remote Servers](screenshots/04-servers-ssh.png) |
 
-| Services &amp; Portable Runtimes | In-App Documentation &amp; Release Notes |
+| Services &amp; Portable Runtimes (Mailpit &amp; HTTPS) | API Client (HTTP / SSE / WebSocket) |
 | :---: | :---: |
-| ![Services Control Plane](screenshots/05-laragon-control-v2.png) | ![Info & Docs](screenshots/06-info-docs-v2.png) |
+| ![Services Control Plane](screenshots/05-services-v2.png) | ![API Client](screenshots/07-api-client-v2.png) |
+
+| In-App Documentation &amp; Release Notes | |
+| :---: | :---: |
+| ![Info & Docs](screenshots/06-info-docs-v2.png) | |
 
 ---
 
