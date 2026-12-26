@@ -5,9 +5,14 @@
 - **Core Modules**
   - [Projects & New Project Studio](projects-studio.md)
   - [Services & Runtimes](services-runtimes.md)
+    - [Mailpit Local SMTP](services-runtimes.md#5-built-in-mailpit-local-smtp-catcher)
+    - [Caddy .test & Local HTTPS](services-runtimes.md#6-caddy-test-local-proxy--trusted-local-https)
   - [Workspace, Editor & Terminal](workspace-terminal.md)
+    - [Inline AI Edit & Extensions](workspace-terminal.md#editor-features)
   - [AI Coding Agent](ai-agent.md)
+    - [Smart Context Mentions](ai-agent.md#3-file-template--selection-attachments)
   - [API Client](api-client.md)
+    - [WebSocket, SSE & Repo Sync](api-client.md#3-payloads-environments--collection-runner)
   - [Database Manager](database-manager.md)
   - [Remote Servers (SSH & SFTP)](remote-servers.md)
 
@@ -15,5 +20,5 @@
   - [Security & Secret Redaction](security-faq.md#security-architecture)
   - [Keyboard Shortcuts](security-faq.md#keyboard-shortcuts)
   - [FAQ & Troubleshooting](security-faq.md#faq--troubleshooting)
-  - [Release Notes](releases.md)
+  - [Release Notes (v1.3.3)](releases.md)
   - [Back to Landing Page](../index.html)

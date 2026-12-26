@@ -31,7 +31,9 @@
 - **Rust:** `rust-analyzer`
 
 ### Editor Features
-- Autocomplete, hover documentation, live diagnostics, and **Go to Definition (`F12` / `Ctrl+Click`)** across files.
+- Autocomplete, hover documentation, live diagnostics, **LSP Code Actions**, and **Go to Definition (`F12` / `Ctrl+Click`)** across files.
+- **Inline AI Edit (`Ctrl+K`):** Select code (or place cursor near an LSP diagnostic) and press `Ctrl+K` or click **AI Edit** in the editor header to generate and preview changes in a side-by-side **DiffEditor** before applying.
+- **Extension Manager (OpenVSX / VSIX) & TextMate Grammars:** Open the **Extensions** sidebar tab to search/install from OpenVSX or load local `.vsix` packages — supporting themes, snippets, language definitions, and `.tmLanguage.json` syntax highlighting converted to Monaco Monarch tokenizers.
 - **Emmet** support for HTML, PHP, Blade, CSS/SCSS, and JSX/TSX.
 - **Syntax Highlighting:** Includes `.blade.php` and `.env` files, plus Laravel/Blade/Go snippets.
 - **Symbol Outline (`Ctrl+Shift+O`):** Jump to classes, methods, and functions in the current file.

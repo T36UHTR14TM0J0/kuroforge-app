@@ -37,6 +37,8 @@ Scan up to **1,000 routes** with instant method filtering and search:
 - **Request Body:** JSON (Monaco Editor), Raw, Query Params, Headers, and `multipart/form-data` with native file picker.
 - **Multi-Environment Manager:** Switch between `Local`, `Staging`, and `Production` variables, plus an **`Ignore SSL`** toggle for self-signed local certificates.
 - **Collections & Assertions:** Organize requests into folders, add Assertions (`Status`, `JSON Path`, `Max ms`), extract JSON response variables, compare responses with **Response Diff**, and run folders/collections via **Collection Runner**.
+- **WebSocket (`WS`) & Server-Sent Events (`SSE`) Streaming:** Switch the request bar mode from **HTTP** to **SSE** or **WS**, click **Connect**, monitor live incoming/outgoing frames in the **Stream** tab, and send WebSocket messages interactively.
+- **Git-Friendly Project Collections (`.kuroforge/api-collections.json`):** When a project is selected, use **Save Repo** to export requests and environments into `.kuroforge/api-collections.json` with all auth tokens, passwords, and sensitive environment variables automatically stripped for safe Git commits, and **Load Repo** to import team collections.
 - **Binary / Image Preview:** View image responses inline or download binary files.
 - **Import / Export:** Import or export **cURL**, **Postman v2.x**, and **OpenAPI / Swagger**.
 

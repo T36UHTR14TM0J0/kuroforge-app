@@ -1,6 +1,6 @@
 # Database Manager (Navicat-Style)
 
-KuroForge includes a native **MySQL / MariaDB** and **PostgreSQL** administration client — replacing phpMyAdmin, HeidiSQL, or Navicat for both local and remote databases.
+KuroForge includes a native **MySQL / MariaDB**, **PostgreSQL**, and **SQLite** administration client — replacing phpMyAdmin, HeidiSQL, or Navicat for both local and remote databases.
 
 ---
 
@@ -8,7 +8,8 @@ KuroForge includes a native **MySQL / MariaDB** and **PostgreSQL** administratio
 
 - **Collapsible Object Tree:** Browse `Database -> Tables / Views / Functions / Triggers` with per-database object caching.
 - **Unified Multi-Tab Workspace:** Open multiple table data grids, structure designers, and SQL consoles side by side.
-- **1-Click `.env` Import:** Automatically import host, port, database, username, and password from any detected project's `.env` file.
+- **1-Click `.env` Import:** Automatically import host, port, database, username, and password (or `DB_CONNECTION=sqlite` file path) from any detected project's `.env` file.
+- **Native SQLite Support (`.sqlite` / `.db`):** Select **SQLite** in **Add Connection**, browse to any local `.sqlite` or `.db` file, and inspect tables, structure, indexes, foreign keys, data grid, and SQL queries powered by Node's built-in `node:sqlite`.
 - **Quick-Start Banner:** If local MySQL or PostgreSQL is stopped, click **Start MySQL / PostgreSQL** directly in the error banner to boot the service and auto-refresh.
 
 ---

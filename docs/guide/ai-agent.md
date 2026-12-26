@@ -38,8 +38,13 @@ Give the AI Agent exact context using any of these methods:
 - **File Picker:** Click **File** in the composer to attach multiple reference files or templates.
 - **Drag & Drop / Clipboard Paste:** Drag files from Windows Explorer or paste copied files/images (`Ctrl+V`) directly into the prompt area.
 - **Active Editor / Selection:** Click **Editor Aktif** to attach the currently open file or highlighted code selection.
-- **`@file` Autocomplete:** Type `@` inside the prompt box to fuzzy-search and mention project files.
-- **Send to AI Agent:** Use the **Ask AI / Send to AI Agent** action in **File Explorer** or the **Monaco Editor** header.
+- **`@file` & Smart Context Mentions:** Type `@` inside the prompt box to fuzzy-search project files or attach live smart contexts:
+  - `@routes` — Discovered API endpoints in the project
+  - `@errors` — Active LSP diagnostics & errors
+  - `@git` — Current `git status` and `git diff --stat`
+  - `@db` — Saved Database Manager connections
+- **Inline AI Edit (`Ctrl+K`):** Trigger quick AI code edits and diagnostic fixes directly inside Monaco Editor with a side-by-side **DiffEditor** preview.
+- **Send to AI Agent:** Use the **To Agent / Send to AI Agent** action in **File Explorer** or the **Monaco Editor** header.
 - **Prompt Presets:** Pick from built-in presets or create your own reusable **Custom Prompt Presets**.
 
 ---

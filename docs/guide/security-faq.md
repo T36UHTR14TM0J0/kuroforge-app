@@ -18,6 +18,7 @@ KuroForge is designed around a strict **Local-to-Prod Safe Boundary**:
 | Shortcut | Context | Action |
 | --- | --- | --- |
 | `Ctrl + P` | Workspace | Quick Open file search |
+| `Ctrl + K` | Monaco Editor | Inline AI Edit / Fix Diagnostic (with Diff preview) |
 | `Ctrl + Shift + O` | Monaco Editor | Symbol Outline |
 | `Ctrl + Shift + F` | Workspace | Search & Replace in Files |
 | `F12` / `Ctrl + Click` | Monaco Editor | Go to Definition (LSP, across files) |

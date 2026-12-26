@@ -47,9 +47,10 @@
         </h1>
         <p class="mx-auto max-w-2xl text-base text-zinc-400">
           <strong>KuroForge</strong> unifies a Laragon-style <strong>Services</strong> control plane
-          (Portable MySQL/MariaDB, PostgreSQL, Redis, PHP, Node, pnpm, Python, Go, Caddy),
-          <strong>New Project Studio</strong>, Monaco + LSP, AI Coding Agent, API Client,
-          Navicat-style Database Manager, and Remote SSH/SFTP into one standalone desktop app.
+          (Portable MySQL/MariaDB, PostgreSQL, Redis, Mailpit, PHP, Node, pnpm, Python, Go, Caddy),
+          <strong>New Project Studio</strong>, Monaco + LSP + VSIX Extensions, Inline AI Edit &amp; Coding Agent,
+          API Client (HTTP/SSE/WS), Navicat-style Database Manager (MySQL/PostgreSQL/SQLite), and
+          Remote SSH/SFTP into one standalone desktop app.
         </p>
         <div class="flex flex-wrap justify-center gap-3 pt-2">
           <a
@@ -223,6 +224,51 @@
             </p>
             <a href="./guide/#/remote-servers" class="inline-block text-xs font-semibold text-rose-400 hover:underline">
               Read Remote Servers Docs &rarr;
+            </a>
+          </div>
+        </div>
+      </section>
+
+      <!-- Documentation Sidebar Directory -->
+      <section id="guide" class="mt-16 rounded-2xl border border-zinc-800 bg-zinc-900/40 p-8">
+        <div class="flex flex-wrap items-center justify-between gap-2">
+          <h2 class="text-xl font-bold text-zinc-100">Documentation &amp; Guide</h2>
+          <a href="./guide/" class="text-xs font-semibold text-orange-400 hover:underline">
+            Open Full Docsify Guide &rarr;
+          </a>
+        </div>
+        <div class="mt-6 grid gap-6 md:grid-cols-[240px_1fr]">
+          <aside class="space-y-1 rounded-xl border border-zinc-800 bg-zinc-950/80 p-3 text-xs">
+            <div class="px-2 py-1 text-[10px] font-bold uppercase tracking-wider text-zinc-500">
+              Guide Sidebar
+            </div>
+            <a href="./guide/#/getting-started" class="block rounded-md px-2.5 py-1.5 text-zinc-300 hover:bg-orange-500/10 hover:text-orange-300">Getting Started</a>
+            <a href="./guide/#/projects-studio" class="block rounded-md px-2.5 py-1.5 text-zinc-300 hover:bg-orange-500/10 hover:text-orange-300">Projects &amp; New Project Studio</a>
+            <a href="./guide/#/services-runtimes" class="block rounded-md px-2.5 py-1.5 text-zinc-300 hover:bg-orange-500/10 hover:text-orange-300">Services, Mailpit &amp; Caddy HTTPS</a>
+            <a href="./guide/#/workspace-terminal" class="block rounded-md px-2.5 py-1.5 text-zinc-300 hover:bg-orange-500/10 hover:text-orange-300">Workspace, VSIX &amp; Terminal</a>
+            <a href="./guide/#/ai-agent" class="block rounded-md px-2.5 py-1.5 text-zinc-300 hover:bg-orange-500/10 hover:text-orange-300">AI Coding Agent &amp; Ctrl+K</a>
+            <a href="./guide/#/api-client" class="block rounded-md px-2.5 py-1.5 text-zinc-300 hover:bg-orange-500/10 hover:text-orange-300">API Client (HTTP / SSE / WS)</a>
+            <a href="./guide/#/database-manager" class="block rounded-md px-2.5 py-1.5 text-zinc-300 hover:bg-orange-500/10 hover:text-orange-300">Database (MySQL / PG / SQLite)</a>
+            <a href="./guide/#/remote-servers" class="block rounded-md px-2.5 py-1.5 text-zinc-300 hover:bg-orange-500/10 hover:text-orange-300">Remote Servers (SSH &amp; SFTP)</a>
+            <a href="./guide/#/security-faq" class="block rounded-md px-2.5 py-1.5 text-zinc-300 hover:bg-orange-500/10 hover:text-orange-300">Shortcuts, Security &amp; FAQ</a>
+            <a href="./guide/#/releases" class="block rounded-md px-2.5 py-1.5 font-medium text-orange-400 hover:bg-orange-500/10">Release Notes (v1.3.3)</a>
+          </aside>
+          <div class="grid gap-3 sm:grid-cols-2">
+            <a href="./guide/#/services-runtimes" class="rounded-xl border border-zinc-800 bg-zinc-950/60 p-4 transition hover:border-orange-500/40">
+              <div class="text-sm font-semibold text-zinc-100">Mailpit &amp; Trusted Local HTTPS</div>
+              <p class="mt-1 text-xs text-zinc-400">Capture local SMTP emails on <code>:1025</code> with Inbox UI (<code>:8025</code>) and enable <code>https://*.test</code> via Caddy Local CA.</p>
+            </a>
+            <a href="./guide/#/ai-agent" class="rounded-xl border border-zinc-800 bg-zinc-950/60 p-4 transition hover:border-orange-500/40">
+              <div class="text-sm font-semibold text-zinc-100">Inline AI (Ctrl+K) &amp; Smart Context</div>
+              <p class="mt-1 text-xs text-zinc-400">Refactor or fix LSP errors with live <code>DiffEditor</code> previews, plus <code>@routes</code>, <code>@errors</code>, <code>@git</code>, and <code>@db</code> mentions.</p>
+            </a>
+            <a href="./guide/#/api-client" class="rounded-xl border border-zinc-800 bg-zinc-950/60 p-4 transition hover:border-orange-500/40">
+              <div class="text-sm font-semibold text-zinc-100">WebSocket, SSE &amp; Repo Collections</div>
+              <p class="mt-1 text-xs text-zinc-400">Test real-time <code>ws://</code> and <code>text/event-stream</code> endpoints and commit secret-free <code>.kuroforge/api-collections.json</code>.</p>
+            </a>
+            <a href="./guide/#/database-manager" class="rounded-xl border border-zinc-800 bg-zinc-950/60 p-4 transition hover:border-orange-500/40">
+              <div class="text-sm font-semibold text-zinc-100">Native SQLite &amp; VSIX Grammars</div>
+              <p class="mt-1 text-xs text-zinc-400">Inspect local <code>.sqlite/.db</code> files via <code>node:sqlite</code> and load TextMate grammars from OpenVSX/VSIX extensions.</p>
             </a>
           </div>
         </div>

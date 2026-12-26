@@ -7,7 +7,7 @@ The **Services** sidebar page is a Laragon-style control plane for local databas
 ## 1. Services Control Plane
 
 ### Global Controls
-- **Start All / Stop All:** Boot or shut down all installed local services (MySQL/MariaDB, PostgreSQL, Redis, Caddy) in one click.
+- **Start All / Stop All:** Boot or shut down all installed local services (MySQL/MariaDB, PostgreSQL, Redis, Mailpit, Caddy) in one click.
 - **Open Runtime Folder:** Opens `~/KuroForge/runtime/` in Windows File Explorer.
 - **Rescan:** Re-detects installed runtimes and active ports.
 - **Top-Bar Services Popover:** Check port status (`< 50ms` concurrent TCP probing) and start/stop services from anywhere in KuroForge without leaving your current view.
@@ -22,7 +22,8 @@ The **Services** sidebar page is a Laragon-style control plane for local databas
 | **MySQL / MariaDB** | `3306` | `11.4`, `10.11` | `~/KuroForge/runtime/data/mysql` |
 | **PostgreSQL** | `5432` | `18`, `17`, `16`, `15` | `~/KuroForge/runtime/data/postgres` |
 | **Redis** | `6379` | Portable Windows (`tporadowski/redis`) | `~/KuroForge/runtime/data/redis` |
-| **Caddy** | `80` | Latest portable binary | `~/KuroForge/runtime/bin/` |
+| **Mailpit** | `1025` / `8025` | Latest portable binary (`axllent/mailpit`) | `~/KuroForge/runtime/data/mailpit` |
+| **Caddy** | `80` / `443` | Latest portable binary | `~/KuroForge/runtime/caddy/` |
 
 ### Automatic First-Run Initialization & Quick-Start
 - On first install, MySQL/MariaDB and PostgreSQL automatically initialize their isolated `runtime/data/` directories.
@@ -61,8 +62,18 @@ Click **Configure PHP** inside **Services** to manage PHP visually:
 
 ---
 
-## 5. Caddy `.test` Local Proxy
+## 5. Built-in Mailpit (Local SMTP Catcher)
 
-KuroForge automatically generates and reloads `Caddyfile` rules so local projects can be served via clean `.test` URLs (e.g., `http://my-app.test`):
-1. Ensure **Caddy** is running in **Services** (port `80`).
-2. Open your project in **Workspace** and use **`Run ▾ → Open .test`** (or configure custom port/proxy rules under **`Run ▾ → Run & Port Config`**).
+KuroForge includes a 1-click portable **Mailpit** installer and service controller for testing emails locally without sending real emails:
+1. Click **Install** on the **Mailpit** card inside **Services**, then click **Start**.
+2. Mailpit listens on SMTP `127.0.0.1:1025` and serves its web inbox on `http://127.0.0.1:8025` (accessible directly via the **Inbox UI** button).
+3. Configure your project's `.env` with `MAIL_HOST=127.0.0.1` and `MAIL_PORT=1025` to capture registration, password reset, and notification emails.
+
+---
+
+## 6. Caddy `.test` Local Proxy & Trusted Local HTTPS
+
+KuroForge automatically generates and reloads `Caddyfile` rules so local projects can be served via clean `.test` URLs (e.g., `http://my-app.test` or `https://my-app.test`):
+1. Ensure **Caddy** is installed in **Services**.
+2. **(Optional) Trusted Local HTTPS:** Toggle **HTTPS: On (`tls internal`)** on the Caddy card and click **Trust Local CA** (`caddy trust`) so browsers trust `https://*.test` certificates automatically (ideal for Sanctum cookies, OAuth callbacks, PWA, and WebAuthn).
+3. Open your project in **Workspace** and use **`Run ▾ → Open .test`** (or configure custom port/proxy rules under **`Run ▾ → Run & Port Config`**).
