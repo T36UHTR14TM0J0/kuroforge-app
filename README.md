@@ -2,7 +2,7 @@
 
 **One desktop control plane for multi-version runtimes, local databases, Redis & Mailpit, code editing, Git workflows, API testing, AI coding agents, and remote SSH/SFTP servers — 100% standalone with zero external stack required.**
 
-Built by **Teguh Triatmojo** • `v1.0.0` • Windows 10/11 (x64)
+Built by **Teguh Triatmojo** • `v1.0.1` • Windows 10/11 (x64)
 
 **[Landing Page](https://t36uhtr14tm0j0.github.io/kuroforge-app/)** • **[Full Documentation](https://t36uhtr14tm0j0.github.io/kuroforge-app/guide/)** • **[Download Latest Release](../../releases)**
 
@@ -55,11 +55,20 @@ Built by **Teguh Triatmojo** • `v1.0.0` • Windows 10/11 (x64)
 ## Quick Start (Windows 10/11 x64)
 
 1. Download the latest release from **[Releases](../../releases)**:
-   - **Installer (Recommended):** `kuroforge-1.0.0-setup.exe`
-   - **Portable (No Install):** `KuroForge.1.0.0.exe`
+   - **Installer (Recommended):** `kuroforge-1.0.1-setup.exe`
+   - **Portable (No Install):** `KuroForge.1.0.1.exe`
    *(If Windows SmartScreen appears, click **More info** -> **Run anyway**.)*
 2. On first launch, KuroForge initializes `~/KuroForge/projects/` and `~/KuroForge/runtime/`.
 3. Open **Services** to install & start your runtimes/databases, or open **Projects -> + New Project** to scaffold a new app.
+
+---
+
+## What's New in v1.0.1
+
+- **Persistent Terminal Sessions on Collapse:** Collapsing or hiding the Workspace terminal panel keeps PTY sessions and background servers (`php artisan serve`, etc.) running until the tab or workspace is closed, with automatic re-fit on expand.
+- **Resizable Workspace Sidebar & AI Agent Panel:** Drag-to-resize handles (with persisted widths) for both the left Workspace sidebar and the right AI Agent panel.
+- **AI Agent Input & Command Copy:** Auto-resizing prompt textarea, one-click **Copy** button on code/command blocks, click-to-copy on inline commands, and a cleaner wrapped Quick Action Toolbar with an interactive `@ Context` trigger.
+- **Source Control Quick Discard All:** Added a direct **Discard All Changes** button in the `Changes` header alongside Refresh and Stage All.
 
 ---
 
