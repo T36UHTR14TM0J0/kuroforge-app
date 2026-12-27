@@ -2,7 +2,7 @@
 
 **One desktop control plane for multi-version runtimes, local databases, Redis & Mailpit, code editing, Git workflows, API testing, AI coding agents, and remote SSH/SFTP servers — 100% standalone with zero external stack required.**
 
-Built by **Teguh Triatmojo** • `v1.0.2` • Windows 10/11 (x64)
+Built by **Teguh Triatmojo** • `v1.0.3` • Windows 10/11 (x64)
 
 **[Landing Page](https://t36uhtr14tm0j0.github.io/kuroforge-app/)** • **[Full Documentation](https://t36uhtr14tm0j0.github.io/kuroforge-app/guide/)** • **[Download Latest Release](../../releases)**
 
@@ -55,11 +55,19 @@ Built by **Teguh Triatmojo** • `v1.0.2` • Windows 10/11 (x64)
 ## Quick Start (Windows 10/11 x64)
 
 1. Download the latest release from **[Releases](../../releases)**:
-   - **Installer (Recommended):** `kuroforge-1.0.2-setup.exe`
-   - **Portable (No Install):** `KuroForge.1.0.2.exe`
+   - **Installer (Recommended):** `kuroforge-1.0.3-setup.exe`
+   - **Portable (No Install):** `KuroForge 1.0.3.exe`
    *(If Windows SmartScreen appears, click **More info** -> **Run anyway**.)*
 2. On first launch, KuroForge initializes `~/KuroForge/projects/` and `~/KuroForge/runtime/`.
 3. Open **Services** to install & start your runtimes/databases, or open **Projects -> + New Project** to scaffold a new app.
+
+---
+
+## What's New in v1.0.3
+
+- **Full Test Suite Execution (`tests/` + `src/`):** Updated `vitest.config.mts` to include `tests/**/*.test.ts` alongside `src/**/*.test.ts`, enabling all 30 test suites (93 tests) under `pnpm test` and aligning `changelogParser.test.ts` with dynamic version checks.
+- **Modularized API Client Modals & Helpers:** Extracted `ApiClientModals` (`Environment Variables`, `Import cURL / Collection`, `Extract JSON Variable`, `Collection Runner`) and shared request/cURL helpers into `src/renderer/src/components/apiclient/`.
+- **Desktop Identity & Lint Cleanup:** Updated `electronApp.setAppUserModelId` in `src/main/index.ts` to `com.kuroforge.app` (matching `electron-builder.yml`) and resolved all `no-useless-assignment` ESLint errors across main and renderer services.
 
 ---
 
