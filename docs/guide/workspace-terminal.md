@@ -12,7 +12,11 @@
   - **Build:** Runs the stack's production build command.
   - **Open `.test`:** Opens the project's Caddy `.test` URL in your browser.
   - **Run & Port Config:** Customize the run command or target port per project.
-- **Segmented Layout Pill:** Toggle **`Files`**, **`Terminal`**, **`Agent`**, and **`Quick Open`** (`Ctrl+P`).
+- **Compact Workspace Sidebar & Toolbar:** Non-wrapping VS Code-style Icon Tab Bar + Section Header, plus a 3-zone topbar with **Go Back / Go Forward** history, Command Palette (`Ctrl+Shift+P`), **Zen Mode**, and clickable **Project Runtime Versions** badge.
+- **Per-Project Dynamic Multi-Language Runtime:** Auto-detects and isolates runtime versions per project for **PHP** (`composer.json`, `.php-version`), **Node.js** (`.nvmrc`, `.node-version`, `package.json`), **Python** (`.python-version`, `pyproject.toml`), **Go** (`go.mod`, `.go-version`), **Composer**, and **pnpm** across Terminal ConPTY, Formatters, API Client servers, and LSPs.
+- **`.env` Visual Editor & `.env.example` Diff Checker:** Structured `.env*` manager with secret masking, missing-key diff detection, 1-click **Sync Missing Keys**, and `APP_KEY` / hex secret generators.
+- **Tasks & Scripts Runner (+ Custom Tasks):** Sidebar tab discovering `package.json`, `composer.json`, `artisan`, `Makefile`, and Python tasks, plus per-project **Custom Tasks** stored in `.kuroforge/tasks.json`.
+- **Soft Daylight Light Mode & VS Code-Style Editor Settings:** Switch between **Light (Soft Daylight)**, **Dark**, and **System** themes, and customize `fontFamily`, `fontSize`, `lineHeight`, `tabSize`, `fontLigatures`, `wordWrap`, `minimap`, `stickyScroll`, and Terminal typography in **Settings**.
 
 ### Session Persistence, Auto-Save & File Watcher
 - **Session Persistence:** Open editor tabs and panel layout states are saved per project and restored when you return.
@@ -33,7 +37,7 @@
 ### Editor Features
 - Autocomplete, hover documentation, live diagnostics, **LSP Code Actions**, and **Go to Definition (`F12` / `Ctrl+Click`)** across files.
 - **Inline AI Edit (`Ctrl+K`):** Select code (or place cursor near an LSP diagnostic) and press `Ctrl+K` or click **AI Edit** in the editor header to generate and preview changes in a side-by-side **DiffEditor** before applying.
-- **Extension Manager (OpenVSX / VSIX) & TextMate Grammars:** Open the **Extensions** sidebar tab to search/install from OpenVSX or load local `.vsix` packages — supporting themes, snippets, language definitions, and `.tmLanguage.json` syntax highlighting converted to Monaco Monarch tokenizers.
+- **Extension Manager (OpenVSX / VSIX) & Detail Modal:** Open the **Extensions** sidebar tab to search/install from OpenVSX or load local `.vsix` packages, inspect full details in the **Extension Detail Modal**, and use themes, snippets, language definitions, and `.tmLanguage.json` syntax highlighting converted to Monaco Monarch tokenizers.
 - **Emmet** support for HTML, PHP, Blade, CSS/SCSS, and JSX/TSX.
 - **Syntax Highlighting:** Includes `.blade.php` and `.env` files, plus Laravel/Blade/Go snippets.
 - **Symbol Outline (`Ctrl+Shift+O`):** Jump to classes, methods, and functions in the current file.
@@ -49,7 +53,8 @@
 - **Gutter Indicators:** Modified, added, and deleted lines are highlighted directly in the Monaco gutter.
 - **DiffEditor Hunk Stage / Revert:** Open any modified file from `Changes` to review side-by-side or inline diffs and **Stage** or **Revert** individual hunks.
 
-### Source Control (`Changes` Tab)
+- **Interactive Per-Block Git Merge Conflict Resolver:** Inline Monaco `CodeLens` actions (**Accept Current**, **Accept Incoming**, **Accept Both**) above every conflict block with **Jump to Next** navigation.
+- **Source Control (`Changes` Tab):**
 - **Stage / Unstage / Discard** individual files or all changes.
 - **AI Msg (`Sparkles`):** Generates a conventional commit message from your staged/unstaged diff.
 - **Commit / Commit & Push:** Commits changes and logs the action (with changed files) to **History**.

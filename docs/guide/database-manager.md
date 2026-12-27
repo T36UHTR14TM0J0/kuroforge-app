@@ -19,7 +19,7 @@ KuroForge includes a native **MySQL / MariaDB**, **PostgreSQL**, and **SQLite** 
 Connect securely to production or staging databases behind a firewall:
 - **SSH Tunnel:** Link an existing saved **Remote Server** or enter a custom SSH host, port, username, password, or private key.
 - **Pooled Port-Forwarding:** Backed by a pooled `ssh2` tunnel manager with automatic 60-second idle cleanup.
-- **SSL/TLS:** Configurable SSL/TLS options for both MySQL and PostgreSQL.
+- **SSL/TLS:** Configurable SSL/TLS options for both MySQL and PostgreSQL (`rejectUnauthorized: true` by default, with an explicit **Allow Self-Signed** toggle when needed).
 
 ---
 
@@ -31,7 +31,7 @@ Connect securely to production or staging databases behind a firewall:
 - **Bulk Delete & Export:** Select multiple rows for bulk deletion, paginate through large tables, or export to **CSV**, **JSON**, and **`.sql`**.
 
 ### Table Structure Designer
-- **Database & Table Operations:** Create/Drop Database, Create/Rename/Truncate/Drop Table.
+- **Database & Table Operations:** Create/Drop Database, **1-Click Clone DB** (`MySQL`, `PostgreSQL`, `SQLite`), Create/Rename/Truncate/Drop Table.
 - **Columns, Indexes & Foreign Keys:** Add, modify, or drop columns, inspect/manage **Indexes**, and configure **Foreign Keys**.
 
 ---
@@ -39,6 +39,6 @@ Connect securely to production or staging databases behind a firewall:
 ## 4. Offline Monaco SQL Runner & AI SQL Helper
 
 - **Bundled Monaco SQL Editor:** Works 100% offline with schema-aware table and column autocomplete plus **Run Selected**.
-- **`.sql` Import & Export:** Import SQL dumps or export schemas and data.
-- **AI SQL Generator:** Describe what you want to query in natural language and generate SQL directly inside the console.
+- **`.sql` Import & Export:** Import SQL dumps or export schemas and data (including full SQLite `.sql` dump and restore).
+- **AI SQL Generator & Quick Seeder:** Describe what you want to query in natural language or click **AI Seed** to generate realistic sample rows.
 - **Credential Redaction:** Database passwords and connection secrets are automatically redacted from error messages.

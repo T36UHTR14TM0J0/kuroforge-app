@@ -15,11 +15,9 @@ Configure your default provider and inspect CLI availability under **Settings â†
 - **OpenAI Codex CLI (`codex`)**
 - **OpenCode (`opencode`)**
 
-### API Providers
-- **Gemini**
-- **OpenAI**
-- **Ollama** (local models)
-- **Custom OpenAI-compatible endpoints**
+### API Providers, Presets & Profiles
+- **Built-in & 1-Click Presets:** **Gemini**, **OpenAI**, **Ollama** (local models), **OpenRouter**, **Groq**, **DeepSeek**, **LM Studio**, and custom OpenAI-compatible endpoints â€” with **Test Connection** and **Fetch Models**.
+- **Encrypted AI Profiles & Task Routing:** Save multiple API profiles (encrypted via `safeStorage`), switch quickly from the topbar **AI Switcher**, configure task-based routing (**Agent** vs **Quick Tasks**) with **Auto-Fallback**, and auto-inject project rules from `AGENTS.md`, `CLAUDE.md`, or `.kuroforge/ai-rules.md`.
 
 ---
 

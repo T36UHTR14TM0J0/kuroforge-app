@@ -8,7 +8,7 @@ The **Remote Servers** module gives you full VPS control, deployment automation,
 
 ## 1. Server Setup & Health Monitoring
 
-- **Authentication:** Connect via **Password** or **SSH Private Key** (encrypted locally using Windows DPAPI `safeStorage`), with a **Test SSH** button before saving.
+- **Authentication & Host Verification:** Connect via **Password** or **SSH Private Key** (encrypted locally using Windows DPAPI `safeStorage`), with a **Test SSH** button before saving and **TOFU (Trust On First Use)** SSH host-key verification.
 - **Overview & Health:** Monitor **Uptime**, **Load Average**, **Memory**, and **Disk** usage.
 - **Systemd Service Control:** Lists only `systemd` services actually installed on the server (e.g., `nginx`, `apache2`, `mysql`, `mariadb`, `postgresql`, `redis-server`, `docker`) with 1-click **Restart**.
 
@@ -32,5 +32,5 @@ The **Remote Servers** module gives you full VPS control, deployment automation,
 ## 3. Interactive SSH Terminal, SFTP & Remote Logs
 
 - **Interactive SSH Terminal:** Full `xterm.js` + `ssh2` shell with right-click Copy/Paste (`Ctrl+Shift+C` / `Ctrl+V`).
-- **SFTP File Browser:** Browse remote directories, edit config files (`.env`, Nginx) directly, upload, download, create folders, and delete files.
+- **SFTP File Browser:** Segmented server layout with file filter and **Right-Click Context Menu** (**Open/Edit**, **Download File**, **Download as `.zip`**, **Copy Path**, **Delete**), plus upload and folder creation.
 - **Remote Logs:** Tail server logs with quick presets (Nginx/Apache or custom paths) and a 1-click **Copy Log** button.

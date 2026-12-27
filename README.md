@@ -2,7 +2,7 @@
 
 **One desktop control plane for multi-version runtimes, local databases, Redis & Mailpit, code editing, Git workflows, API testing, AI coding agents, and remote SSH/SFTP servers — 100% standalone with zero external stack required.**
 
-Built by **Teguh Triatmojo** • `v1.0.3` • Windows 10/11 (x64)
+Built by **Teguh Triatmojo** • `v1.0.4` • Windows 10/11 (x64)
 
 **[Landing Page](https://t36uhtr14tm0j0.github.io/kuroforge-app/)** • **[Full Documentation](https://t36uhtr14tm0j0.github.io/kuroforge-app/guide/)** • **[Download Latest Release](../../releases)**
 
@@ -43,23 +43,36 @@ Built by **Teguh Triatmojo** • `v1.0.3` • Windows 10/11 (x64)
 | Module | Highlights | Docs |
 | --- | --- | --- |
 | **Projects & New Project Studio** | Multi-root Git scanner, **Clone Repo**, split-pane **New Project Studio** with live **Blueprint (`PLAN.md`)**, stack presets, and 1-click DB provisioning. | [Guide](https://t36uhtr14tm0j0.github.io/kuroforge-app/guide/#/projects-studio) |
-| **Services & Standalone Runtimes** | Laragon-style **Start All / Stop All**, portable ZIP installers (`MySQL/MariaDB`, `PostgreSQL`, `Redis`, `Mailpit`, `PHP`, `Node`, `pnpm`, `Python`, `Go`, `Composer`, `Caddy`), live `current` junction switching, visual `php.ini` editor, and `.test` HTTP/HTTPS (`tls internal` + Local CA) proxy. | [Guide](https://t36uhtr14tm0j0.github.io/kuroforge-app/guide/#/services-runtimes) |
-| **Workspace, Editor & Terminal** | Multi-project tabs, Monaco + LSP, VSIX Extension Manager & TextMate grammars, Inline AI Edit (`Ctrl+K`), Format-on-Save, File Watcher, Session Persistence, Symbol Outline (`Ctrl+Shift+O`), inline **Hunk Stage / Revert**, Git Graph, and smart ConPTY Terminal. | [Guide](https://t36uhtr14tm0j0.github.io/kuroforge-app/guide/#/workspace-terminal) |
-| **AI Coding Agent** | Supports `agy`, Claude CLI, Gemini CLI, Codex CLI, OpenCode, Gemini, OpenAI, and Ollama with Blueprint Roadmap, file/template attachments, `@file` & smart context (`@routes`, `@errors`, `@git`, `@db`) mentions, and Prompt Presets. | [Guide](https://t36uhtr14tm0j0.github.io/kuroforge-app/guide/#/ai-agent) |
+| **Services & Standalone Runtimes** | Tabbed Control Plane (**Services & DB**, **Runtimes & PHP**, **Active Ports** with 1-click **Kill Process**, **Docker** containers & logs), Laragon-style **Start All / Stop All**, **Auto-Stop on Quit**, portable ZIP installers (`MySQL/MariaDB`, `PostgreSQL`, `Redis`, `Mailpit`, `PHP`, `Node`, `pnpm`, `Python`, `Go`, `Composer`, `Caddy`), live `current` junction switching, visual `php.ini` editor, and `.test` HTTP/HTTPS (`tls internal` + Local CA) proxy. | [Guide](https://t36uhtr14tm0j0.github.io/kuroforge-app/guide/#/services-runtimes) |
+| **Workspace, Editor & Terminal** | Multi-project tabs, **Per-Project Dynamic Multi-Language Runtime** (PHP, Node.js, Python, Go, Composer, pnpm), Monaco + LSP, **`.env` Visual Editor**, **Tasks & Custom Scripts** (`.kuroforge/tasks.json`), **Interactive Git Conflict CodeLens**, VSIX Extension Manager & **Extension Detail Modal**, **Soft Daylight Light Mode** + VS Code-style **Editor & Terminal Settings**, Inline AI Edit (`Ctrl+K`), Git Graph, and smart ConPTY Terminal. | [Guide](https://t36uhtr14tm0j0.github.io/kuroforge-app/guide/#/workspace-terminal) |
+| **AI Coding Agent** | Supports `agy`, Claude CLI, Gemini CLI, Codex CLI, OpenCode, Gemini, OpenAI, Ollama, plus **1-click Presets** (`OpenRouter`, `Groq`, `DeepSeek`, `LM Studio`), encrypted **AI Profiles** with **Task Routing & Auto-Fallback**, **Auto-Inject Project AI Rules (`AGENTS.md` / `CLAUDE.md`)**, Blueprint Roadmap, `@file` & smart context (`@routes`, `@errors`, `@git`, `@db`) mentions. | [Guide](https://t36uhtr14tm0j0.github.io/kuroforge-app/guide/#/ai-agent) |
 | **API Client** | Live OpenAPI sync, multi-framework route scan, **HTTP / SSE / WebSocket** streaming, **Sanctum/SSO Browser Login**, Environments, Assertions, Collection Runner, Git-friendly `.kuroforge/api-collections.json`, cURL/Postman/OpenAPI import/export, and AI helpers. | [Guide](https://t36uhtr14tm0j0.github.io/kuroforge-app/guide/#/api-client) |
-| **Database Manager** | Navicat-style object tree, multi-tab workspace, **MySQL / PostgreSQL / SQLite (`node:sqlite`)**, **SSH Tunnel Pool & SSL/TLS**, batch inline grid edit, visual Filter Bar, Structure Designer, and offline Monaco SQL + AI SQL. | [Guide](https://t36uhtr14tm0j0.github.io/kuroforge-app/guide/#/database-manager) |
-| **Remote Servers (SSH/SFTP)** | 100% AI-isolated VPS manager with health monitoring, interactive SSH, SFTP browser, deploy scripts, and **Auto Deploy on Push** top progress popup & notifications. | [Guide](https://t36uhtr14tm0j0.github.io/kuroforge-app/guide/#/remote-servers) |
+| **Database Manager** | Navicat-style object tree, multi-tab workspace, **MySQL / PostgreSQL / SQLite (`node:sqlite`)**, **1-Click Clone DB**, **SQLite `.sql` Dump/Restore**, **AI Quick Seeder**, **SSH Tunnel Pool & SSL/TLS** (`rejectUnauthorized: true` default), batch inline grid edit, visual Filter Bar, Structure Designer, and offline Monaco SQL + AI SQL. | [Guide](https://t36uhtr14tm0j0.github.io/kuroforge-app/guide/#/database-manager) |
+| **Remote Servers (SSH/SFTP)** | 100% AI-isolated VPS manager with health monitoring, interactive SSH (**TOFU host-key verification**), segmented SFTP browser with **Right-Click Context Menu & Download as `.zip`**, deploy scripts, and **Auto Deploy on Push**. | [Guide](https://t36uhtr14tm0j0.github.io/kuroforge-app/guide/#/remote-servers) |
 
 ---
 
 ## Quick Start (Windows 10/11 x64)
 
 1. Download the latest release from **[Releases](../../releases)**:
-   - **Installer (Recommended):** `kuroforge-1.0.3-setup.exe`
-   - **Portable (No Install):** `KuroForge 1.0.3.exe`
+   - **Installer (Recommended):** `kuroforge-1.0.4-setup.exe`
+   - **Portable (No Install):** `KuroForge 1.0.4.exe`
    *(If Windows SmartScreen appears, click **More info** -> **Run anyway**.)*
 2. On first launch, KuroForge initializes `~/KuroForge/projects/` and `~/KuroForge/runtime/`.
 3. Open **Services** to install & start your runtimes/databases, or open **Projects -> + New Project** to scaffold a new app.
+
+---
+
+## What's New in v1.0.4
+
+- **Soft Daylight Light Mode & VS Code-Style Settings:** Added **Light (Soft Daylight)**, **Dark**, and **System** theme modes (`kuro-light` Monaco + xterm.js palettes), a 2-column 7-category **Settings** layout, and full VS Code-style **Editor & Terminal** typography/behavior controls.
+- **Per-Project Dynamic Multi-Language Runtime:** Auto-detects and isolates **PHP**, **Node.js**, **Python**, **Go**, **Composer**, and **pnpm** versions per project across Terminal ConPTY, Formatters, API Client servers, and LSPs — with a clickable topbar runtime badge.
+- **Workspace Developer Tools:** Added **`.env` Visual Editor & `.env.example` Diff Checker**, **Tasks & Custom Scripts Runner** (`.kuroforge/tasks.json`), **Interactive Per-Block Git Merge Conflict CodeLens**, compact Workspace sidebar, and **Extension Detail Modal**.
+- **Services Active Ports, Docker & Auto-Stop on Quit:** Reorganized `Services` into 4 tabs (`Services & DB`, `Runtimes & PHP`, `Active Ports` with 1-click **Kill Process**, and `Docker` container control & logs) plus **Auto-Stop Local Services on Quit**.
+- **Database Clone, SQLite Dump/Restore & AI Seeder:** Added 1-click **Clone DB** (`MySQL`, `PostgreSQL`, `SQLite`), full SQLite `.sql` dump/import, and **AI Seed** row generation.
+- **Remote SFTP Context Menu & Download ZIP:** Added SFTP right-click context menu (**Open/Edit**, **Download File**, **Download as `.zip`**, **Copy Path**, **Delete**) and SSH TOFU host-key verification.
+- **AI Profiles, Presets, Task Routing & Project Rules:** Added 1-click API presets (`OpenRouter`, `Groq`, `DeepSeek`, `LM Studio`), **Test Connection** & **Fetch Models**, encrypted multi-profile **AI Switcher**, task routing with **Auto-Fallback**, and automatic `AGENTS.md` / `CLAUDE.md` rule injection.
+- **Security & Performance Hardening:** Blocked executable `shell:openPath`, removed `shell: true` from Pint formatter, defaulted DB SSL to `rejectUnauthorized: true`, converted file traversal/search to async `fs/promises`, and fixed watcher/LSP lifecycle leaks.
 
 ---
 

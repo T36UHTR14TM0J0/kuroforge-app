@@ -4,10 +4,11 @@ The **Services** sidebar page is a Laragon-style control plane for local databas
 
 ---
 
-## 1. Services Control Plane
+## 1. Services Control Plane (4-Tab Layout)
 
-### Global Controls
+- **Tabbed Control Plane:** Organized into **Services & DB**, **Runtimes & PHP**, **Active Ports** (inspect listening processes with 1-click **Kill Process**), and **Docker** (container status, start/stop/restart, and live logs).
 - **Start All / Stop All:** Boot or shut down all installed local services (MySQL/MariaDB, PostgreSQL, Redis, Mailpit, Caddy) in one click.
+- **Auto-Stop Local Services on Quit:** Optionally shut down all KuroForge-managed local services cleanly when closing the app (configurable in **Settings → Services & Runtime**).
 - **Open Runtime Folder:** Opens `~/KuroForge/runtime/` in Windows File Explorer.
 - **Rescan:** Re-detects installed runtimes and active ports.
 - **Top-Bar Services Popover:** Check port status (`< 50ms` concurrent TCP probing) and start/stop services from anywhere in KuroForge without leaving your current view.
