@@ -2,7 +2,7 @@
 
 **One desktop control plane for multi-version runtimes, local databases, Redis & Mailpit, code editing, Git workflows, API testing, AI coding agents, and remote SSH/SFTP servers — 100% standalone with zero external stack required.**
 
-Built by **Teguh Triatmojo** • `v1.0.1` • Windows 10/11 (x64)
+Built by **Teguh Triatmojo** • `v1.0.2` • Windows 10/11 (x64)
 
 **[Landing Page](https://t36uhtr14tm0j0.github.io/kuroforge-app/)** • **[Full Documentation](https://t36uhtr14tm0j0.github.io/kuroforge-app/guide/)** • **[Download Latest Release](../../releases)**
 
@@ -55,11 +55,20 @@ Built by **Teguh Triatmojo** • `v1.0.1` • Windows 10/11 (x64)
 ## Quick Start (Windows 10/11 x64)
 
 1. Download the latest release from **[Releases](../../releases)**:
-   - **Installer (Recommended):** `kuroforge-1.0.1-setup.exe`
-   - **Portable (No Install):** `KuroForge.1.0.1.exe`
+   - **Installer (Recommended):** `kuroforge-1.0.2-setup.exe`
+   - **Portable (No Install):** `KuroForge.1.0.2.exe`
    *(If Windows SmartScreen appears, click **More info** -> **Run anyway**.)*
 2. On first launch, KuroForge initializes `~/KuroForge/projects/` and `~/KuroForge/runtime/`.
 3. Open **Services** to install & start your runtimes/databases, or open **Projects -> + New Project** to scaffold a new app.
+
+---
+
+## What's New in v1.0.2
+
+- **VS Code-Style 3-Zone Workspace Topbar:** Redesigned the Workspace toolbar into a compact 3-zone layout (navigation & Git on the left, Command Center in the center, Run/Layout/Tools on the right).
+- **Editor History Navigation (`Go Back` / `Go Forward`):** Added back/forward history buttons in the Workspace topbar to jump between recently opened files.
+- **Command Palette (`Ctrl+Shift+P` / `>`):** Upgraded the Quick Open modal (`Ctrl+P`) to support `>` command mode with quick actions for View toggles, Zen Mode, Terminal, Search, Editor Format/Symbols, Git Sync, and Workspace refresh.
+- **Zen Mode & Expanded Tools Menu:** Added one-click **Zen Mode** (focus editor) and expanded the `⋯` Workspace Tools menu with Command Palette, New Terminal, Problems Panel, and Format Document.
 
 ---
 
