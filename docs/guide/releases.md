@@ -4,7 +4,27 @@ Official Windows installers (`kuroforge-<version>-setup.exe`) and portable execu
 
 ---
 
-## v1.0.4 — Latest
+## v1.0.6 — Latest
+
+### Interactive Squad Brainstorming, Role Ownership & Remote Servers Stability
+- **4-Role Squad Discovery Room:** Upgraded Stage 1 (**Diskusi Ide**) with an interactive 4-member product & engineering squad — **Tigreal (PM)**, **Natan (Tech Lead)**, **Kagura (UI/UX)**, and **Claude (Marketing)** — with clickable member cards to focus questions, distinct color-coded chat bubbles, and a **Tim / Solo** mode toggle.
+- **Live Squad Typing Sequence & Autonomous Huddle:** Added sequential turn-by-turn reveal animations with live `"mengetik..."` indicators, plus **Lanjut Adu Argumen** (autonomous 1-round squad debate) and **Cari Celah Ide** (Devil's Advocate stress-testing).
+- **Automated Role Ownership:** **Tigreal** automatically updates the structured **Ringkasan Kebutuhan** in the background, **Claude**'s pitch auto-fills the `README.md` description, and **Natan** automatically prepares stack recommendations when entering Stage 2.
+- **UX Polish & Remote Servers Fix:** Added 1-click **Salin** on the Requirements Brief, **Coba Lagi** retry on failed chat requests, prevented duplicate paste in the Remote Servers SSH terminal, and preserved active SSH sessions & state across sidebar/tab switches.
+
+---
+
+## v1.0.5
+
+### 5-Stage AI Project Discovery & Planning Pipeline
+- **New Project Studio (`NewProjectView`):** Replaced the single-step new-project modal with a full-bleed 5-stage guided workflow (**Diskusi Ide**, **Pilih Teknologi**, **Rencana Kerja**, **Pengaturan**, and **Buat Project**) alongside a **Langsung Buat** quick-create mode and a persistent left workflow rail with live project snapshot.
+- **Interactive Discovery & Quick-Reply Choices:** Added multi-turn AI discovery chat with clickable quick-reply choice cards (**Pilih Jawaban Cepat**) and automatic **Requirements Brief** summarization.
+- **AI Stack Recommendation & Blueprint Revision:** Added lightweight stack/database recommendation with reasoning, plus interactive `PLAN.md` preview/edit and AI-assisted revision.
+- **Persistent Project Drafts & Rich Markdown Chat:** Auto-saves in-progress discovery drafts to `ProjectsDashboard` with stage badges, and adds numbered list badges, nested bullets, Markdown tables, and code-block language headers in chat.
+
+---
+
+## v1.0.4
 
 ### Appearance, Editor & Settings Overhaul
 - **Soft Daylight Light Mode & System Theme:** Added **Light (Soft Daylight)**, **Dark**, and **System** theme modes (`AppConfig.theme`) with WCAG AA contrast-tuned accent tokens, zero-flash startup, quick header switcher, and synchronized Monaco (`kuro-light`) + xterm.js palettes.

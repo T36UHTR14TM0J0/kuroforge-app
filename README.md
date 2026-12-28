@@ -68,7 +68,7 @@ Built by **Teguh Triatmojo** • `v1.0.6` • Windows 10/11 (x64)
 - **4-Role Squad Discovery Room:** Interactive 4-member product & engineering squad in Stage 1 (**Tigreal • PM**, **Natan • Tech Lead**, **Kagura • UI/UX**, **Claude • Marketing**) with clickable member cards, color-coded chat bubbles, and **Tim / Solo** toggle.
 - **Live Squad Typing Sequence & Autonomous Huddle:** Sequential turn-by-turn reveal animations with live `"mengetik..."` indicators, plus **Lanjut Adu Argumen** and **Cari Celah Ide** (Devil's Advocate).
 - **Automated Role Ownership:** **Tigreal** auto-updates the structured **Ringkasan Kebutuhan** in the background, **Claude**'s pitch auto-fills the `README.md` description, and **Natan** auto-prepares stack recommendations when entering Stage 2.
-- **UX Polish:** Added 1-click **Salin** on the Requirements Brief, **Coba Lagi** retry on failed chat requests, and live loading status for **Natan**.
+- **UX Polish & Remote Servers Fix:** Added 1-click **Salin** on the Requirements Brief, **Coba Lagi** retry on failed chat requests, live loading status for **Natan**, prevented duplicate paste in Remote Servers SSH terminal, and preserved SSH sessions & state across tab switches.
 
 ---
 

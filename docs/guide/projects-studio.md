@@ -23,29 +23,23 @@ Click **Clone Repo** on the Projects toolbar to clone any remote repository:
 
 ---
 
-## 3. Full-Screen New Project Studio (`v1.3.0`)
+## 3. 5-Stage New Project Studio (`v1.0.6`)
 
-Click **+ New Project** to launch the split-pane **New Project Studio**.
+Click **+ New Project** to launch the full-bleed **New Project Studio** with two modes: **Diskusi Dulu** (5-stage AI-guided pipeline) and **Langsung Buat** (fast direct setup).
 
-### Left Pane — Project & Stack Configuration
-1. **Prompt-First Idea Builder:**
-   - Describe what you want to build in plain language, or click **quick idea chips** to populate a starting prompt (inputs auto-grow as you type).
-2. **Live Runtime & Database Status Pills:**
-   - See whether `PHP`, `Node`, `Python`, `Go`, `MySQL`, and `PostgreSQL` are installed and running right inside the Studio.
-   - If a database service is stopped, click the **1-click Start** action directly on the status pill.
-3. **Stack Templates & Presets:**
-   - Choose from **AI Prompt**, **Laravel**, **Laravel + React**, **Next.js**, **React + Vite**, **Vue + Vite**, **Hono API**, **FastAPI**, **Go**, or **Go Gin**.
-   - Load **`Last Used`** settings or stack-specific presets to avoid repeating configuration.
-4. **Stack Add-Ons:**
-   - Toggle optional packages/tooling such as **`Filament`**, **`Pest`**, **`Sanctum`**, **`shadcn/ui`**, **`Lucide`**, and **`Docker`**.
-5. **Package Manager & Database Provisioning:**
-   - Select JS package manager (`pnpm` / `npm`).
-   - Select database (`MySQL`, `PostgreSQL`, or `SQLite`) with automatic database creation and initial migration.
-6. **Collapsible Git & Docs Setup:**
-   - Optionally initialize `AGENTS.md`, `README.md`, a `dev` branch (Gitflow), and a remote Git URL.
+### Guided 5-Stage Pipeline (`Diskusi Dulu`)
+1. **Stage 1 — Diskusi Ide (Squad Discovery Room):**
+   - Brainstorm with a 4-member product & engineering squad (**Tigreal • PM**, **Natan • Tech Lead**, **Kagura • UI/UX**, **Claude • Marketing**) or switch to **Solo** mode.
+   - Features **Live Typing Sequence**, clickable **Hero Cards** to target questions, **Lanjut Adu Argumen** (autonomous huddle), **Cari Celah Ide** (Devil's Advocate), and clickable **Pilih Jawaban Cepat** cards.
+   - **Tigreal (PM)** automatically updates the structured **Ringkasan Kebutuhan** in the background (with 1-click **Salin** and **Edit**), while **Claude**'s pitch auto-fills the `README.md` description.
+2. **Stage 2 — Pilih Teknologi:**
+   - **Natan (Tech Lead)** automatically recommends the best stack and database with reasoning based on your requirements, or you can discuss trade-offs and override manually.
+3. **Stage 3 — Rencana Kerja (`PLAN.md`):**
+   - Review or edit the generated `PLAN.md` (architecture, DB schema, endpoints/UI, and milestones) and request targeted changes via **Revisi AI**.
+4. **Stage 4 — Pengaturan:**
+   - Configure project slug, parent folder, stack add-ons (`Filament`, `Pest`, `Sanctum`, `shadcn/ui`, `Lucide`, `Docker`), database name & local service auto-start, `AGENTS.md` / `README.md` generation, Gitflow (`main` / `dev`), and post-scaffold action.
+5. **Stage 5 — Buat Project:**
+   - Watch each provisioning phase execute in real time, then open directly in **Workspace** with `PLAN.md` ready for Milestone 1.
 
-### Right Pane — Live Blueprint (`PLAN.md`) & Provisioning Timeline
-- **Generate Blueprint:** Click to let AI draft a structured `PLAN.md` milestone roadmap based on your prompt and chosen stack.
-- **Preview & Edit:** Review or edit the `PLAN.md` Markdown directly before provisioning.
-- **Provisioning Timeline:** Watch each scaffolding step (tool preflight, project creation, dependencies, DB setup, Git init, `PLAN.md` write) execute in real time.
-- **Kickstart Handoff:** When provisioning finishes, KuroForge opens the project in **Workspace** and loads `PLAN.md` into the **AI Agent Blueprint Roadmap** so you can start executing milestones immediately.
+### Persistent Project Drafts
+In-progress discovery chats and blueprints are auto-saved locally and listed on the **Projects Dashboard** with their stage badge so you can resume or delete drafts anytime.
