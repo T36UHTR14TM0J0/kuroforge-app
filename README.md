@@ -69,6 +69,10 @@ Built by **Teguh Triatmojo** • `v1.0.6` • Windows 10/11 (x64)
 - **Live Squad Typing Sequence & Autonomous Huddle:** Sequential turn-by-turn reveal animations with live `"mengetik..."` indicators, plus **Lanjut Adu Argumen** and **Cari Celah Ide** (Devil's Advocate).
 - **Automated Role Ownership:** **Tigreal** auto-updates the structured **Ringkasan Kebutuhan** in the background, **Claude**'s pitch auto-fills the `README.md` description, and **Natan** auto-prepares stack recommendations when entering Stage 2.
 - **UX Polish & Remote Servers Fix:** Added 1-click **Salin** on the Requirements Brief, **Coba Lagi** retry on failed chat requests, live loading status for **Natan**, prevented duplicate paste in Remote Servers SSH terminal, and preserved SSH sessions & state across tab switches.
+- **Workspace AI Agent Overhaul:** Added per-project session history, **Build / Plan / Ask** modes, quick AI profile switcher, `/slash` commands, `@terminal` / `@diff` / `@open` smart contexts, `edit_file` & `delete_file` tools, live **Diff Preview & Undo**, and 1-click AI actions in **Problems**, **Terminal**, and **Source Control**.
+- **Autonomous Turn-by-Turn Squad Debate & 1-Click Auto-Build:** Upgraded Stage 1 **Auto-Pilot** to real sequential turn-by-turn debates, collapsible stages sidebar, full-width chat canvas, 2-column **Review & Confirmation Modal**, and 1-click **Auto-Build Project**.
+- **ISO Multi-Document Suite, Live Excalidraw & Office Exports:** Added ISO-aligned deliverables (**ISO 21500 BRD**, **ISO/IEC/IEEE 29148 SRS**, **ISO 31000 Risk**, **ISO 9241-210 HCD**, **ISO/IEC 40500 WCAG**, **ISO/IEC/IEEE 42010 SAD**, **ISO/IEC 27001 Security**, **ISO/IEC/IEEE 29119 QA**, **ISO 20252 GTM**, **ISO/IEC 27701 Privacy**), embedded **Live Excalidraw Wireframe Canvas**, `.drawio` XML, and **PDF / Word (`.docx`) / PowerPoint (`.pptx`)** exports.
+- **GitHub / Remote Publish Flow:** Added **Publish to GitHub (`gh` CLI)** and **Remote URL** setup in `SourceControlPanel` when a new repository has no remote configured yet.
 
 ---
 
