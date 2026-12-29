@@ -2,7 +2,7 @@
 
 **One desktop control plane for multi-version runtimes, local databases, Redis & Mailpit, code editing, Git workflows, API testing, AI coding agents, and remote SSH/SFTP servers — 100% standalone with zero external stack required.**
 
-Built by **Teguh Triatmojo** • `v1.0.6` • Windows 10/11 (x64)
+Built by **Teguh Triatmojo** • `v1.0.7` • Windows 10/11 (x64)
 
 **[Landing Page](https://t36uhtr14tm0j0.github.io/kuroforge-app/)** • **[Full Documentation](https://t36uhtr14tm0j0.github.io/kuroforge-app/guide/)** • **[Download Latest Release](../../releases)**
 
@@ -42,10 +42,10 @@ Built by **Teguh Triatmojo** • `v1.0.6` • Windows 10/11 (x64)
 
 | Module | Highlights | Docs |
 | --- | --- | --- |
-| **Projects & New Project Studio** | Multi-root Git scanner, **Clone Repo**, 5-stage **New Project Pipeline** with interactive **Squad Brainstorming** (**Tigreal**, **Natan**, **Kagura**, **Claude**), **Live Typing Sequence**, **Autonomous Role Ownership**, **Quick-Reply Discovery Choices**, persistent **Project Drafts**, stack presets, and 1-click DB provisioning. | [Guide](https://t36uhtr14tm0j0.github.io/kuroforge-app/guide/#/projects-studio) |
+| **Projects & New Project Studio** | Multi-root Git scanner, **Clone Repo**, streamlined 3-stage **New Build App** (**1. Prompt & Ide**, **2. Blueprint & Setup** with expandable Sprint Tasks, **Phase/Priority**, & **Acceptance Criteria**, **3. Live Build**), interactive AI Discovery chat, persistent **Project Drafts**, and 1-click DB provisioning. | [Guide](https://t36uhtr14tm0j0.github.io/kuroforge-app/guide/#/projects-studio) |
 | **Services & Standalone Runtimes** | Tabbed Control Plane (**Services & DB**, **Runtimes & PHP**, **Active Ports** with 1-click **Kill Process**, **Docker** containers & logs), Laragon-style **Start All / Stop All**, **Auto-Stop on Quit**, portable ZIP installers (`MySQL/MariaDB`, `PostgreSQL`, `Redis`, `Mailpit`, `PHP`, `Node`, `pnpm`, `Python`, `Go`, `Composer`, `Caddy`), live `current` junction switching, visual `php.ini` editor, and `.test` HTTP/HTTPS (`tls internal` + Local CA) proxy. | [Guide](https://t36uhtr14tm0j0.github.io/kuroforge-app/guide/#/services-runtimes) |
 | **Workspace, Editor & Terminal** | Multi-project tabs, **Per-Project Dynamic Multi-Language Runtime** (PHP, Node.js, Python, Go, Composer, pnpm), Monaco + LSP, **`.env` Visual Editor**, **Tasks & Custom Scripts** (`.kuroforge/tasks.json`), **Interactive Git Conflict CodeLens**, VSIX Extension Manager & **Extension Detail Modal**, **Soft Daylight Light Mode** + VS Code-style **Editor & Terminal Settings**, Inline AI Edit (`Ctrl+K`), Git Graph, and smart ConPTY Terminal. | [Guide](https://t36uhtr14tm0j0.github.io/kuroforge-app/guide/#/workspace-terminal) |
-| **AI Coding Agent** | Supports `agy`, Claude CLI, Gemini CLI, Codex CLI, OpenCode, Gemini, OpenAI, Ollama, plus **1-click Presets** (`OpenRouter`, `Groq`, `DeepSeek`, `LM Studio`), encrypted **AI Profiles** with **Task Routing & Auto-Fallback**, **Auto-Inject Project AI Rules (`AGENTS.md` / `CLAUDE.md`)**, Blueprint Roadmap, `@file` & smart context (`@routes`, `@errors`, `@git`, `@db`) mentions. | [Guide](https://t36uhtr14tm0j0.github.io/kuroforge-app/guide/#/ai-agent) |
+| **AI Coding Agent** | Supports `agy`, Claude CLI, Gemini CLI, Codex CLI, OpenCode, Gemini, OpenAI, Ollama, **MCP Client** (`stdio` / `HTTP` / `SSE`, 1-click Playwright/Context7/GitHub presets, `.mcp.json`), encrypted **AI Profiles** with **Task Routing & Auto-Fallback**, **Auto-Inject Project AI Rules (`AGENTS.md` / `CLAUDE.md`)**, `docs/TASKS.md` / `PLAN.md` Roadmap, and `@file` / `@routes` / `@errors` / `@git` / `@db` mentions. | [Guide](https://t36uhtr14tm0j0.github.io/kuroforge-app/guide/#/ai-agent) |
 | **API Client** | Live OpenAPI sync, multi-framework route scan, **HTTP / SSE / WebSocket** streaming, **Sanctum/SSO Browser Login**, Environments, Assertions, Collection Runner, Git-friendly `.kuroforge/api-collections.json`, cURL/Postman/OpenAPI import/export, and AI helpers. | [Guide](https://t36uhtr14tm0j0.github.io/kuroforge-app/guide/#/api-client) |
 | **Database Manager** | Navicat-style object tree, multi-tab workspace, **MySQL / PostgreSQL / SQLite (`node:sqlite`)**, **1-Click Clone DB**, **SQLite `.sql` Dump/Restore**, **AI Quick Seeder**, **SSH Tunnel Pool & SSL/TLS** (`rejectUnauthorized: true` default), batch inline grid edit, visual Filter Bar, Structure Designer, and offline Monaco SQL + AI SQL. | [Guide](https://t36uhtr14tm0j0.github.io/kuroforge-app/guide/#/database-manager) |
 | **Remote Servers (SSH/SFTP)** | 100% AI-isolated VPS manager with health monitoring, interactive SSH (**TOFU host-key verification**), segmented SFTP browser with **Right-Click Context Menu & Download as `.zip`**, deploy scripts, and **Auto Deploy on Push**. | [Guide](https://t36uhtr14tm0j0.github.io/kuroforge-app/guide/#/remote-servers) |
@@ -55,11 +55,19 @@ Built by **Teguh Triatmojo** • `v1.0.6` • Windows 10/11 (x64)
 ## Quick Start (Windows 10/11 x64)
 
 1. Download the latest release from **[Releases](../../releases)**:
-   - **Installer (Recommended):** `kuroforge-1.0.6-setup.exe`
-   - **Portable (No Install):** `KuroForge.1.0.6.exe`
+   - **Installer (Recommended):** `kuroforge-1.0.7-setup.exe`
+   - **Portable (No Install):** `KuroForge.1.0.7.exe`
    *(If Windows SmartScreen appears, click **More info** -> **Run anyway**.)*
 2. On first launch, KuroForge initializes `~/KuroForge/projects/` and `~/KuroForge/runtime/`.
 3. Open **Services** to install & start your runtimes/databases, or open **Projects -> + New Project** to scaffold a new app.
+
+---
+
+## What's New in v1.0.7
+
+- **3-Stage New Build App Studio:** Streamlined project creation into **1. Prompt & Ide** (focused composer, reference file attachments, **Pertajam**, and interactive **Eksplorasi Ide**), **2. Blueprint & Setup** (expandable Sprint Tasks with **Phase**, **Priority**, technical scope, and **Acceptance Criteria**), and **3. Live Build** (`docs/PRD.md`, `docs/ARCHITECTURE.md`, `docs/TASKS.md`, `AGENTS.md`).
+- **Workspace MCP Client Integration:** Built-in `@modelcontextprotocol/sdk` client supporting **`stdio`**, **`Streamable HTTP`**, and **`SSE`** servers, `.mcp.json` project auto-discovery, encrypted env/headers (`safeStorage`), 1-click presets (**Playwright**, **Context7**, **GitHub**, **Sequential Thinking**, **Fetch**, **PostgreSQL**), JSON import, per-tool toggles, and a live **Test Tool** & stderr inspector.
+- **Git Reliability, Performance & Security Hardening:** Added `gitRunner` (`GIT_OPTIONAL_LOCKS=0`, per-repo `withGitRepoLock`, safe stale `.git/index.lock` cleanup, worktree support), bounded CLI prompts to prevent Windows `ENAMETOOLONG`, AI fetch timeouts, and bounded reference file reads.
 
 ---
 
