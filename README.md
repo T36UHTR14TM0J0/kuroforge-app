@@ -2,7 +2,7 @@
 
 **One desktop control plane for multi-version runtimes, local databases, Redis & Mailpit, code editing, Git workflows, API testing, AI coding agents, and remote SSH/SFTP servers — 100% standalone with zero external stack required.**
 
-Built by **Teguh Triatmojo** • `v1.0.7` • Windows 10/11 (x64)
+Built by **Teguh Triatmojo** • `v1.0.8` • Windows 10/11 (x64)
 
 **[Landing Page](https://t36uhtr14tm0j0.github.io/kuroforge-app/)** • **[Full Documentation](https://t36uhtr14tm0j0.github.io/kuroforge-app/guide/)** • **[Download Latest Release](../../releases)**
 
@@ -55,11 +55,19 @@ Built by **Teguh Triatmojo** • `v1.0.7` • Windows 10/11 (x64)
 ## Quick Start (Windows 10/11 x64)
 
 1. Download the latest release from **[Releases](../../releases)**:
-   - **Installer (Recommended):** `kuroforge-1.0.7-setup.exe`
-   - **Portable (No Install):** `KuroForge.1.0.7.exe`
+   - **Installer (Recommended):** `kuroforge-1.0.8-setup.exe`
+   - **Portable (No Install):** `KuroForge 1.0.8.exe`
    *(If Windows SmartScreen appears, click **More info** -> **Run anyway**.)*
 2. On first launch, KuroForge initializes `~/KuroForge/projects/` and `~/KuroForge/runtime/`.
 3. Open **Services** to install & start your runtimes/databases, or open **Projects -> + New Project** to scaffold a new app.
+
+---
+
+## What's New in v1.0.8
+
+- **KuroForge Terminal (`KuroForgeTerminalView`):** Persistent Laragon-style sidebar Terminal with detected runtime summaries (`PHP`, `Node`, `Python`, `Go`, `Composer`, `pnpm`), root/project directory selector, quick CLI launchers (`mysql`, `psql`, `redis-cli`, `agy`), and multi-tab shell sessions preserved across view switches.
+- **Modular Settings & Cross-Menu Wiring:** Refactored Settings into focused panels with **Quick Search**, plus persistent controls for **Minimize to Tray on Close**, **Workspace Default Layout**, **Webhook Port**, **API Client Defaults** (`timeoutMs`, `ignoreSsl`), and **Database Row Limit**, all wired into the main process, Workspace, API Client, and Database Manager.
+- **Modern Workspace IDE, Git Quality & Testing Suite:** Added `BreadcrumbBar`, `WorkspaceStatusBar`, `DevToolboxModal`, `pasteSpecial` (JSON→TS/Zod/PHP, SQL→DDL, cURL→Fetch), `fileTimeline` snapshots, `branchMemory`, `LivePreviewPanel`, tree-structured `GitGraphPanel`, pre-commit secret/lint/typecheck guard, `TestExplorerPanel`, `LogViewerPanel`, `TodoExplorerPanel`, `codebaseIndexService`, `WebhookInspectorModal`, `apiTestGenerator`, and `schemaCodeGenerator`.
 
 ---
 
